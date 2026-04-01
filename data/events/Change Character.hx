@@ -73,12 +73,10 @@ function onEvent(_)
                 insert(members.indexOf(healthBarBG)+1, icon);
 
                 if (isPlayer) {
-                    icon.x = healthBar.x + (healthBar.width * (FlxMath.remapToRange(healthBar.percent, 0, 100, 1, 0)) - 26);
-                    iconP1 = icon;
+                     iconP1.setIcon(character.getIcon());
                 }
                 else {
-                    icon.x = healthBar.x + (healthBar.width * (FlxMath.remapToRange(healthBar.percent, 0, 100, 1, 0))) - (icon.width - 26);
-                    iconP2 = icon;
+                    iconP2.setIcon(character.getIcon());
                 }
                 if (!_.event.params[3]) {
                     remove(icon);
