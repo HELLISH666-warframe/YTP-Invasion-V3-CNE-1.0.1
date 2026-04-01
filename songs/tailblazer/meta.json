@@ -1,0 +1,16 @@
+{
+	"opponentModeAllowed": true,
+	"difficulties": [
+		"NORMAL"
+	],
+	"icon": "face",
+	"parsedColor": -1,
+	"coopAllowed": true,
+	"name": "tailblazer",
+	"color": "#FFFFFF",
+	"stepsPerBeat": 4,
+	"beatsPerMesure": 4,
+	"displayName": "Tailblazer",
+	"needsVoices": true,
+	"bpm": 170
+}

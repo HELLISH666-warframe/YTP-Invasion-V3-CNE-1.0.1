@@ -1,0 +1,20 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.7" name="bottom" folder="stages/weegee/">
+    <sprite name="bgW" x="-600" y="-300" sprite="watersky" scroll="0.3"/>
+    <sprite name="pineappleW" x="-600" y="-200" sprite="pineapple" scrollx="0.8"/>
+    <sprite name="groundW" x="-600" y="-200" sprite="ground" scroll="1.0"/>
+
+	<!-- the bg bois -->
+	<sprite name="weegeemen" x="-200" y="-20" sprite="bg_cameos" scale="0.9">
+		<anim name="bop" anim="bg cameos0" fps="24" loop="false" onBeat="true" x="0" y="0" />
+	</sprite>
+
+    <girlfriend x="375" y="155" camxoffset="50" camyoffset="75" scroll="1.0"/>
+    <dad x="90" y="100" camxoffset="40"/>
+    <boyfriend x="830" y="100" camxoffset="-80" camyoffset="-60"/>
+
+    <sprite name="shade" x="500" y="0" sprite="watershade" scroll="1.0" scale="2">
+       <property name="blend" type="float" value="0" />
+	</sprite>
+
+</stage>

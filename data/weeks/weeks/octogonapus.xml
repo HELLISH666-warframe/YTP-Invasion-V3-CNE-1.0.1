@@ -1,0 +1,6 @@
+<!DOCTYPE week SYSTEM "../../../_helpers/xml/week.dtd">
+
+<week name="DOCTOR OCTOGONAPUS" chars="none,none,none" sprite="week3">
+    <song>Firing</song>
+    <song>Lazer</song>
+</week>

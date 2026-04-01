@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="bf-hiver.png">
+	<!-- Created with Adobe Animate version 19.2.0.405 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="down0000" x="0" y="0" width="603" height="439" frameX="0" frameY="-8" frameWidth="609" frameHeight="447"/>
+	<SubTexture name="down0001" x="0" y="0" width="603" height="439" frameX="0" frameY="-8" frameWidth="609" frameHeight="447"/>
+	<SubTexture name="down0002" x="603" y="0" width="606" height="447" frameX="-3" frameY="0" frameWidth="609" frameHeight="447"/>
+	<SubTexture name="idle0000" x="1209" y="0" width="531" height="492" frameX="0" frameY="-16" frameWidth="547" frameHeight="508"/>
+	<SubTexture name="idle0001" x="1209" y="0" width="531" height="492" frameX="0" frameY="-16" frameWidth="547" frameHeight="508"/>
+	<SubTexture name="idle0002" x="0" y="492" width="534" height="498" frameX="0" frameY="-10" frameWidth="547" frameHeight="508"/>
+	<SubTexture name="idle0003" x="0" y="492" width="534" height="498" frameX="0" frameY="-10" frameWidth="547" frameHeight="508"/>
+	<SubTexture name="idle0004" x="534" y="492" width="543" height="508" frameX="0" frameY="0" frameWidth="547" frameHeight="508"/>
+	<SubTexture name="idle0005" x="534" y="492" width="543" height="508" frameX="0" frameY="0" frameWidth="547" frameHeight="508"/>
+	<SubTexture name="idle0006" x="1077" y="492" width="547" height="508"/>
+	<SubTexture name="idle0007" x="1077" y="492" width="547" height="508"/>
+	<SubTexture name="idle0008" x="0" y="1000" width="547" height="508"/>
+	<SubTexture name="idle0009" x="0" y="1000" width="547" height="508"/>
+	<SubTexture name="idle0010" x="0" y="1000" width="547" height="508"/>
+	<SubTexture name="idle0011" x="0" y="1000" width="547" height="508"/>
+	<SubTexture name="idle0012" x="0" y="1000" width="547" height="508"/>
+	<SubTexture name="idle0013" x="0" y="1000" width="547" height="508"/>
+	<SubTexture name="left0000" x="547" y="1000" width="556" height="495" frameX="0" frameY="0" frameWidth="575" frameHeight="495"/>
+	<SubTexture name="left0001" x="547" y="1000" width="556" height="495" frameX="0" frameY="0" frameWidth="575" frameHeight="495"/>
+	<SubTexture name="left0002" x="1103" y="1000" width="567" height="487" frameX="-8" frameY="-8" frameWidth="575" frameHeight="495"/>
+	<SubTexture name="right0000" x="0" y="1508" width="637" height="473" frameX="-9" frameY="0" frameWidth="646" frameHeight="473"/>
+	<SubTexture name="right0001" x="0" y="1508" width="637" height="473" frameX="-9" frameY="0" frameWidth="646" frameHeight="473"/>
+	<SubTexture name="right0002" x="637" y="1508" width="633" height="472" frameX="0" frameY="-1" frameWidth="646" frameHeight="473"/>
+	<SubTexture name="up0000" x="1270" y="1508" width="518" height="526" frameX="-6" frameY="0" frameWidth="527" frameHeight="526"/>
+	<SubTexture name="up0001" x="1270" y="1508" width="518" height="526" frameX="-6" frameY="0" frameWidth="527" frameHeight="526"/>
+	<SubTexture name="up0002" x="0" y="2034" width="527" height="509" frameX="0" frameY="-17" frameWidth="527" frameHeight="526"/>
+</TextureAtlas>

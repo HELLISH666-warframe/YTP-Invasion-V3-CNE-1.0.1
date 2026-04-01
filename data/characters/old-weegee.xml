@@ -1,0 +1,11 @@
+<!DOCTYPE codename-engine-character>
+<character isPlayer="false" flipX="false" x="-90" y="-30" camx="-20" camy="80" icon="classic-weegee" color="#0a8451">
+    <anim name="idle" anim="idle" fps="24" loop="false" x="-41"/>
+
+    <!-- Sing Animations -->
+    <anim name="singRIGHT"  anim="right" fps="24" loop="false" x="2" y="-56" />
+    <anim name="singDOWN"  anim="down"  fps="24" loop="false" x="-67" y="-57" />
+    <anim name="singUP"    anim="up"    fps="24" loop="false" x="44" y="11" />
+    <anim name="singLEFT" anim="left"  fps="24" loop="false" x="126" y="-193" />
+
+</character>

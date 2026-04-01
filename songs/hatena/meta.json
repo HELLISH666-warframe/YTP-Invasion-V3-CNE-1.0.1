@@ -1,0 +1,17 @@
+{
+	"opponentModeAllowed": true,
+	"icon": "lonewarrior",
+	"difficulties": [
+		"NORMAL"
+	],
+	"parsedColor": -1,
+	"color": "#FFFFFF",
+	"name": "hatena",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Hatena",
+	"beatsPerMesure": 4,
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 150
+}

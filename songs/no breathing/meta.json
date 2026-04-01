@@ -1,0 +1,16 @@
+{
+	"opponentModeAllowed": true,
+	"icon": "face",
+	"difficulties": [
+		"NORMAL"
+	],
+	"parsedColor": -1,
+	"color": "#FFFFFF",
+	"name": "no breathing",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "No Breathing",
+	"beatsPerMesure": 4,
+	"needsVoices": true,
+	"bpm": 220
+}

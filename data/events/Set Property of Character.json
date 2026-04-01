@@ -1,0 +1,24 @@
+{
+	"params": [
+		{
+			"name": "Strum Line",
+			"type": "StrumLine",
+			"defaultValue": 0
+		},
+        {
+            "name": "Character Index",
+            "type": "Int(0,100,1)",
+            "defaultValue": "0"
+        },
+        {
+            "name": "Parameter",
+            "type": "DropDown('alpha')",
+            "defaultValue": ""
+        },
+        {
+            "name": "Value",
+            "type": "String",
+            "defaultValue": ""
+        }
+	]
+}

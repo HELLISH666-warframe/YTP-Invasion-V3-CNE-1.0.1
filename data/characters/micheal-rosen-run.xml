@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-character>
+<character x="-130" icon="micheal-rosen" camx="80" y="60" isGF="false" scale="0.8" camy="-160" color="#6DA2C2" flipX="true" isPlayer="true" sprite="micheal-rosen-run">
+	<anim x="116" loop="false" y="112" fps="24" anim="left" name="singLEFT"/>
+	<anim x="55" loop="false" y="-2" fps="24" anim="right" name="singDOWN"/>
+	<anim x="-48" loop="false" y="187" fps="24" anim="up" name="singUP"/>
+	<anim x="-60" loop="false" y="61" fps="24" anim="down" name="singRIGHT"/>
+	<anim x="116" loop="false" y="72" fps="24" anim="miss" name="singLEFTmiss"/>
+	<anim x="111" loop="false" y="74" fps="24" anim="miss" name="singDOWNmiss"/>
+	<anim x="111" loop="false" y="71" fps="24" anim="miss" name="singUPmiss"/>
+	<anim x="112" loop="false" y="74" fps="24" anim="miss" name="singRIGHTmiss"/>
+	<anim x="10" loop="false" y="0" fps="24" anim="bop left" name="danceRight"/>
+	<anim x="20" loop="false" y="3" fps="24" anim="bop right" name="danceLeft"/>
+	<anim x="-90" loop="false" y="33" fps="24" anim="yummy" name="plum"/>
+</character>

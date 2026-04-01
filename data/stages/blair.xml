@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.8" name="blair" folder="stages/blair/">
+	<sprite name="light"               x="50" y="-200" scale="1.4"   sprite="spotlight"/>
+	<girlfriend />
+	<dad y="-80" scale="1.2"/>
+	<boyfriend x="370" y="120"/>
+	<sprite name="watermark"    x="670" y="630"   sprite="watermark" alpha="0.8" scale="1.05"/>
+</stage>

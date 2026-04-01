@@ -1,0 +1,15 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" icon="bfsexer" y="420" isGF="false" scale="1.9" color="#50A5EB" flipX="true" isPlayer="true" antialiasing="false" sprite="bfsexer">
+	<anim x="0" loop="false" y="0" fps="24" anim="sexoIdle" name="idle"/>
+	<anim x="9" loop="false" y="-16" fps="24" anim="sexoLEFT" name="singLEFT"/>
+	<anim x="-47" loop="false" y="0" fps="24" anim="sexoRIGHT" name="singRIGHT"/>
+	<anim x="-22" loop="false" y="6" fps="24" anim="sexoUP" name="singUP"/>
+	<anim x="-15" loop="false" y="-6" fps="24" anim="sexoDown" name="singDOWN"/>
+	<anim x="1" loop="false" y="21" fps="24" anim="sexoalt" name="idle-alt"/>
+	<anim x="18" loop="false" y="-16" fps="24" anim="leftalt" name="singLEFT-alt"/>
+	<anim x="-52" loop="false" y="-1" fps="24" anim="rightalt" name="singRIGHT-alt"/>
+	<anim x="-13" loop="false" y="1" fps="24" anim="upalt" name="singUP-alt"/>
+	<anim x="-13" loop="false" y="-6" fps="24" anim="downalt" name="singDOWN-alt"/>
+	<anim x="-17" loop="false" y="13" fps="24" anim="noSexNOVILLIANScOVER" name="sad"/>
+	<anim x="-10" loop="false" y="-5" fps="24" anim="heCummedTooHardITSEVERYWHERE" name="uh"/>
+</character>

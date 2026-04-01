@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fmcount.png">
+<SubTexture name="fmcount 30000" x="0" y="0" width="32" height="17" frameX="0" frameY="0" frameWidth="32" frameHeight="17" />
+<SubTexture name="fmcount 20000" x="32" y="0" width="32" height="17" frameX="0" frameY="0" frameWidth="32" frameHeight="17" />
+<SubTexture name="fmcount 10000" x="0" y="17" width="32" height="17" frameX="0" frameY="0" frameWidth="32" frameHeight="17" />
+<SubTexture name="fmcount go0000" x="32" y="17" width="32" height="17" frameX="0" frameY="0" frameWidth="32" frameHeight="17" />
+</TextureAtlas>

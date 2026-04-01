@@ -1,0 +1,16 @@
+{
+	"opponentModeAllowed": true,
+	"difficulties": [
+		"NORMAL"
+	],
+	"icon": "robotnik",
+	"parsedColor": -1,
+	"coopAllowed": true,
+	"name": "pingas",
+	"color": "#FFFFFF",
+	"stepsPerBeat": 4,
+	"beatsPerMesure": 4,
+	"displayName": "Pingas",
+	"needsVoices": true,
+	"bpm": 150
+}

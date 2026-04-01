@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character isPlayer="false" flipX="false" holdTime="4" x="-410" y="-90" camX="-50" camY="30" color="#ff4668">
+
+   <anim name="singDOWN" anim="down" x="-80" y="-50"/>
+   <anim name="idle" anim="idle" x="0" y="0"/>
+   <anim name="singLEFT" anim="leftalt" x="110" y="152"/>
+   <anim name="singRIGHT" anim="right" x="-50" y="60"/>
+   <anim name="singUP" anim="upalt" x="-90" y="180"/>
+
+</character>

@@ -1,0 +1,320 @@
+{ "frames": {
+   "richer game over gameover 0.gif": {
+    "frame": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 1.gif": {
+    "frame": { "x": 325, "y": 0, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 2.gif": {
+    "frame": { "x": 650, "y": 0, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 3.gif": {
+    "frame": { "x": 975, "y": 0, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 4.gif": {
+    "frame": { "x": 1300, "y": 0, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 5.gif": {
+    "frame": { "x": 1625, "y": 0, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 6.gif": {
+    "frame": { "x": 0, "y": 225, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 7.gif": {
+    "frame": { "x": 325, "y": 225, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 8.gif": {
+    "frame": { "x": 650, "y": 225, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 9.gif": {
+    "frame": { "x": 975, "y": 225, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 10.gif": {
+    "frame": { "x": 1300, "y": 225, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 11.gif": {
+    "frame": { "x": 1625, "y": 225, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 12.gif": {
+    "frame": { "x": 0, "y": 450, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 13.gif": {
+    "frame": { "x": 325, "y": 450, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 14.gif": {
+    "frame": { "x": 650, "y": 450, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 15.gif": {
+    "frame": { "x": 975, "y": 450, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 16.gif": {
+    "frame": { "x": 975, "y": 450, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 17.gif": {
+    "frame": { "x": 975, "y": 450, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 18.gif": {
+    "frame": { "x": 975, "y": 450, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 19.gif": {
+    "frame": { "x": 975, "y": 450, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 20.gif": {
+    "frame": { "x": 1300, "y": 450, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 21.gif": {
+    "frame": { "x": 1625, "y": 450, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 22.gif": {
+    "frame": { "x": 975, "y": 450, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over gameover 23.gif": {
+    "frame": { "x": 975, "y": 450, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over retry 24.gif": {
+    "frame": { "x": 975, "y": 450, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over retry 25.gif": {
+    "frame": { "x": 975, "y": 450, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over retry 26.gif": {
+    "frame": { "x": 0, "y": 675, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over retry 27.gif": {
+    "frame": { "x": 325, "y": 675, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over retry 28.gif": {
+    "frame": { "x": 650, "y": 675, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over retry 29.gif": {
+    "frame": { "x": 975, "y": 675, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over retry 30.gif": {
+    "frame": { "x": 1300, "y": 675, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over retry 31.gif": {
+    "frame": { "x": 1625, "y": 675, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over retry 32.gif": {
+    "frame": { "x": 0, "y": 900, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over retry 33.gif": {
+    "frame": { "x": 325, "y": 900, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over retry 34.gif": {
+    "frame": { "x": 650, "y": 900, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over retry 35.gif": {
+    "frame": { "x": 975, "y": 900, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   },
+   "richer game over retry 36.gif": {
+    "frame": { "x": 1300, "y": 900, "w": 325, "h": 225 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 325, "h": 225 },
+    "sourceSize": { "w": 325, "h": 225 },
+    "duration": 100
+   }
+ },
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.7-x64",
+  "image": "richer game over.png",
+  "format": "RGBA8888",
+  "size": { "w": 1950, "h": 1125 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "gameover", "from": 0, "to": 23, "direction": "forward", "color": "#000000ff" },
+   { "name": "retry", "from": 24, "to": 36, "direction": "forward", "color": "#000000ff" }
+  ],
+  "layers": [
+   { "name": "Layer 1", "opacity": 255, "blendMode": "normal" },
+   { "name": "Layer 3", "opacity": 255, "blendMode": "normal" },
+   { "name": "Layer 4", "opacity": 255, "blendMode": "normal" },
+   { "name": "Layer 5", "opacity": 255, "blendMode": "normal" },
+   { "name": "Layer 6", "opacity": 255, "blendMode": "normal" }
+  ],
+  "slices": [
+  ]
+ }
+}

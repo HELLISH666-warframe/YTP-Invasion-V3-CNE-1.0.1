@@ -1,0 +1,45 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.525" name="streetmagic" folder="stages/streetmagic/">
+    <!-- PHASE 1 BEHIND -->
+    <sprite name="sky"               x="-900" y="-500"   sprite="magicsky"/>
+    <sprite name="cliffs"       x="750" y="-50"    sprite="magicbackcliffs"   scale="1.2"   scroll="0.7"/>
+    <sprite name="hypneegee"  scale="1"  scroll="0.7"  x="785" y="-360"    sprite="hypneegee">
+       <anim name="appear" anim="hypneegee portal" fps="24" loop="false" x="0" y="0" />
+    </sprite>
+    <sprite name="ground"       x="-900" y="-500"    sprite="magicground"/>
+
+    <!-- PHASE 2 BEHIND -->
+    <sprite name="sky2"         scale="1.3"      x="-1100" y="-600"   sprite="gigasky"/>
+    <sprite name="backpillars"         scale="1.2"  scroll="0.7"    x="-950" y="-40"   sprite="gigabackpillars"/>
+    <sprite name="lightning1"  scale="1.4"  scroll="0.7"  x="30" y="-450"    sprite="lightning">
+       <anim name="strike1" anim="lightning" fps="24" loop="false" x="0" y="0" />
+    </sprite>
+    <sprite name="ground2"  scale="1.2"     x="-1000" y="-300"    sprite="sm2stage"/>
+    <sprite name="sphere"  scale="1.2"     x="1250" y="-350"    sprite="sphere2"/>
+
+    <!-- positioning c: -->
+    <girlfriend x="650" y="130"/>
+    <dad x="-400" y="-50" camxoffset="275" />
+    <boyfriend x="700" y="-50" camxoffset="-175" camyoffset="-100"/>
+  
+    <!-- PHASE 1 FRONT -->
+    <sprite name="overlay"       x="-900" y="-500"  scale="3" updateHitbox="true" sprite="magicoverlay">
+      <property name="blend" type="float" value="9" />
+	</sprite>
+   
+    <!-- PHASE 2 FRONT -->
+    <sprite name="frontpillar"  scale="1.2" scroll="1.3"    x="-1400" y="70"    sprite="sphere1"/>
+    <sprite name="overlay2"   scale="1.8"    x="-880" y="-500"    sprite="gigaoverlay">
+      <property name="blend" type="float" value="11" />
+	</sprite>
+    <sprite name="lightning2"  scale="1.2"  scroll="1.3"  x="-1050" y="-780"    sprite="lightning2">
+        <anim name="strike2" anim="lightning2" fps="24" loop="false" x="0" y="0" />
+    </sprite>
+    <sprite name="lightning3"  scale="1.35"    x="700" y="-650"    sprite="lightning3">
+        <anim name="strike3" anim="lightning3" fps="24" loop="false" x="0" y="0" />
+    </sprite>
+
+    <girlfriend>
+        <property name="visible" type="bool" value="false"/>
+    </girlfriend>
+</stage>

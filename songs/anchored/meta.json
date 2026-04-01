@@ -1,0 +1,16 @@
+{
+	"opponentModeAllowed": true,
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"beatsPerMesure": 4,
+	"bpm": 155,
+	"difficulties": [
+		"NORMAL"
+	],
+	"needsVoices": true,
+	"parsedColor": -10040218,
+	"displayName": "Anchored",
+	"icon": "weegee",
+	"name": "anchored",
+	"color": "#66CC66"
+}

@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character isPlayer="false" flipX="false" holdTime="4.9" y="-20" camy="160" camx="-70" color="#bcff76">
+    <anim name="idle"      anim="magic idle"      fps="24" loop="false" x="0" y="-10"/>
+	
+    <anim name="singUP"    anim="magic up"    fps="24" loop="false" x="51" y="210"/>
+    <anim name="singLEFT"  anim="magic left"  fps="24" loop="false" x="454" y="21"/>
+    <anim name="singRIGHT" anim="magic right" fps="24" loop="false" x="-1" y="-31"/>
+    <anim name="singDOWN"  anim="magic down"  fps="24" loop="false" x="115" y="-232"/>
+
+    <anim name="transform"  anim="magic transformation"  fps="24" loop="false" x="23" y="12"/>
+    <anim name="obey"  anim="magic obeyweegee"  fps="24" loop="false" x="-5" y="56"/>
+</character>

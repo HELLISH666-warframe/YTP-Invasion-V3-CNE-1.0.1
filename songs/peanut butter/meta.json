@@ -1,0 +1,16 @@
+{
+	"opponentModeAllowed": true,
+	"difficulties": [
+		"NORMAL"
+	],
+	"icon": "face",
+	"parsedColor": -1,
+	"coopAllowed": true,
+	"name": "peanut butter",
+	"color": "#FFFFFF",
+	"stepsPerBeat": 4,
+	"beatsPerMesure": 4,
+	"displayName": "Peanut Butter",
+	"needsVoices": true,
+	"bpm": 150
+}

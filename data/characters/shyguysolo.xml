@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="555" icon="shyguy" y="300" isGF="false" scale="3" color="#FFFFFF" isPlayer="false" antialiasing="false" holdTime="6.1" sprite="shyguysolo">
+	<anim x="0" loop="false" y="0" fps="20" anim="firstidle" name="idle"/>
+	<anim x="-2" loop="false" y="0" fps="20" anim="firstleft" name="singLEFT"/>
+	<anim x="-3" loop="false" y="-1" fps="20" anim="firstdown" name="singDOWN"/>
+	<anim x="-1" loop="false" y="-1" fps="20" anim="firstup" name="singUP"/>
+	<anim x="0" loop="false" y="0" fps="20" anim="firstright" name="singRIGHT"/>
+</character>

@@ -1,0 +1,4 @@
+<!DOCTYPE codename-engine-character>
+<character x="-190" icon="bigyee" y="0" isGF="false" color="#888559" flipX="false" scale="1.2" isPlayer="false" sprite="bigyee">
+	<anim x="0" loop="false" y="0" fps="24" anim="yee ending" name="yee"/>
+</character>

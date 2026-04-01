@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="1.05" name="kingcastle" folder="stages/cdi/">
+	<!-- hide the mfs -->
+	<boyfriend x="362" y="-286">
+		<property name="visible" type="bool" value="false" />
+	</boyfriend>
+
+	<!-- le stage ! -->
+	<sprite name="bg" antialiasing="false" x="5" y="25" sprite="KingCastle" scale="3" />
+
+	<!-- my boy -->
+	<opponent x="-730" y="-200" />
+</stage>

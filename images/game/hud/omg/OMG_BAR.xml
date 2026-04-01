@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="OMG_BAR.png">
+	<!-- Created with Adobe Animate version 23.0.0.407 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="OMG_HEALTHBAR0000" x="3" y="3" width="546" height="142" pivotX="121.5" pivotY="41.75" frameX="-5" frameY="0" frameWidth="557" frameHeight="157"/>
+	<SubTexture name="OMG_HEALTHBAR0001" x="3" y="3" width="546" height="142" frameX="-5" frameY="0" frameWidth="557" frameHeight="157"/>
+	<SubTexture name="OMG_HEALTHBAR0002" x="3" y="148" width="549" height="148" frameX="0" frameY="0" frameWidth="557" frameHeight="157"/>
+	<SubTexture name="OMG_HEALTHBAR0003" x="3" y="148" width="549" height="148" frameX="0" frameY="0" frameWidth="557" frameHeight="157"/>
+	<SubTexture name="OMG_HEALTHBAR0004" x="3" y="299" width="550" height="157" frameX="-7" frameY="0" frameWidth="557" frameHeight="157"/>
+	<SubTexture name="OMG_HEALTHBAR0005" x="3" y="459" width="550" height="157" frameX="-7" frameY="0" frameWidth="557" frameHeight="157"/>
+</TextureAtlas>

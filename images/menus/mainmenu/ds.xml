@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="ds.png" width="1059" height="207">
+	<SubTexture name="ds0000" x="541" y="1" width="260" height="205" frameX="-0" frameY="-0" frameWidth="512" frameHeight="256"/>
+	<SubTexture name="dsselect0000" x="1" y="1" width="276" height="192" frameX="-0" frameY="-13" frameWidth="276" frameHeight="205"/>
+	<SubTexture name="dsselect0001" x="1" y="1" width="276" height="192" frameX="-0" frameY="-13" frameWidth="276" frameHeight="205"/>
+	<SubTexture name="dsselect0002" x="804" y="1" width="254" height="205" frameX="-11" frameY="-0" frameWidth="276" frameHeight="205"/>
+	<SubTexture name="dsselect0003" x="804" y="1" width="254" height="205" frameX="-11" frameY="-0" frameWidth="276" frameHeight="205"/>
+	<SubTexture name="dsselect0004" x="280" y="1" width="258" height="203" frameX="-9" frameY="-2" frameWidth="276" frameHeight="205"/>
+	<SubTexture name="dsselect0005" x="280" y="1" width="258" height="203" frameX="-9" frameY="-2" frameWidth="276" frameHeight="205"/>
+	<SubTexture name="dsselect0006" x="280" y="1" width="258" height="203" frameX="-9" frameY="-2" frameWidth="276" frameHeight="205"/>
+	<SubTexture name="dsselect0007" x="280" y="1" width="258" height="203" frameX="-9" frameY="-2" frameWidth="276" frameHeight="205"/>
+	<SubTexture name="dsselect0008" x="280" y="1" width="258" height="203" frameX="-9" frameY="-2" frameWidth="276" frameHeight="205"/>
+	<SubTexture name="dsselect0009" x="280" y="1" width="258" height="203" frameX="-9" frameY="-2" frameWidth="276" frameHeight="205"/>
+	<SubTexture name="dsselect0010" x="280" y="1" width="258" height="203" frameX="-9" frameY="-2" frameWidth="276" frameHeight="205"/>
+	<SubTexture name="dsselect0011" x="280" y="1" width="258" height="203" frameX="-9" frameY="-2" frameWidth="276" frameHeight="205"/>
+	<SubTexture name="dsselect0012" x="280" y="1" width="258" height="203" frameX="-9" frameY="-2" frameWidth="276" frameHeight="205"/>
+	<SubTexture name="dsselect0013" x="280" y="1" width="258" height="203" frameX="-9" frameY="-2" frameWidth="276" frameHeight="205"/>
+	<SubTexture name="dsselect0014" x="280" y="1" width="258" height="203" frameX="-9" frameY="-2" frameWidth="276" frameHeight="205"/>
+</TextureAtlas>

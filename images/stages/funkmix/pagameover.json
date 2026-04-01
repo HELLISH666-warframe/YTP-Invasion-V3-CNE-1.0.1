@@ -1,0 +1,420 @@
+{ "frames": {
+   "pagameover gameover 0.aseprite": {
+    "frame": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 1.aseprite": {
+    "frame": { "x": 100, "y": 0, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 2.aseprite": {
+    "frame": { "x": 200, "y": 0, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 3.aseprite": {
+    "frame": { "x": 300, "y": 0, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 4.aseprite": {
+    "frame": { "x": 400, "y": 0, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 5.aseprite": {
+    "frame": { "x": 0, "y": 80, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 6.aseprite": {
+    "frame": { "x": 200, "y": 0, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 7.aseprite": {
+    "frame": { "x": 300, "y": 0, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 8.aseprite": {
+    "frame": { "x": 400, "y": 0, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 9.aseprite": {
+    "frame": { "x": 100, "y": 80, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 10.aseprite": {
+    "frame": { "x": 200, "y": 80, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 11.aseprite": {
+    "frame": { "x": 300, "y": 80, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 12.aseprite": {
+    "frame": { "x": 400, "y": 80, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 13.aseprite": {
+    "frame": { "x": 0, "y": 160, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 14.aseprite": {
+    "frame": { "x": 100, "y": 160, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 15.aseprite": {
+    "frame": { "x": 200, "y": 160, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 16.aseprite": {
+    "frame": { "x": 200, "y": 160, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 17.aseprite": {
+    "frame": { "x": 200, "y": 160, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 18.aseprite": {
+    "frame": { "x": 300, "y": 160, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 19.aseprite": {
+    "frame": { "x": 400, "y": 160, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 20.aseprite": {
+    "frame": { "x": 0, "y": 240, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 21.aseprite": {
+    "frame": { "x": 100, "y": 240, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 22.aseprite": {
+    "frame": { "x": 100, "y": 240, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 23.aseprite": {
+    "frame": { "x": 100, "y": 240, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 24.aseprite": {
+    "frame": { "x": 100, "y": 240, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 25.aseprite": {
+    "frame": { "x": 100, "y": 240, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 26.aseprite": {
+    "frame": { "x": 100, "y": 240, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 27.aseprite": {
+    "frame": { "x": 100, "y": 240, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 28.aseprite": {
+    "frame": { "x": 100, "y": 240, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover gameover 29.aseprite": {
+    "frame": { "x": 100, "y": 240, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 30.aseprite": {
+    "frame": { "x": 200, "y": 240, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 31.aseprite": {
+    "frame": { "x": 300, "y": 240, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 32.aseprite": {
+    "frame": { "x": 300, "y": 160, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 33.aseprite": {
+    "frame": { "x": 200, "y": 160, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 34.aseprite": {
+    "frame": { "x": 400, "y": 240, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 35.aseprite": {
+    "frame": { "x": 400, "y": 240, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 36.aseprite": {
+    "frame": { "x": 200, "y": 160, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 37.aseprite": {
+    "frame": { "x": 200, "y": 160, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 38.aseprite": {
+    "frame": { "x": 400, "y": 240, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 39.aseprite": {
+    "frame": { "x": 0, "y": 320, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 40.aseprite": {
+    "frame": { "x": 100, "y": 320, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 41.aseprite": {
+    "frame": { "x": 200, "y": 320, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 42.aseprite": {
+    "frame": { "x": 300, "y": 320, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 43.aseprite": {
+    "frame": { "x": 300, "y": 320, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 44.aseprite": {
+    "frame": { "x": 200, "y": 320, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 45.aseprite": {
+    "frame": { "x": 200, "y": 320, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 46.aseprite": {
+    "frame": { "x": 300, "y": 320, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 47.aseprite": {
+    "frame": { "x": 300, "y": 320, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 48.aseprite": {
+    "frame": { "x": 200, "y": 320, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   },
+   "pagameover retry 49.aseprite": {
+    "frame": { "x": 200, "y": 320, "w": 100, "h": 80 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 100, "h": 80 },
+    "sourceSize": { "w": 100, "h": 80 },
+    "duration": 100
+   }
+ },
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.6-x64",
+  "image": "pagameover.png",
+  "format": "RGBA8888",
+  "size": { "w": 500, "h": 400 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "gameover", "from": 0, "to": 29, "direction": "forward", "color": "#000000ff" },
+   { "name": "retry", "from": 30, "to": 49, "direction": "forward", "color": "#000000ff" }
+  ],
+  "layers": [
+   { "name": "Layer 1", "opacity": 255, "blendMode": "normal" }
+  ],
+  "slices": [
+  ]
+ }
+}

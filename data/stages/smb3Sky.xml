@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.5" name="smb3Sky" folder="stages/smb3/">
+    <sprite name="bg"   x="-800" y="-500" scroll="0.3"  scale="0.8" sprite="sky"/>
+    <girlfriend x="600" y="130" />
+    <dad x="100" y="-30" camyoffset="50" camxoffset="-50"/>
+    <boyfriend x="1100" y="330" camyoffset="50" camxoffset="-50"/>
+</stage>

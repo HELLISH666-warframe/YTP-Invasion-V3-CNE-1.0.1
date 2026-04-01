@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="frontbackbg.png">
+	<!-- Created with Adobe Animate version 22.0.2.168 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="frontbackbg0000" x="0" y="0" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0001" x="0" y="0" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0002" x="0" y="0" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0003" x="1195" y="0" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0004" x="1195" y="0" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0005" x="1195" y="0" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0006" x="2390" y="0" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0007" x="2390" y="0" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0008" x="2390" y="0" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0009" x="0" y="694" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0010" x="0" y="694" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0011" x="0" y="694" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0012" x="1195" y="694" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0013" x="1195" y="694" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0014" x="1195" y="694" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0015" x="2390" y="694" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0016" x="2390" y="694" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0017" x="2390" y="694" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0018" x="0" y="1388" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0019" x="0" y="1388" width="1195" height="694"/>
+	<SubTexture name="frontbackbg0020" x="0" y="1388" width="1195" height="694"/>
+</TextureAtlas>

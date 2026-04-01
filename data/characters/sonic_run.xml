@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character isPlayer="false" flipX="false" holdTime="4" y="0"  camy="150" scale="3" antialiasing="false" color="#2438a4" icon="sonic_exe">
+
+   <anim name="idle" anim="idle" x="0" y="0"/>
+   <anim name="singLEFT" anim="left" x="0" y="0"/>
+   <anim name="singRIGHT" anim="right" x="0" y="0"/>
+   <anim name="singDOWN" anim="down" x="0" y="0"/>
+   <anim name="singUP" anim="up" x="0" y="0"/>
+
+</character>

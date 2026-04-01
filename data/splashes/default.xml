@@ -1,0 +1,15 @@
+<!DOCTYPE codename-engine-splashes>
+<splashes sprite="game/notes/Poopsplash_Sprites" alpha="0.95" scale="1"> 
+	<strum id="0"> <!-- LEFT -->
+		<anim name="splashleft" anim="Poop Splash Left instance " fps="24" x="0" y="10" />
+	</strum>
+	<strum id="1"> <!-- DOWN -->
+		<anim name="splashdown" anim="Poop Splash Down instance " fps="24" x="0" y="0" />
+	</strum>
+	<strum id="2"> <!-- UP -->
+		<anim name="splashup" anim="Poop Splash Up instance " fps="24" x="0" y="10" />
+	</strum>
+	<strum id="3"> <!-- RIGHT -->
+		<anim name="splashright" anim="Poop Splash Right instance " fps="24" x="-10" y="10" />
+	</strum>
+</splashes>

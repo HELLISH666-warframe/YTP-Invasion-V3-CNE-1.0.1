@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="Crusade_Malleo.png" width="215" height="191">
+	<SubTexture name="Walk0000" x="1" y="104" width="29" height="44" frameX="-0" frameY="-2" frameWidth="32" frameHeight="46"/>
+	<SubTexture name="Walk0001" x="36" y="149" width="29" height="41" frameX="-0" frameY="-4" frameWidth="32" frameHeight="46"/>
+	<SubTexture name="Walk0002" x="122" y="93" width="27" height="43" frameX="-0" frameY="-2" frameWidth="32" frameHeight="46"/>
+	<SubTexture name="Walk0003" x="31" y="104" width="30" height="44" frameX="-0" frameY="-1" frameWidth="32" frameHeight="46"/>
+	<SubTexture name="Walk0004" x="103" y="1" width="31" height="45" frameX="-0" frameY="-0" frameWidth="32" frameHeight="46"/>
+	<SubTexture name="Walk0005" x="62" y="93" width="32" height="44" frameX="-0" frameY="-2" frameWidth="32" frameHeight="46"/>
+	<SubTexture name="Walk0006" x="66" y="138" width="30" height="41" frameX="-0" frameY="-5" frameWidth="32" frameHeight="46"/>
+	<SubTexture name="Walk0007" x="127" y="47" width="29" height="43" frameX="-0" frameY="-3" frameWidth="32" frameHeight="46"/>
+	<SubTexture name="Walk0008" x="95" y="93" width="26" height="44" frameX="-0" frameY="-2" frameWidth="32" frameHeight="46"/>
+	<SubTexture name="Walk0009" x="99" y="47" width="27" height="45" frameX="-0" frameY="-1" frameWidth="32" frameHeight="46"/>
+	<SubTexture name="Down Pose0000" x="122" y="137" width="40" height="36" frameX="-3" frameY="-25" frameWidth="49" frameHeight="61"/>
+	<SubTexture name="Down Pose0001" x="163" y="132" width="36" height="37" frameX="-5" frameY="-24" frameWidth="49" frameHeight="61"/>
+	<SubTexture name="Left Pose0000" x="64" y="1" width="38" height="45" frameX="-0" frameY="-16" frameWidth="49" frameHeight="61"/>
+	<SubTexture name="Left Pose0001" x="64" y="47" width="34" height="45" frameX="-4" frameY="-16" frameWidth="49" frameHeight="61"/>
+	<SubTexture name="Right Pose0000" x="1" y="63" width="46" height="40" frameX="-3" frameY="-21" frameWidth="49" frameHeight="61"/>
+	<SubTexture name="Right Pose0001" x="135" y="1" width="43" height="40" frameX="-3" frameY="-21" frameWidth="49" frameHeight="61"/>
+	<SubTexture name="Up Pose0000" x="1" y="1" width="29" height="61" frameX="-6" frameY="-0" frameWidth="49" frameHeight="61"/>
+	<SubTexture name="Up Pose0001" x="31" y="1" width="32" height="59" frameX="-5" frameY="-2" frameWidth="49" frameHeight="61"/>
+	<SubTexture name="Idle0000" x="1" y="149" width="34" height="41" frameX="-4" frameY="-20" frameWidth="49" frameHeight="61"/>
+	<SubTexture name="Idle0001" x="179" y="1" width="35" height="40" frameX="-4" frameY="-21" frameWidth="49" frameHeight="61"/>
+	<SubTexture name="Idle0002" x="157" y="42" width="35" height="39" frameX="-4" frameY="-22" frameWidth="49" frameHeight="61"/>
+	<SubTexture name="Idle0003" x="150" y="91" width="34" height="40" frameX="-4" frameY="-21" frameWidth="49" frameHeight="61"/>
+</TextureAtlas>

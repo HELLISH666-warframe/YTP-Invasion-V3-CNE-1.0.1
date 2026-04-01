@@ -1,0 +1,24 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.7" name="robotnikbg" folder="stages/robotnik/">
+    <sprite name="far"               x="-310" y="-180"   sprite="robotbg2" scrollx="0.85" scrolly="0.9"/>
+    <sprite name="floor"               x="-1400" y="0"   sprite="robotfloor"/>
+    <sprite name="bgWall2"               x="-300" y="-490"   sprite="robotbg1" scrollx="0.95"/>
+    <sprite name="sng"               x="-50" y="-180"   sprite="sng_anims">
+        <anim name="bop" anim="Scratch and Grounder BG" fps="24" loop="false" onBeat="true" x="0" y="0" />
+	</sprite>
+    <sprite name="bgWall1"               x="-1400" y="-450"   sprite="robotwall"/>
+    <sprite name="lever"               x="-300" y="-10"   sprite="lever"/>
+    <sprite name="throne"               x="-800" y="-160"   sprite="throne"/>
+    <girlfriend  x="400" y="130"/>
+    <dad  x="-380" y="-130"/>
+    <boyfriend  x="700" y="-150" camxoffset="-200" camyoffset="-70"/>
+    <sprite name="overlay"               x="-1300" y="-350"   sprite="robotgradient">
+        <property name="blend" type="float" value="0" />
+	</sprite>
+    <girlfriend>
+        <property name="visible" type="bool" value="false"/>
+    </girlfriend>
+
+</stage>
+
+

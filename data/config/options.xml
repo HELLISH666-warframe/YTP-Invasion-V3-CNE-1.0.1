@@ -1,0 +1,8 @@
+<!DOCTYPE codename-mod-options>
+<menu name="YTPI Options" desc="Modify YTP Invasion-related settings">
+	<checkbox id="subtitles_toggle" name="Subtitles" desc="Adds Youtube captions. Self explanatory."/>
+	<checkbox id="midsongvids_toggle" name="Mid Song Videos" desc="Some songs have videos that play mid song, if it affects gameplay performance disable them."/>
+	<checkbox id="fpschanges_toggle" name="FPS Changes" desc="Some songs have the FPS capped to simulate lag because it's accurate or funny."/>
+	<checkbox id="flashing_toggle" name="Flash'n'Shaders" desc="Toggles shaders and events for those prone to seizures, or those that may find them hard on the eyes."/>
+	<!-- <checkbox id="clear_ytpi_save" name="Wipe Progress" desc="This mod features a progression system! Check this to delete your save once you return to the Main Menu."/> -->
+</menu>

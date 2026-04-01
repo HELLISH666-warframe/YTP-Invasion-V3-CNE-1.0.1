@@ -1,0 +1,6 @@
+<!DOCTYPE week SYSTEM "../../../_helpers/xml/week.dtd">
+
+<week name="WEEGEE" chars="none,none,none" sprite="week1" difficulties="normal">
+    <song hide="false">Anchored</song>
+    <song hide="false">Ravioli</song>
+</week>

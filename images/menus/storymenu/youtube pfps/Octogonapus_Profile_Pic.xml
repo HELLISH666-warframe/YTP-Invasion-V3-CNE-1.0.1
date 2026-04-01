@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Octogonapus_Profile_Pic.png">
+	<!-- Created with Adobe Animate version 21.0.1.37179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="OCTOGONAPUS0000" x="0" y="0" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0001" x="251" y="0" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0002" x="251" y="0" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0003" x="502" y="0" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0004" x="502" y="0" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0005" x="753" y="0" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0006" x="1004" y="0" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0007" x="1255" y="0" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0008" x="1506" y="0" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0009" x="1757" y="0" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0010" x="0" y="250" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0011" x="251" y="250" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0012" x="502" y="250" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0013" x="753" y="250" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0014" x="1004" y="250" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0015" x="1255" y="250" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0016" x="1506" y="250" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0017" x="1757" y="250" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0018" x="0" y="500" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0019" x="251" y="500" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0020" x="502" y="500" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0021" x="502" y="500" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0022" x="753" y="500" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0023" x="1004" y="500" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0024" x="1255" y="500" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0025" x="1506" y="500" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0026" x="1757" y="500" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0027" x="0" y="750" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0028" x="251" y="750" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0029" x="502" y="750" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0030" x="753" y="750" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0031" x="1004" y="750" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0032" x="1255" y="750" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0033" x="1506" y="750" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0034" x="502" y="0" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0035" x="502" y="0" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0036" x="502" y="0" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0037" x="502" y="0" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0038" x="502" y="0" width="251" height="250"/>
+	<SubTexture name="OCTOGONAPUS0039" x="0" y="0" width="251" height="250"/>
+</TextureAtlas>

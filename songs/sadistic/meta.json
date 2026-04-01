@@ -1,0 +1,16 @@
+{
+	"opponentModeAllowed": true,
+	"icon": "face",
+	"difficulties": [
+		"NORMAL"
+	],
+	"parsedColor": -1,
+	"color": "#FFFFFF",
+	"name": "sadistic",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Sadistic",
+	"beatsPerMesure": 4,
+	"needsVoices": true,
+	"bpm": 215
+}

@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.8" name="hotelcave" folder="stages/cdi/">
+    <sprite name="bg"               x="370" y="100"   sprite="larrymine" antialiasing="false" scale="7.5"  />
+    <girlfriend />
+    <dad x="60" />
+    <boyfriend x="720"/>
+    <girlfriend x="0" y="0">
+		<property name="visible" type="bool" value="false" />
+	</girlfriend>
+</stage>

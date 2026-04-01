@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-character>
+<character isPlayer="true" flipX="true" holdTime="4" x="-70" y="367" scale="0.4" icon="bf" color="#89e7ff" camx="50" camy="100">
+   <anim name="idle" anim="BF idle dance" x="-12.5" y="0"/>
+   <anim name="singLEFT" anim="BF NOTE LEFT0" x="-10" y="-7.5"/>
+   <anim name="singDOWN" anim="BF NOTE DOWN0" x="-22.5" y="-50"/>
+   <anim name="singUP" anim="BF NOTE UP0" x="-55" y="27.5"/>
+   <anim name="singRIGHT" anim="BF NOTE RIGHT0" x="-57.5" y="-2.5"/>
+   <anim name="singLEFTmiss" anim="BF NOTE LEFT MISS" x="-15" y="12.5"/>
+   <anim name="singDOWNmiss" anim="BF NOTE DOWN MISS" x="-27.5" y="-22.5"/>
+   <anim name="singUPmiss" anim="BF NOTE UP MISS" x="-50" y="12.5"/>
+   <anim name="singRIGHTmiss" anim="BF NOTE RIGHT MISS" x="-52.5" y="17.5"/>
+
+</character>

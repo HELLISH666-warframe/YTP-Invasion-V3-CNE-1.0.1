@@ -1,0 +1,1 @@
+function update(elapsed) y = -120 + (Math.sin((Conductor.songPosition / 0.2) / 180) * 4);

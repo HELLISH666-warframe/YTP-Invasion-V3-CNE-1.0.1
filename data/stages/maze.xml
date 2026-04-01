@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.8" name="maze" folder="stages/weegee/">
+    <sprite name="bg"               x="-30" y="0"   sprite="maze"   scale="1.4"    scroll="0" />
+    <girlfriend x="500"/>
+    <dad x="100" camyoffset="40" camxoffset="50"/>
+    <boyfriend x="1000" camyoffset="-30" camxoffset="-125"/>
+</stage>

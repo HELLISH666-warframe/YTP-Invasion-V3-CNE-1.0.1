@@ -1,0 +1,6 @@
+<!DOCTYPE week SYSTEM "../../../_helpers/xml/week.dtd">
+
+<week name="DR. IVO ROBOTNIK" chars="none,none,none" sprite="week4">
+    <song>Snooping</song>
+    <song>Pingas</song>
+</week>

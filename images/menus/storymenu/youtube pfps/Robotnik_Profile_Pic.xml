@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Robotnik_Profile_Pic.png">
+	<!-- Created with Adobe Animate version 21.0.1.37179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Robotnik0001" x="0" y="0" width="251" height="250"/>
+	<SubTexture name="Robotnik0002" x="0" y="0" width="251" height="250"/>
+	<SubTexture name="Robotnik0003" x="251" y="0" width="251" height="250"/>
+	<SubTexture name="Robotnik0004" x="502" y="0" width="251" height="250"/>
+	<SubTexture name="Robotnik0005" x="502" y="0" width="251" height="250"/>
+	<SubTexture name="Robotnik0006" x="753" y="0" width="251" height="250"/>
+	<SubTexture name="Robotnik0007" x="753" y="0" width="251" height="250"/>
+	<SubTexture name="Robotnik0008" x="1004" y="0" width="251" height="250"/>
+	<SubTexture name="Robotnik0009" x="1004" y="0" width="251" height="250"/>
+	<SubTexture name="Robotnik0010" x="1004" y="0" width="251" height="250"/>
+	<SubTexture name="Robotnik0011" x="1004" y="0" width="251" height="250"/>
+	<SubTexture name="Robotnik0012" x="1004" y="0" width="251" height="250"/>
+	<SubTexture name="Robotnik0013" x="1004" y="0" width="251" height="250"/>
+	<SubTexture name="Robotnik0014" x="1255" y="0" width="251" height="250"/>
+	<SubTexture name="Robotnik0015" x="1255" y="0" width="251" height="250"/>
+	<SubTexture name="Robotnik0016" x="502" y="0" width="251" height="250"/>
+	<SubTexture name="Robotnik0017" x="502" y="0" width="251" height="250"/>
+	<SubTexture name="Robotnik0018" x="1506" y="0" width="251" height="250"/>
+	<SubTexture name="Robotnik0019" x="1757" y="0" width="251" height="250"/>
+	<SubTexture name="Robotnik0020" x="1757" y="0" width="251" height="250"/>
+</TextureAtlas>

@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character x="80" icon="Crusade_BF" y="440" isGF="false" scale="10" color="#FF6565" flipX="true" isPlayer="true" antialiasing="false" sprite="Crusade_BF">
+	<anim x="20" loop="false" y="-8" fps="24" anim="Idle" name="idle"/>
+	<anim x="20" loop="false" y="-8" fps="24" anim="Up Pose" name="singUP"/>
+	<anim x="20" loop="false" y="-8" fps="24" anim="Left Pose" name="singLEFT"/>
+	<anim x="20" loop="false" y="-8" fps="24" anim="Right Pose" name="singRIGHT"/>
+	<anim x="20" loop="false" y="-8" fps="24" anim="Down Pose" name="singDOWN"/>
+	<anim x="19" loop="false" y="-8" fps="24" anim="Miss Up" name="singUPmiss"/>
+	<anim x="20" loop="false" y="-8" fps="24" anim="Miss Left" name="singLEFTmiss"/>
+	<anim x="20" loop="false" y="-8" fps="24" anim="Miss Right" name="singRIGHTmiss"/>
+	<anim x="20" loop="false" y="-8" fps="24" anim="Miss Down" name="singDOWNmiss"/>
+</character>

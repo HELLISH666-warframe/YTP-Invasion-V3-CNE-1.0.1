@@ -1,0 +1,16 @@
+{
+	"opponentModeAllowed": true,
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"beatsPerMesure": 4,
+	"bpm": 150,
+	"difficulties": [
+		"NORMAL"
+	],
+	"needsVoices": true,
+	"parsedColor": -1,
+	"displayName": "Fire Flowa",
+	"icon": "malleo",
+	"name": "fire flowa",
+	"color": "#FFFFFF"
+}

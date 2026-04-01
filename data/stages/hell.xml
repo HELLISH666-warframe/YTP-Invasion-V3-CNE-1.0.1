@@ -1,0 +1,45 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.6" name="hell" folder="stages/hell/">
+    
+    <!-- PHASE ONE BG -->
+    <sprite name="sky1" x="190" y="-100" sprite="exesky" scroll="0.5" scale="4" antialiasing="false"/>
+       
+
+	<sprite name="fire" x="-200" y="-90" sprite="fire" antialiasing="false" scale="2" scrollx="0.8" loop="true">
+		<anim name="fire" anim="fire loop" fps="40" loop="true" x="0" y="0" />
+        <property name="blend" type="float" value="12" />
+	</sprite>
+ 
+    <!-- CHASE BGS -->
+      <sprite name="skychase1" x="-400" y="-235" sprite="skyrun" scroll="0.6" scale="1.9"/>
+      <sprite name="skychase2" x="-400" y="-235" sprite="sky2run" scroll="0.6" scale="1.9"/>
+
+
+
+
+    <!-- PHASE THREE BG -->
+    <sprite name="wall" x="190" y="-190" sprite="eggwall" scrollx="0.8" scale="4" antialiasing="false"/>
+   
+   
+    <girlfriend x="0" y="1000" scroll="1.0"/>
+    <dad x="-300" y="-200" camxoffset="180" camyoffset="50"/>
+    <boyfriend x="400" y="-200" camxoffset="-320" camyoffset="200"/>
+
+    <!-- PHASE ONE GROUND -->
+    <sprite name="ground" x="0" y="610" sprite="exeground" antialiasing="false" scale="4" scroll="1"/> 
+    <sprite name="groundchase1" x="-400" y="-200" sprite="grassrun" scroll="0.9" scale="1.9"/>
+
+    <!-- PHASE TWO GROUND -->
+    <sprite name="ground2" x="0" y="713" sprite="metalfloor" antialiasing="false" scale="6" scroll="1"/>
+    <sprite name="groundchase2" x="-400" y="-200" sprite="floorrun" scroll="0.9" scale="1.9"/>
+
+
+    <!-- PHASE THREE GROUND -->
+    
+    <sprite name="aura" x="185" y="-550" sprite="saiyan-aura" antialiasing="false" loop="true">
+		<anim name="aura" anim="saiyan-aura loop" fps="24" loop="true" x="0" y="0" />
+	</sprite>
+    <sprite name="ground3" x="0" y="624" sprite="eggfloor" antialiasing="false" scale="4" scroll="1"/>
+
+
+</stage>

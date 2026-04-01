@@ -1,0 +1,17 @@
+{
+	"opponentModeAllowed": false,
+	"icon": "morshu",
+	"difficulties": [
+		"NORMAL"
+	],
+	"parsedColor": -7376387,
+	"color": "#8F71FD",
+	"name": "richmas",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Richmas",
+	"beatsPerMesure": 4,
+	"beatsPerMeasure": 4,
+	"needsVoices": true,
+	"bpm": 150
+}

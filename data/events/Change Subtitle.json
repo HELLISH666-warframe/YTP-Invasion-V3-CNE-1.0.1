@@ -1,0 +1,34 @@
+{
+	"params": [
+		{
+			"name": "Subtitle",
+			"type": "String",
+			"defaultValue": ""
+		},
+		{
+			"name": "Color",
+			"type": "ColorWheel",
+			"defaultValue": "#FFFFFF"
+		},
+		{
+			"name": "Size",
+			"type": "Int(4,256,1)",
+			"defaultValue": 32
+		},
+		{
+			"name": "Font (file name)",
+			"type": "DropDown('Arial','Comic Sans MS','DS BIOS','Segoe UI','Mensa Condensed')",
+			"defaultValue": "Arial"
+		},
+		{
+			"name": "Y Offset",
+			"type": "Float(-720.0, 720.0, 0.001)",
+			"defaultValue": 0.0
+		},
+		{
+			"name": "Video subtitle?",
+			"type": "Bool",
+			"defaultValue": false
+		}
+	]
+}

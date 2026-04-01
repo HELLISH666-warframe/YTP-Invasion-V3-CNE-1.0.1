@@ -1,0 +1,1 @@
+function update(elapsed) x = 300 + (Math.sin((Conductor.songPosition / 5) / 140) * 100);

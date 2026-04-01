@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.8" name="morshushop" folder="stages/cdi/">
+
+	<boyfriend>
+        <property name="visible" type="bool" value="false"/>
+    </boyfriend>
+	<girlfriend>
+        <property name="visible" type="bool" value="false"/>
+    </girlfriend>
+
+	<sprite name="shop" antialiasing="false" x="0" y="200" sprite="shop" scale="4" updateHitbox="false" />
+
+	<dad />
+</stage>

@@ -1,0 +1,15 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="1" folder="stages/funkmix/" >
+
+    <sprite name="underwater" x="130" y="60" sprite="funkmixbg2" antialiasing="false" scale="6" updateHitbox="true"/>
+    <sprite name="objects" x="226" y="66" sprite="fmobjects" antialiasing="false" scale="6" loop="true" updateHitbox="true">
+		<anim name="objects" anim="fmobjects loop" fps="6" loop="true" x="0" y="0"/>
+	</sprite>
+
+
+    <dad  x="180" y="-208" camyoffset="200"/>
+    <boyfriend  x="688" y="-210" camyoffset="200" camxoffset="-150"/>
+    <girlfriend>
+        <property name="visible" type="bool" value="false"/>
+    </girlfriend>
+</stage>

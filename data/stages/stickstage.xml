@@ -1,0 +1,33 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.65" folder="stages/flipnote/" >
+
+    <sprite name="sun" x="-220"   y="-100" sprite="hatenasun" antialiasing="false" scale="4" updateHitbox="true"/>
+    <sprite name="dRagon" x="1500"   y="100" sprite="dragon" antialiasing="false" scale="4">
+        <anim name="fly" anim="dragon" fps="6" loop="true" x="0" y="0" />
+	</sprite>
+    <sprite name="mountainsfar" x="-230"   y="-80" sprite="farmountains" antialiasing="false" scale="4" updateHitbox="true"/>
+    <sprite name="mountainsnear" x="-230"   y="-80" sprite="nearmountains" antialiasing="false" scale="4" updateHitbox="true"/>
+    <sprite name="ground"   x="-230" y="660" sprite="hatenaground"  antialiasing="false" scale="4" updateHitbox="true"/>
+
+    <sprite name="gizmowall"   x="-230" y="20" sprite="gizmowall"  antialiasing="false" scale="4" updateHitbox="true"/>
+    <sprite name="gizmofloor"   x="-230" y="62" sprite="gizmofloor"  antialiasing="false" scale="4" updateHitbox="true"/>
+    <sprite name="boos"   x="-130" y="62" sprite="boos"  antialiasing="false" scale="3" updateHitbox="true">
+    	<anim name="bop" anim="boos" fps="24" loop="false" onBeat="true" x="0" y="0" />
+	</sprite>
+    
+    <sprite name="iphonebuildings"   x="-380" y="-280" sprite="iphonebuildings"  antialiasing="false" scale="5" updateHitbox="true" scroll="0.5"/>
+    <sprite name="iphonestore"   x="-380" y="-220" sprite="iphonestore"  antialiasing="false" scale="5" updateHitbox="true"/>
+    <sprite name="iphoneroad"   x="-380" y="-220" sprite="iphoneroad"  antialiasing="false" scale="5" updateHitbox="true"/>
+    
+    <sprite name="spotlight"   x="280" y="70" sprite="spotlight"  antialiasing="false" scale="4" updateHitbox="true"/>
+
+    <dad        x="-160"  camyoffset="70"  camxoffset="-100"/>
+    <boyfriend  x="760" camyoffset="70" camxoffset="50"/>
+    <sprite name="flag" x="-220"   y="-30" sprite="tornflag" antialiasing="false" scale="4" updateHitbox="true"/>
+    <sprite name="piano"   x="-230" y="62" sprite="piano"  antialiasing="false" scale="4" updateHitbox="true"/>
+    <sprite name="bomb"   x="-380" y="160" sprite="iphonebobomb"  antialiasing="false" scale="4" updateHitbox="true"/>
+    <sprite name="plant"   x="-380" y="160" sprite="iphoneplant"  antialiasing="false" scale="4" updateHitbox="true"/>
+
+
+
+</stage>

@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.75" name="gamerbg" folder="stages/sanic/">
+    <sprite name="sanicbg" x="-360" y="-300" sprite="bg" scale="1.5" antialiasing="false"/>  
+    <sprite name="sanicfloor" x="-360" y="480" sprite="floor" scale="1.5" antialiasing="false"/>   
+
+    <girlfriend x="-70" y="-207" scrollx="1.74" scrolly="1.10" camxoffset="120" />
+    <dad x="-400" y="-204" scrollx="2.32" scrolly="1.2" camxoffset="200" />
+    <boyfriend x="540" y="-204" scrollx="2.32" scrolly="1.2" camxoffset="-70"/>
+</stage>

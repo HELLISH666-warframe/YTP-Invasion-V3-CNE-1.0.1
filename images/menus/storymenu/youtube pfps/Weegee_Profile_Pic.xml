@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Weegee_Profile_Pic.png">
+	<!-- Created with Adobe Animate version 21.0.1.37179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Weegee0000" x="0" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0001" x="251" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0002" x="251" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0003" x="502" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0004" x="502" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0005" x="753" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0006" x="753" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0007" x="0" y="250" width="251" height="250"/>
+	<SubTexture name="Weegee0008" x="0" y="250" width="251" height="250"/>
+	<SubTexture name="Weegee0009" x="0" y="250" width="251" height="250"/>
+	<SubTexture name="Weegee0010" x="0" y="250" width="251" height="250"/>
+	<SubTexture name="Weegee0011" x="0" y="250" width="251" height="250"/>
+	<SubTexture name="Weegee0012" x="0" y="250" width="251" height="250"/>
+	<SubTexture name="Weegee0013" x="0" y="250" width="251" height="250"/>
+	<SubTexture name="Weegee0014" x="0" y="250" width="251" height="250"/>
+	<SubTexture name="Weegee0015" x="0" y="250" width="251" height="250"/>
+	<SubTexture name="Weegee0016" x="0" y="250" width="251" height="250"/>
+	<SubTexture name="Weegee0017" x="0" y="250" width="251" height="250"/>
+	<SubTexture name="Weegee0018" x="753" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0019" x="753" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0020" x="502" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0021" x="502" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0022" x="251" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0023" x="251" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0024" x="0" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0025" x="0" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0026" x="0" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0027" x="0" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0028" x="0" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0029" x="0" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0030" x="0" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0031" x="0" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0032" x="0" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0033" x="0" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0034" x="0" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0035" x="0" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0036" x="0" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0037" x="0" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0038" x="0" y="0" width="251" height="250"/>
+	<SubTexture name="Weegee0039" x="0" y="0" width="251" height="250"/>
+</TextureAtlas>

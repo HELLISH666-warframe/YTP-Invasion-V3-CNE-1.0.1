@@ -1,0 +1,4 @@
+<!DOCTYPE codename-engine-character>
+<character x="-860" icon="hiver" y="-120" isGF="false" color="#392728" isPlayer="false" sprite="insignificant" camy="-120">
+	<anim x="0" loop="false" y="30" fps="24" anim="insignificantant" name="idle"/>
+</character>

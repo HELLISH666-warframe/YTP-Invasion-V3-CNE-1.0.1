@@ -1,0 +1,15 @@
+{
+	"opponentModeAllowed": false,
+	"difficulties": [
+		"NORMAL"
+	],
+	"icon": "littleyee",
+	"parsedColor": -1,
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"beatsPerMesure": 4,
+	"displayName": "Important",
+	"needsVoices": true,
+	"bpm": 159,
+	"name": "important"
+}

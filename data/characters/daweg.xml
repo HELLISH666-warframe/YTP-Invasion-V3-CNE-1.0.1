@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" icon="daweg" camx="0" y="80" isGF="false" scale="1.8" camy="100" color="#000000" isPlayer="false" holdTime="4.9" sprite="daweg">
+	<anim x="0" loop="false" y="-10" fps="24" anim="daweg idle" name="idle"/>
+	<anim x="21" loop="false" y="-30" fps="24" anim="daweg up" name="singUP"/>
+	<anim x="12" loop="false" y="-10" fps="24" anim="daweg left" name="singLEFT"/>
+	<anim x="-1" loop="false" y="-21" fps="24" anim="daweg right" name="singRIGHT"/>
+	<anim x="-5" loop="false" y="-12" fps="24" anim="daweg down" name="singDOWN"/>
+</character>

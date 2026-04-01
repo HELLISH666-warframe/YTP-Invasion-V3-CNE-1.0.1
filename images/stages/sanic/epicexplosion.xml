@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="epicexplosion.png">
+<SubTexture name="epicexplosion boom0000" x="485" y="386" width="45" height="46" frameX="-37" frameY="-48" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0001" x="252" y="433" width="90" height="75" frameX="-26" frameY="-29" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0002" x="485" y="0" width="107" height="99" frameX="-17" frameY="-11" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0003" x="0" y="0" width="121" height="112" frameX="-7" frameY="-7" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0004" x="121" y="0" width="122" height="112" frameX="-6" frameY="-5" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0005" x="0" y="112" width="121" height="108" frameX="-6" frameY="-5" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0006" x="122" y="220" width="123" height="106" frameX="-4" frameY="-4" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0007" x="0" y="220" width="122" height="107" frameX="-4" frameY="-2" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0008" x="243" y="108" width="121" height="107" frameX="-4" frameY="-1" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0009" x="121" y="112" width="121" height="108" frameX="-3" frameY="0" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0010" x="243" y="0" width="121" height="108" frameX="-3" frameY="0" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0011" x="364" y="0" width="121" height="106" frameX="-2" frameY="-2" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0012" x="0" y="327" width="122" height="106" frameX="-1" frameY="-2" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0013" x="122" y="327" width="123" height="104" frameX="0" frameY="-2" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0014" x="364" y="211" width="121" height="104" frameX="-2" frameY="-3" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0015" x="364" y="106" width="115" height="105" frameX="-4" frameY="-2" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0016" x="345" y="327" width="108" height="102" frameX="-8" frameY="-4" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0017" x="245" y="220" width="103" height="104" frameX="-10" frameY="-2" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0018" x="245" y="327" width="100" height="104" frameX="-10" frameY="-1" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0019" x="485" y="197" width="98" height="96" frameX="-10" frameY="-9" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0020" x="485" y="99" width="96" height="98" frameX="-10" frameY="-5" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0021" x="485" y="293" width="89" height="93" frameX="-13" frameY="-10" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0022" x="0" y="433" width="86" height="91" frameX="-14" frameY="-12" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0023" x="86" y="433" width="85" height="88" frameX="-13" frameY="-11" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0024" x="342" y="433" width="82" height="75" frameX="-14" frameY="-21" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0025" x="171" y="433" width="81" height="76" frameX="-14" frameY="-19" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0026" x="424" y="433" width="83" height="72" frameX="-13" frameY="-19" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0027" x="507" y="433" width="80" height="60" frameX="-13" frameY="-19" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0028" x="0" y="524" width="77" height="41" frameX="-16" frameY="-17" frameWidth="128" frameHeight="119" />
+<SubTexture name="epicexplosion boom0029" x="0" y="0" width="1" height="1" frameX="1" frameY="1" frameWidth="1" frameHeight="1" />
+</TextureAtlas>

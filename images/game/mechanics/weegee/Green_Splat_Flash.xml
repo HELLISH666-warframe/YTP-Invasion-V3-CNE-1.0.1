@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Green Splat Flash.png">
+	<!-- Created with Adobe Animate version 21.0.1.37179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Splat Green Flash instance 10000" x="5" y="5" width="2007" height="1067" pivotX="0" pivotY="0" frameX="0" frameY="-127" frameWidth="2007" frameHeight="1321"/>
+	<SubTexture name="Splat Green Flash instance 10001" x="2017" y="5" width="1783" height="1321" frameX="-112" frameY="0" frameWidth="2007" frameHeight="1321"/>
+	<SubTexture name="Splat Green Flash instance 10002" x="3805" y="5" width="1781" height="1065" frameX="-113" frameY="-128" frameWidth="2007" frameHeight="1321"/>
+	<SubTexture name="Splat Green Flash instance 10003" x="5591" y="5" width="1810" height="1082" frameX="-99" frameY="-120" frameWidth="2007" frameHeight="1321"/>
+	<SubTexture name="Splat Green Flash instance 10004" x="5" y="1331" width="1836" height="1098" frameX="-86" frameY="-112" frameWidth="2007" frameHeight="1321"/>
+	<SubTexture name="Splat Green Flash instance 10005" x="1846" y="1331" width="1858" height="1110" frameX="-75" frameY="-106" frameWidth="2007" frameHeight="1321"/>
+	<SubTexture name="Splat Green Flash instance 10006" x="3709" y="1331" width="1878" height="1122" frameX="-65" frameY="-100" frameWidth="2007" frameHeight="1321"/>
+	<SubTexture name="Splat Green Flash instance 10007" x="5592" y="1331" width="1896" height="1132" frameX="-56" frameY="-95" frameWidth="2007" frameHeight="1321"/>
+	<SubTexture name="Splat Green Flash instance 10008" x="5" y="2468" width="1910" height="1140" frameX="-49" frameY="-91" frameWidth="2007" frameHeight="1321"/>
+	<SubTexture name="Splat Green Flash instance 10009" x="1920" y="2468" width="1920" height="1146" frameX="-44" frameY="-88" frameWidth="2007" frameHeight="1321"/>
+	<SubTexture name="Splat Green Flash instance 10010" x="3845" y="2468" width="1928" height="1152" frameX="-40" frameY="-85" frameWidth="2007" frameHeight="1321"/>
+	<SubTexture name="Splat Green Flash instance 10011" x="5778" y="2468" width="1932" height="1154" frameX="-38" frameY="-84" frameWidth="2007" frameHeight="1321"/>
+	<SubTexture name="Splat Green Flash instance 10012" x="5778" y="2468" width="1932" height="1154" frameX="-37" frameY="-84" frameWidth="2007" frameHeight="1321"/>
+	<SubTexture name="Splat Green Flash instance 10013" x="1" y="1" width="1" height="1" frameX="1" frameY="1" frameWidth="1" frameHeight="1"/>
+</TextureAtlas>

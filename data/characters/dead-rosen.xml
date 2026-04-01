@@ -1,0 +1,6 @@
+<!DOCTYPE codename-engine-character>
+<character isPlayer="true" flipX="true" holdTime="4" x="-390" y="100" scale="1.6">
+
+   <anim name="firstDeath" anim="death" x="0" y="0"/>
+
+</character>

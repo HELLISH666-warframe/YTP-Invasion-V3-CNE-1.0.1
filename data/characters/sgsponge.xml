@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" icon="sgsponge" y="0" isGF="true" scale="0.5" color="#36BFFF" isPlayer="false" holdTime="5" sprite="sgsponge">
+	<anim x="-7" loop="false" y="0" fps="24" anim="idle" name="idle"/>
+	<anim x="126" loop="false" y="48" fps="24" anim="left" name="singLEFT"/>
+	<anim x="-27" loop="false" y="-87" fps="24" anim="down" name="singDOWN"/>
+	<anim x="-26" loop="false" y="83" fps="24" anim="up" name="singUP"/>
+	<anim x="-308" loop="false" y="62" fps="24" anim="right" name="singRIGHT"/>
+	<anim x="128" loop="false" y="248" fps="24" anim="christmas line" name="christmas"/>
+	<anim x="-16" loop="false" y="2" fps="24" anim="oh no" name="ohno"/>
+</character>

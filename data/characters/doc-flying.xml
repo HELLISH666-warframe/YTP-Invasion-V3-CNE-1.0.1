@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character isPlayer="false" flipX="false" x="-70" y="-90" camy="150" camx="130" icon="doc" color="#ff6600">
+    <anim name="idle"      anim="idle"      fps="24" loop="false" x="0" y="0"/>
+    <anim name="singUP"    anim="up"  fps="24" loop="false" x="148" y="-56"/>
+    <anim name="singLEFT"  anim="left"  fps="24" loop="false" x="90" y="60"/>
+    <anim name="singRIGHT" anim="right" fps="24" loop="false" x="-54" y="-67"/>
+    <anim name="singDOWN"  anim="down"  fps="24" loop="false" x="62" y="24"/>
+</character>

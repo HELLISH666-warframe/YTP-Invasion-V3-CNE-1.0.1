@@ -1,0 +1,15 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.7" name="lamp" folder="stages/doc/">
+    <sprite name="floor"   x="-400" y="-70"    sprite="doc oct floor"   scale="1.1" scrollx="0.8"/>
+    <sprite name="objects"   x="-297" y="190"    sprite="objects"   scale="1.1" scrollx="0.9" />
+    <sprite name="stuff"   x="1015" y="370"    sprite="letthatsinkin"  scale="1.1" scrollx="0.9" />
+    <sprite name="stuffRandal"   x="970" y="175"    sprite="randal"  scale="1.1" scrollx="0.9">
+    	<anim name="bop" anim="randal" fps="24" loop="false" onBeat="true" x="0" y="0" />
+	</sprite>
+
+    
+   
+    <girlfriend x="315" y="106" camxoffset="30" camyoffset="100"/>
+    <dad x="-200" y="36"/>
+    <boyfriend x="830" y="46" camxoffset="-125" camyoffset="-40"/>
+</stage>

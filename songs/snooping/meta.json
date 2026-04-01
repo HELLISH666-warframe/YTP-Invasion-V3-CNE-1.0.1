@@ -1,0 +1,16 @@
+{
+	"opponentModeAllowed": true,
+	"difficulties": [
+		"NORMAL"
+	],
+	"icon": "robotnik",
+	"parsedColor": -1,
+	"coopAllowed": true,
+	"name": "snooping",
+	"color": "#FFFFFF",
+	"stepsPerBeat": 4,
+	"beatsPerMesure": 4,
+	"displayName": "Snooping",
+	"needsVoices": true,
+	"bpm": 185
+}

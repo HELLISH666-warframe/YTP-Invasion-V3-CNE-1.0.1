@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="hiver_alt.png">
+	<!-- Created with Adobe Animate version 21.0.1.37179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="hiver alt down0000" x="0" y="0" width="1835" height="1149" frameX="-45" frameY="-39" frameWidth="1919" frameHeight="1192"/>
+	<SubTexture name="hiver alt down0001" x="0" y="0" width="1835" height="1149" frameX="-45" frameY="-39" frameWidth="1919" frameHeight="1192"/>
+	<SubTexture name="hiver alt down0002" x="1835" y="0" width="1878" height="1158" frameX="-19" frameY="-32" frameWidth="1919" frameHeight="1192"/>
+	<SubTexture name="hiver alt down0003" x="1835" y="0" width="1878" height="1158" frameX="-19" frameY="-32" frameWidth="1919" frameHeight="1192"/>
+	<SubTexture name="hiver alt down0004" x="3713" y="0" width="1907" height="1175" frameX="-5" frameY="-16" frameWidth="1919" frameHeight="1192"/>
+	<SubTexture name="hiver alt down0005" x="3713" y="0" width="1907" height="1175" frameX="-5" frameY="-16" frameWidth="1919" frameHeight="1192"/>
+	<SubTexture name="hiver alt down0006" x="5620" y="0" width="1919" height="1188" frameX="0" frameY="-4" frameWidth="1919" frameHeight="1192"/>
+	<SubTexture name="hiver alt down0007" x="5620" y="0" width="1919" height="1188" frameX="0" frameY="-4" frameWidth="1919" frameHeight="1192"/>
+	<SubTexture name="hiver alt down0008" x="0" y="1188" width="1919" height="1192"/>
+	<SubTexture name="hiver alt down0009" x="0" y="1188" width="1919" height="1192"/>
+	<SubTexture name="hiver alt down0010" x="0" y="1188" width="1919" height="1192"/>
+	<SubTexture name="hiver alt down0011" x="0" y="1188" width="1919" height="1192"/>
+	<SubTexture name="hiver alt down0012" x="0" y="1188" width="1919" height="1192"/>
+	<SubTexture name="hiver alt down0013" x="0" y="1188" width="1919" height="1192"/>
+	<SubTexture name="hiver alt idle0000" x="1919" y="1188" width="1881" height="1285" frameX="0" frameY="-32" frameWidth="1881" frameHeight="1317"/>
+	<SubTexture name="hiver alt idle0001" x="1919" y="1188" width="1881" height="1285" frameX="0" frameY="-32" frameWidth="1881" frameHeight="1317"/>
+	<SubTexture name="hiver alt idle0002" x="3800" y="1188" width="1864" height="1289" frameX="-8" frameY="-28" frameWidth="1881" frameHeight="1317"/>
+	<SubTexture name="hiver alt idle0003" x="3800" y="1188" width="1864" height="1289" frameX="-8" frameY="-28" frameWidth="1881" frameHeight="1317"/>
+	<SubTexture name="hiver alt idle0004" x="5664" y="1188" width="1861" height="1310" frameX="-10" frameY="-7" frameWidth="1881" frameHeight="1317"/>
+	<SubTexture name="hiver alt idle0005" x="5664" y="1188" width="1861" height="1310" frameX="-10" frameY="-7" frameWidth="1881" frameHeight="1317"/>
+	<SubTexture name="hiver alt idle0006" x="0" y="2498" width="1860" height="1314" frameX="-10" frameY="-2" frameWidth="1881" frameHeight="1317"/>
+	<SubTexture name="hiver alt idle0007" x="0" y="2498" width="1860" height="1314" frameX="-10" frameY="-2" frameWidth="1881" frameHeight="1317"/>
+	<SubTexture name="hiver alt idle0008" x="1860" y="2498" width="1860" height="1316" frameX="-10" frameY="0" frameWidth="1881" frameHeight="1317"/>
+	<SubTexture name="hiver alt idle0009" x="1860" y="2498" width="1860" height="1316" frameX="-10" frameY="0" frameWidth="1881" frameHeight="1317"/>
+	<SubTexture name="hiver alt idle0010" x="1860" y="2498" width="1860" height="1316" frameX="-10" frameY="0" frameWidth="1881" frameHeight="1317"/>
+	<SubTexture name="hiver alt idle0011" x="1860" y="2498" width="1860" height="1316" frameX="-10" frameY="0" frameWidth="1881" frameHeight="1317"/>
+	<SubTexture name="hiver alt idle0012" x="1860" y="2498" width="1860" height="1316" frameX="-10" frameY="0" frameWidth="1881" frameHeight="1317"/>
+	<SubTexture name="hiver alt idle0013" x="1860" y="2498" width="1860" height="1316" frameX="-10" frameY="0" frameWidth="1881" frameHeight="1317"/>
+	<SubTexture name="hiver alt left0000" x="3720" y="2498" width="1881" height="1361" frameX="0" frameY="-11" frameWidth="1925" frameHeight="1372"/>
+	<SubTexture name="hiver alt left0001" x="3720" y="2498" width="1881" height="1361" frameX="0" frameY="-11" frameWidth="1925" frameHeight="1372"/>
+	<SubTexture name="hiver alt left0002" x="5601" y="2498" width="1865" height="1368" frameX="-40" frameY="-4" frameWidth="1925" frameHeight="1372"/>
+	<SubTexture name="hiver alt left0003" x="5601" y="2498" width="1865" height="1368" frameX="-40" frameY="-4" frameWidth="1925" frameHeight="1372"/>
+	<SubTexture name="hiver alt left0004" x="0" y="3866" width="1875" height="1371" frameX="-44" frameY="-1" frameWidth="1925" frameHeight="1372"/>
+	<SubTexture name="hiver alt left0005" x="0" y="3866" width="1875" height="1371" frameX="-44" frameY="-1" frameWidth="1925" frameHeight="1372"/>
+	<SubTexture name="hiver alt left0006" x="1875" y="3866" width="1881" height="1371" frameX="-44" frameY="-1" frameWidth="1925" frameHeight="1372"/>
+	<SubTexture name="hiver alt left0007" x="1875" y="3866" width="1881" height="1371" frameX="-44" frameY="-1" frameWidth="1925" frameHeight="1372"/>
+	<SubTexture name="hiver alt left0008" x="3756" y="3866" width="1881" height="1372" frameX="-44" frameY="0" frameWidth="1925" frameHeight="1372"/>
+	<SubTexture name="hiver alt left0009" x="3756" y="3866" width="1881" height="1372" frameX="-44" frameY="0" frameWidth="1925" frameHeight="1372"/>
+	<SubTexture name="hiver alt left0010" x="3756" y="3866" width="1881" height="1372" frameX="-44" frameY="0" frameWidth="1925" frameHeight="1372"/>
+	<SubTexture name="hiver alt left0011" x="3756" y="3866" width="1881" height="1372" frameX="-44" frameY="0" frameWidth="1925" frameHeight="1372"/>
+	<SubTexture name="hiver alt left0012" x="3756" y="3866" width="1881" height="1372" frameX="-44" frameY="0" frameWidth="1925" frameHeight="1372"/>
+	<SubTexture name="hiver alt left0013" x="3756" y="3866" width="1881" height="1372" frameX="-44" frameY="0" frameWidth="1925" frameHeight="1372"/>
+	<SubTexture name="hiver alt right0000" x="5637" y="3866" width="1980" height="1263" frameX="-36" frameY="-15" frameWidth="2016" frameHeight="1278"/>
+	<SubTexture name="hiver alt right0001" x="5637" y="3866" width="1980" height="1263" frameX="-36" frameY="-15" frameWidth="2016" frameHeight="1278"/>
+	<SubTexture name="hiver alt right0002" x="0" y="5238" width="1979" height="1273" frameX="-15" frameY="-5" frameWidth="2016" frameHeight="1278"/>
+	<SubTexture name="hiver alt right0003" x="0" y="5238" width="1979" height="1273" frameX="-15" frameY="-5" frameWidth="2016" frameHeight="1278"/>
+	<SubTexture name="hiver alt right0004" x="1979" y="5238" width="1978" height="1276" frameX="-5" frameY="-2" frameWidth="2016" frameHeight="1278"/>
+	<SubTexture name="hiver alt right0005" x="1979" y="5238" width="1978" height="1276" frameX="-5" frameY="-2" frameWidth="2016" frameHeight="1278"/>
+	<SubTexture name="hiver alt right0006" x="3957" y="5238" width="1978" height="1277" frameX="0" frameY="-1" frameWidth="2016" frameHeight="1278"/>
+	<SubTexture name="hiver alt right0007" x="3957" y="5238" width="1978" height="1277" frameX="0" frameY="-1" frameWidth="2016" frameHeight="1278"/>
+	<SubTexture name="hiver alt right0008" x="5935" y="5238" width="1978" height="1278" frameX="0" frameY="0" frameWidth="2016" frameHeight="1278"/>
+	<SubTexture name="hiver alt right0009" x="5935" y="5238" width="1978" height="1278" frameX="0" frameY="0" frameWidth="2016" frameHeight="1278"/>
+	<SubTexture name="hiver alt right0010" x="5935" y="5238" width="1978" height="1278" frameX="0" frameY="0" frameWidth="2016" frameHeight="1278"/>
+	<SubTexture name="hiver alt right0011" x="5935" y="5238" width="1978" height="1278" frameX="0" frameY="0" frameWidth="2016" frameHeight="1278"/>
+	<SubTexture name="hiver alt right0012" x="5935" y="5238" width="1978" height="1278" frameX="0" frameY="0" frameWidth="2016" frameHeight="1278"/>
+	<SubTexture name="hiver alt right0013" x="5935" y="5238" width="1978" height="1278" frameX="0" frameY="0" frameWidth="2016" frameHeight="1278"/>
+	<SubTexture name="hiver alt up0000" x="0" y="6516" width="1895" height="1622"/>
+	<SubTexture name="hiver alt up0001" x="0" y="6516" width="1895" height="1622"/>
+	<SubTexture name="hiver alt up0002" x="1895" y="6516" width="1886" height="1591" frameX="-6" frameY="-31" frameWidth="1895" frameHeight="1622"/>
+	<SubTexture name="hiver alt up0003" x="1895" y="6516" width="1886" height="1591" frameX="-6" frameY="-31" frameWidth="1895" frameHeight="1622"/>
+	<SubTexture name="hiver alt up0004" x="3781" y="6516" width="1883" height="1573" frameX="-8" frameY="-49" frameWidth="1895" frameHeight="1622"/>
+	<SubTexture name="hiver alt up0005" x="3781" y="6516" width="1883" height="1573" frameX="-8" frameY="-49" frameWidth="1895" frameHeight="1622"/>
+	<SubTexture name="hiver alt up0006" x="5664" y="6516" width="1883" height="1563" frameX="-8" frameY="-59" frameWidth="1895" frameHeight="1622"/>
+	<SubTexture name="hiver alt up0007" x="5664" y="6516" width="1883" height="1563" frameX="-8" frameY="-59" frameWidth="1895" frameHeight="1622"/>
+</TextureAtlas>

@@ -1,0 +1,16 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" y="350" color="#00FFFF" flipX="true" isPlayer="true" gameOverChar="bf-sanic" antialiasing="false">
+	<anim x="-5" loop="false" y="0" fps="24" anim="BF idle dance" name="idle"/>
+	<anim x="-89" loop="false" y="127" fps="24" anim="BF NOTE UP0" name="singUP"/>
+	<anim x="-28" loop="false" y="0" fps="24" anim="BF NOTE LEFT0" name="singLEFT"/>
+	<anim x="-70" loop="false" y="-5" fps="24" anim="BF NOTE RIGHT0" name="singRIGHT"/>
+	<anim x="-50" loop="false" y="-60" fps="24" anim="BF NOTE DOWN0" name="singDOWN"/>
+	<anim x="-66" loop="false" y="127" fps="24" anim="BF NOTE UP MISS" name="singUPmiss"/>
+	<anim x="6" loop="false" y="65" fps="24" anim="BF NOTE LEFT MISS" name="singLEFTmiss"/>
+	<anim x="-3" loop="false" y="49" fps="24" anim="BF NOTE RIGHT MISS" name="singRIGHTmiss"/>
+	<anim x="-65" loop="false" y="11" fps="24" anim="BF NOTE DOWN MISS" name="singDOWNmiss"/>
+	<anim x="37" loop="false" y="-6" fps="24" anim="BF dies" name="firstDeath"/>
+	<anim x="37" loop="false" y="5" fps="24" anim="BF Dead Loop" name="deathLoop"/>
+	<anim x="68" loop="false" y="-12" fps="24" anim="BF Dead confirm" name="deathConfirm"/>
+	<anim x="-43" loop="false" y="15" fps="24" anim="boyfriend dodge" name="dodge"/>
+</character>

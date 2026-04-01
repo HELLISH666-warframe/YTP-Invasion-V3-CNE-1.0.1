@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="-400" icon="bf" y="-20" isGF="false" camy="80" color="#89e7ff" isPlayer="true" flipX="true" sprite="sandwichbf">
+	<anim x="0" loop="false" y="0" fps="24" anim="sandwichidle" name="idle"/>
+	<anim x="-5" loop="false" y="0" fps="24" anim="sandwichup" name="singUP"/>
+	<anim x="5" loop="false" y="0" fps="24" anim="sandwichleft" name="singLEFT"/>
+	<anim x="4" loop="false" y="0" fps="24" anim="sandwichright" name="singRIGHT"/>
+	<anim x="13" loop="false" y="0" fps="24" anim="sandwichdown" name="singDOWN"/>
+</character>

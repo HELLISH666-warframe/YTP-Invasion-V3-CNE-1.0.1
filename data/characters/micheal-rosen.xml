@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-character>
+<character isPlayer="true" flipX="true" holdTime="6" y="80" x="80" camx="50" camy="-180" scale="0.8" gameOverChar="dead-rosen" color="#6da2c2" >
+   <anim name="idle" anim="idle" x="-6" y="0" loop="false"/>
+   <anim name="singLEFT" anim="left" x="335" y="46"/>
+   <anim name="singDOWN" anim="down" x="144" y="34"/>
+   <anim name="singUP" anim="up" x="-33" y="156"/>
+   <anim name="singRIGHT" anim="right" x="-91" y="19"/>
+   <anim name="singLEFTmiss" anim="missleft" x="335" y="46"/>
+   <anim name="singDOWNmiss" anim="missdown" x="144" y="34"/>
+   <anim name="singUPmiss" anim="missup" x="-33" y="156"/>
+   <anim name="singRIGHTmiss" anim="missright" x="-91" y="19"/>
+
+</character>

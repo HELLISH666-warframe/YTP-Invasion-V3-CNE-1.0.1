@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="sandwichbf.png" width="4346" height="1392">
+	<SubTexture name="sandwichdown0000" x="1" y="1" width="774" height="653" frameX="-452" frameY="-67" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichdown0001" x="1" y="1" width="774" height="653" frameX="-452" frameY="-67" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichdown0002" x="779" y="644" width="713" height="664" frameX="-457" frameY="-56" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichdown0003" x="779" y="644" width="713" height="664" frameX="-457" frameY="-56" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichdown0004" x="779" y="644" width="713" height="664" frameX="-457" frameY="-56" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichdown0005" x="779" y="644" width="713" height="664" frameX="-457" frameY="-56" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichidle0000" x="779" y="1" width="722" height="639" frameX="-436" frameY="-81" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichidle0001" x="779" y="1" width="722" height="639" frameX="-436" frameY="-81" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichidle0002" x="2925" y="701" width="697" height="672" frameX="-465" frameY="-48" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichidle0003" x="2925" y="701" width="697" height="672" frameX="-465" frameY="-48" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichidle0004" x="1" y="658" width="710" height="691" frameX="-466" frameY="-29" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichidle0005" x="1" y="658" width="710" height="691" frameX="-466" frameY="-29" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichidle0006" x="3638" y="1" width="707" height="688" frameX="-466" frameY="-32" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichidle0007" x="3638" y="1" width="707" height="688" frameX="-466" frameY="-32" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichidle0008" x="1" y="658" width="710" height="691" frameX="-466" frameY="-29" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichidle0009" x="1" y="658" width="710" height="691" frameX="-466" frameY="-29" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichidle0010" x="3638" y="1" width="707" height="688" frameX="-466" frameY="-32" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichidle0011" x="3638" y="1" width="707" height="688" frameX="-466" frameY="-32" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichidle0012" x="1" y="658" width="710" height="691" frameX="-466" frameY="-29" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichidle0013" x="1" y="658" width="710" height="691" frameX="-466" frameY="-29" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichleft0000" x="3638" y="693" width="706" height="698" frameX="-458" frameY="-22" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichleft0001" x="3638" y="693" width="706" height="698" frameX="-458" frameY="-22" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichleft0002" x="2925" y="1" width="709" height="696" frameX="-464" frameY="-24" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichleft0003" x="2925" y="1" width="709" height="696" frameX="-464" frameY="-24" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichleft0004" x="2925" y="1" width="709" height="696" frameX="-464" frameY="-24" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichleft0005" x="2925" y="1" width="709" height="696" frameX="-464" frameY="-24" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichright0000" x="2214" y="715" width="660" height="661" frameX="-516" frameY="-59" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichright0001" x="2214" y="715" width="660" height="661" frameX="-516" frameY="-59" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichright0002" x="1496" y="725" width="661" height="661" frameX="-508" frameY="-59" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichright0003" x="1496" y="725" width="661" height="661" frameX="-508" frameY="-59" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichright0004" x="1496" y="725" width="661" height="661" frameX="-508" frameY="-59" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichright0005" x="1496" y="725" width="661" height="661" frameX="-508" frameY="-59" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichup0000" x="1505" y="1" width="705" height="720" frameX="-476" frameY="-0" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichup0001" x="1505" y="1" width="705" height="720" frameX="-476" frameY="-0" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichup0002" x="2214" y="1" width="707" height="710" frameX="-473" frameY="-10" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichup0003" x="2214" y="1" width="707" height="710" frameX="-473" frameY="-10" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichup0004" x="2214" y="1" width="707" height="710" frameX="-473" frameY="-10" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="sandwichup0005" x="2214" y="1" width="707" height="710" frameX="-473" frameY="-10" frameWidth="1280" frameHeight="720"/>
+</TextureAtlas>

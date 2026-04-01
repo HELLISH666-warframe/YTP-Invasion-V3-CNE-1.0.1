@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="sanic-splash.png">
+<SubTexture name="sanic-splash hitmarkd0000" x="0" y="0" width="72" height="72" frameX="0" frameY="0" frameWidth="72" frameHeight="72" />
+<SubTexture name="sanic-splash hitmarkd0001" x="72" y="0" width="72" height="72" frameX="0" frameY="0" frameWidth="72" frameHeight="72" />
+</TextureAtlas>

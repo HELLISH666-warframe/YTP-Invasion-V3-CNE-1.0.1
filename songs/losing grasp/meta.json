@@ -1,0 +1,16 @@
+{
+	"opponentModeAllowed": true,
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"beatsPerMesure": 4,
+	"bpm": 200,
+	"difficulties": [
+		"NORMAL"
+	],
+	"needsVoices": true,
+	"parsedColor": -1,
+	"displayName": "Losing Grasp",
+	"icon": "face",
+	"name": "losing grasp",
+	"color": "#FFFFFF"
+}

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="star.png">
+<SubTexture name="star idle0000" x="0" y="0" width="141" height="139" frameX="0" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0001" x="141" y="0" width="141" height="139" frameX="0" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0002" x="0" y="139" width="141" height="139" frameX="0" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0003" x="141" y="139" width="141" height="139" frameX="0" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0004" x="282" y="0" width="139" height="139" frameX="-1" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0005" x="282" y="139" width="135" height="139" frameX="-3" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0006" x="0" y="278" width="131" height="139" frameX="-5" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0007" x="131" y="278" width="127" height="139" frameX="-7" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0008" x="258" y="278" width="121" height="139" frameX="-10" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0009" x="421" y="0" width="115" height="139" frameX="-13" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0010" x="421" y="139" width="109" height="139" frameX="-16" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0011" x="421" y="278" width="101" height="139" frameX="-20" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0012" x="536" y="0" width="93" height="139" frameX="-24" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0013" x="536" y="139" width="85" height="139" frameX="-28" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0014" x="536" y="278" width="77" height="139" frameX="-32" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0015" x="0" y="417" width="67" height="139" frameX="-37" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0016" x="743" y="139" width="59" height="138" frameX="-41" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0017" x="802" y="139" width="51" height="138" frameX="-45" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0018" x="743" y="415" width="45" height="137" frameX="-48" frameY="-2" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0019" x="788" y="415" width="42" height="137" frameX="-49" frameY="-2" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0020" x="830" y="415" width="44" height="137" frameX="-48" frameY="-2" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0021" x="743" y="277" width="50" height="138" frameX="-45" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0022" x="793" y="277" width="57" height="138" frameX="-42" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0023" x="67" y="417" width="66" height="139" frameX="-37" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0024" x="133" y="417" width="74" height="139" frameX="-33" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0025" x="207" y="417" width="83" height="139" frameX="-29" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0026" x="290" y="417" width="92" height="139" frameX="-24" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0027" x="382" y="417" width="100" height="139" frameX="-20" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0028" x="482" y="417" width="107" height="139" frameX="-17" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0029" x="629" y="0" width="114" height="139" frameX="-13" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0030" x="0" y="556" width="120" height="139" frameX="-10" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0031" x="120" y="556" width="126" height="139" frameX="-7" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0032" x="246" y="556" width="131" height="139" frameX="-5" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0033" x="377" y="556" width="135" height="139" frameX="-3" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0034" x="512" y="556" width="138" height="139" frameX="-1" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0035" x="743" y="0" width="140" height="139" frameX="0" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0036" x="0" y="695" width="141" height="139" frameX="0" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0037" x="141" y="695" width="141" height="139" frameX="0" frameY="-1" frameWidth="142" frameHeight="142" />
+<SubTexture name="star idle0038" x="282" y="695" width="141" height="139" frameX="0" frameY="-1" frameWidth="142" frameHeight="142" />
+</TextureAtlas>

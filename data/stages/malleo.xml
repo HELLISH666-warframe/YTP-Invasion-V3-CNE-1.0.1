@@ -1,0 +1,19 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.62" name="malleo" folder="stages/malleo/">
+    <sprite name="malleobg" x="-150" y="-50" sprite="malleobg" scale="2.1"/>
+    <sprite name="mimbg" x="350" y="230" sprite="mimbg" scale="10" antialiasing="false"/>
+    <sprite name="penguin" x="290" y="530" sprite="Penguin" scale="10" antialiasing="false">
+        <anim name="bop" anim="Idle" fps="24" loop="false"/>
+	</sprite>
+
+    <boyfriend x="850" y="130" camxoffset="-230" camyoffset="-180"/>
+    <girlfriend x="-100" y="90"/>
+    <dad x="-320" y="50" camxoffset="150"/>
+
+    <sprite name="malleofg" x="-150" y="-50" sprite="malleofg" scale="2.1"/>
+    <sprite name="malleooverlay" x="-150" y="-50" sprite="malleooverlay" scale="2.1">
+      <property name="blend" type="float" value="11" />
+	</sprite>
+
+
+</stage>

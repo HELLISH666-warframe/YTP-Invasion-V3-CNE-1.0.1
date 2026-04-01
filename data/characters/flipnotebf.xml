@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character x="210" icon="flipnotebf" y="400" isGF="false" scale="3" color="#0041FF" flipX="true" isPlayer="true" antialiasing="false" sprite="flipnotebf">
+	<anim x="0" loop="false" y="-1" fps="20" anim="bf left pose" name="singLEFT"/>
+	<anim x="0" loop="false" y="0" fps="20" anim="bf down pose" name="singDOWN"/>
+	<anim x="0" loop="false" y="0" fps="20" anim="bf up pose" name="singUP"/>
+	<anim x="0" loop="false" y="0" fps="20" anim="bf right pose" name="singRIGHT"/>
+	<anim x="-6" loop="false" y="-2" fps="20" anim="bf left miss" name="singLEFTmiss"/>
+	<anim x="-2" loop="false" y="0" fps="20" anim="bf down miss" name="singDOWNmiss"/>
+	<anim x="0" loop="false" y="4" fps="20" anim="bf up miss" name="singUPmiss"/>
+	<anim x="-1" loop="false" y="2" fps="20" anim="bf right miss" name="singRIGHTmiss"/>
+	<anim x="0" loop="false" y="0" fps="20" anim="bf idle" name="idle"/>
+</character>

@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="fireball.png">
+	<!-- Created with Adobe Animate version 22.0.2.168 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="fireballanim0006" x="665" y="0" width="282" height="200" frameX="-380" frameY="0" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0007" x="665" y="0" width="282" height="200" frameX="-380" frameY="0" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0008" x="947" y="0" width="275" height="118" frameX="-583" frameY="-26" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0009" x="947" y="0" width="275" height="118" frameX="-583" frameY="-26" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0010" x="1222" y="0" width="177" height="216" frameX="-833" frameY="-87" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0011" x="1222" y="0" width="177" height="216" frameX="-833" frameY="-87" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0012" x="1399" y="0" width="163" height="197" frameX="-953" frameY="-279" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0013" x="1399" y="0" width="163" height="197" frameX="-953" frameY="-279" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0014" x="1562" y="0" width="139" height="187" frameX="-1021" frameY="-467" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0015" x="1562" y="0" width="139" height="187" frameX="-1021" frameY="-467" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0016" x="0" y="303" width="383" height="411" frameX="-901" frameY="-485" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0017" x="0" y="303" width="383" height="411" frameX="-901" frameY="-485" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0018" x="383" y="303" width="470" height="462" frameX="-862" frameY="-480" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0019" x="383" y="303" width="470" height="462" frameX="-862" frameY="-480" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0020" x="853" y="303" width="519" height="495" frameX="-867" frameY="-460" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0021" x="853" y="303" width="519" height="495" frameX="-867" frameY="-460" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0022" x="1372" y="303" width="551" height="514" frameX="-850" frameY="-444" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0023" x="1372" y="303" width="551" height="514" frameX="-850" frameY="-444" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0024" x="0" y="817" width="495" height="409" frameX="-887" frameY="-544" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0025" x="0" y="817" width="495" height="409" frameX="-887" frameY="-544" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0026" x="495" y="817" width="321" height="326" frameX="-938" frameY="-547" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0027" x="495" y="817" width="321" height="326" frameX="-938" frameY="-547" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0028" x="816" y="817" width="325" height="327" frameX="-936" frameY="-545" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0029" x="816" y="817" width="325" height="327" frameX="-936" frameY="-545" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0030" x="1141" y="817" width="337" height="334" frameX="-929" frameY="-542" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0031" x="1141" y="817" width="337" height="334" frameX="-929" frameY="-542" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0032" x="1478" y="817" width="342" height="289" frameX="-925" frameY="-588" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0033" x="1478" y="817" width="342" height="289" frameX="-925" frameY="-588" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0034" x="1820" y="817" width="0" height="0" frameX="505" frameY="-328" frameWidth="1401" frameHeight="958"/>
+	<SubTexture name="fireballanim0035" x="1820" y="817" width="0" height="0" frameX="505" frameY="-328" frameWidth="1401" frameHeight="958"/>
+</TextureAtlas>

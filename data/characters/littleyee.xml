@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-character>
+<character x="-310" icon="littleyee" y="270" isGF="false" color="#7CB7B7" flipX="true" isPlayer="true" sprite="littleyee">
+	<anim x="3" loop="true" y="0" fps="24" anim="idle" name="idle"/>
+	<anim x="5" loop="false" y="3" fps="24" anim="up pose" name="singUP"/>
+	<anim x="3" loop="false" y="1" fps="24" anim="down pose" name="singDOWN"/>
+	<anim x="5" loop="false" y="1" fps="24" anim="right pose" name="singRIGHT"/>
+	<anim x="2" loop="false" y="1" fps="24" anim="left pose" name="singLEFT"/>
+	<anim x="3" loop="true" y="0" fps="24" anim="second idle" name="idle-alt"/>
+	<anim x="3" loop="false" y="1" fps="24" anim="up miss" name="singUPmiss"/>
+	<anim x="4" loop="false" y="1" fps="24" anim="down miss" name="singDOWNmiss"/>
+	<anim x="3" loop="false" y="0" fps="24" anim="right miss" name="singRIGHTmiss"/>
+	<anim x="2" loop="false" y="1" fps="24" anim="left miss" name="singLEFTmiss"/>
+</character>

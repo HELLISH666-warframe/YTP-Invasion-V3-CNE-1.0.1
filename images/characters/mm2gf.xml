@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="mm2gf.png">
+	<!-- Created with Adobe Animate version 21.0.2.37893 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="GF Dancing Beat0000" x="0" y="0" width="578" height="643" pivotX="91.95" pivotY="309.7" frameX="0" frameY="-14" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0001" x="0" y="0" width="578" height="643" frameX="0" frameY="-14" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0002" x="578" y="0" width="578" height="641" frameX="0" frameY="-16" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0003" x="1156" y="0" width="578" height="641" frameX="0" frameY="-16" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0004" x="1734" y="0" width="578" height="644" frameX="0" frameY="-13" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0005" x="2312" y="0" width="578" height="644" frameX="0" frameY="-13" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0006" x="2890" y="0" width="578" height="646" frameX="0" frameY="-11" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0007" x="3468" y="0" width="578" height="657"/>
+	<SubTexture name="GF Dancing Beat0008" x="3468" y="0" width="578" height="657"/>
+	<SubTexture name="GF Dancing Beat0009" x="3468" y="0" width="578" height="657"/>
+	<SubTexture name="GF Dancing Beat0010" x="0" y="657" width="578" height="657"/>
+	<SubTexture name="GF Dancing Beat0011" x="0" y="657" width="578" height="657"/>
+	<SubTexture name="GF Dancing Beat0012" x="0" y="657" width="578" height="657"/>
+	<SubTexture name="GF Dancing Beat0013" x="578" y="657" width="578" height="657"/>
+	<SubTexture name="GF Dancing Beat0014" x="578" y="657" width="578" height="657"/>
+	<SubTexture name="GF Dancing Beat0015" x="1156" y="657" width="578" height="645" frameX="0" frameY="-12" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0016" x="1156" y="657" width="578" height="645" frameX="0" frameY="-12" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0017" x="1734" y="657" width="578" height="645" frameX="0" frameY="-12" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0018" x="2312" y="657" width="578" height="645" frameX="0" frameY="-12" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0019" x="2890" y="657" width="578" height="646" frameX="0" frameY="-11" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0020" x="3468" y="657" width="578" height="646" frameX="0" frameY="-11" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0021" x="0" y="1314" width="578" height="647" frameX="0" frameY="-10" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0022" x="578" y="1314" width="578" height="652" frameX="0" frameY="-5" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0023" x="578" y="1314" width="578" height="652" frameX="0" frameY="-5" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0024" x="578" y="1314" width="578" height="652" frameX="0" frameY="-5" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0025" x="1156" y="1314" width="578" height="651" frameX="0" frameY="-6" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0026" x="1156" y="1314" width="578" height="651" frameX="0" frameY="-6" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0027" x="1156" y="1314" width="578" height="651" frameX="0" frameY="-6" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0028" x="1734" y="1314" width="578" height="651" frameX="0" frameY="-6" frameWidth="578" frameHeight="657"/>
+	<SubTexture name="GF Dancing Beat0029" x="1734" y="1314" width="578" height="651" frameX="0" frameY="-6" frameWidth="578" frameHeight="657"/>
+</TextureAtlas>

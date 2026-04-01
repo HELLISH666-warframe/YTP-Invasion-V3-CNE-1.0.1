@@ -1,0 +1,16 @@
+{
+	"opponentModeAllowed": true,
+	"difficulties": [
+		"NORMAL"
+	],
+	"icon": "face",
+	"parsedColor": -1,
+	"coopAllowed": true,
+	"name": "plummeting assault",
+	"color": "#FFFFFF",
+	"stepsPerBeat": 4,
+	"beatsPerMesure": 4,
+	"displayName": "Plummeting Assault",
+	"needsVoices": true,
+	"bpm": 155
+}

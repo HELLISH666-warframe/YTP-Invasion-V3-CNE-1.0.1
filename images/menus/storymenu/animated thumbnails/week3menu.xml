@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="week3menu.png">
+	<!-- Created with Adobe Animate version 21.0.1.37179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="week3menu0000" x="0" y="0" width="960" height="720" frameX="0" frameY="0" frameWidth="960" frameHeight="720"/>
+	<SubTexture name="week3menu0001" x="0" y="0" width="960" height="720" frameX="0" frameY="0" frameWidth="960" frameHeight="720"/>
+	<SubTexture name="week3menu0002" x="960" y="0" width="960" height="720" frameX="0" frameY="-1" frameWidth="960" frameHeight="720"/>
+	<SubTexture name="week3menu0003" x="960" y="0" width="960" height="720" frameX="0" frameY="-1" frameWidth="960" frameHeight="720"/>
+	<SubTexture name="week3menu0004" x="0" y="720" width="960" height="720" frameX="0" frameY="-1" frameWidth="960" frameHeight="720"/>
+	<SubTexture name="week3menu0005" x="0" y="720" width="960" height="720" frameX="0" frameY="-1" frameWidth="960" frameHeight="720"/>
+	<SubTexture name="week3menu0006" x="960" y="720" width="960" height="720" frameX="0" frameY="-1" frameWidth="960" frameHeight="720"/>
+	<SubTexture name="week3menu0007" x="960" y="720" width="960" height="720" frameX="0" frameY="-1" frameWidth="960" frameHeight="720"/>
+</TextureAtlas>

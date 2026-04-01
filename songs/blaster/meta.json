@@ -1,0 +1,16 @@
+{
+	"opponentModeAllowed": true,
+	"difficulties": [
+		"NORMAL"
+	],
+	"icon": "king",
+	"parsedColor": -4502,
+	"name": "blaster",
+	"coopAllowed": true,
+	"color": "#ffee6a",
+	"stepsPerBeat": 4,
+	"displayName": "Blaster",
+	"beatsPerMesure": 4,
+	"needsVoices": true,
+	"bpm": 150
+}

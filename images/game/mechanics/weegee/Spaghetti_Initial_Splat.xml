@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Spaghetti Initial Splat.png">
+	<!-- Created with Adobe Animate version 21.0.1.37179 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Spaghetti Splat instance 10000" x="5" y="5" width="554" height="426" pivotX="14.9" pivotY="6.4" frameX="-752" frameY="-356" frameWidth="1774" frameHeight="1045"/>
+	<SubTexture name="Spaghetti Splat instance 10001" x="564" y="5" width="913" height="545" frameX="-510" frameY="-285" frameWidth="1774" frameHeight="1045"/>
+	<SubTexture name="Spaghetti Splat instance 10002" x="1482" y="5" width="1242" height="732" frameX="-234" frameY="-136" frameWidth="1774" frameHeight="1045"/>
+	<SubTexture name="Spaghetti Splat instance 10003" x="5" y="742" width="1572" height="856" frameX="-49" frameY="-54" frameWidth="1774" frameHeight="1045"/>
+	<SubTexture name="Spaghetti Splat instance 10004" x="1582" y="742" width="1693" height="969" frameX="-12" frameY="-33" frameWidth="1774" frameHeight="1045"/>
+	<SubTexture name="Spaghetti Splat instance 10005" x="5" y="1716" width="1739" height="1045" frameX="-17" frameY="0" frameWidth="1774" frameHeight="1045"/>
+	<SubTexture name="Spaghetti Splat instance 10006" x="1749" y="1716" width="1774" height="1014" frameX="0" frameY="-11" frameWidth="1774" frameHeight="1045"/>
+</TextureAtlas>

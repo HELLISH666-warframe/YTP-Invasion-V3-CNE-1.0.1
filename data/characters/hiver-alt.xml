@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="-860" icon="hiver" y="-120" isGF="false" color="#392728" isPlayer="false" sprite="hiver_alt">
+	<anim x="0" loop="false" y="30" fps="24" anim="hiver alt idle" name="idle"/>
+	<anim x="-25" loop="false" y="250" fps="24" anim="hiver alt up" name="singUP"/>
+	<anim x="61" loop="false" y="0" fps="24" anim="hiver alt left" name="singLEFT"/>
+	<anim x="30" loop="false" y="-43" fps="24" anim="hiver alt right" name="singRIGHT"/>
+	<anim x="30" loop="false" y="-200" fps="24" anim="hiver alt down" name="singDOWN"/>
+</character>

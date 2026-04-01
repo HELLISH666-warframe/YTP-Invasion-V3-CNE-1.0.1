@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="blooper.png"><SubTexture name="blooper idle0000" x="0" y="35" width="20" height="35" frameX="0" frameY="0" frameWidth="20" frameHeight="35" />
+
+<SubTexture name="blooper bloops0000" x="0" y="0" width="20" height="35" frameX="0" frameY="0" frameWidth="20" frameHeight="35" />
+<SubTexture name="blooper bloops0001" x="0" y="0" width="20" height="35" frameX="0" frameY="0" frameWidth="20" frameHeight="35" />
+<SubTexture name="blooper bloops0002" x="0" y="35" width="20" height="35" frameX="0" frameY="0" frameWidth="20" frameHeight="35" />
+</TextureAtlas>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="cdigo.png">
+<SubTexture name="cdigo go0000" x="488" y="250" width="422" height="222" frameX="-37" frameY="-11" frameWidth="500" frameHeight="250" />
+<SubTexture name="cdigo go0001" x="0" y="250" width="488" height="231" frameX="-6" frameY="-7" frameWidth="500" frameHeight="250" />
+<SubTexture name="cdigo go0002" x="494" y="0" width="498" height="242" frameX="-1" frameY="-2" frameWidth="500" frameHeight="250" />
+<SubTexture name="cdigo go0003" x="0" y="0" width="494" height="250" frameX="-2" frameY="0" frameWidth="500" frameHeight="250" />
+<SubTexture name="cdigo go0004" x="359" y="481" width="405" height="103" frameX="-51" frameY="-75" frameWidth="500" frameHeight="250" />
+<SubTexture name="cdigo go0005" x="359" y="481" width="405" height="103" frameX="-51" frameY="-75" frameWidth="500" frameHeight="250" />
+<SubTexture name="cdigo go0006" x="359" y="481" width="405" height="103" frameX="-51" frameY="-75" frameWidth="500" frameHeight="250" />
+<SubTexture name="cdigo go0007" x="359" y="481" width="405" height="103" frameX="-51" frameY="-75" frameWidth="500" frameHeight="250" />
+</TextureAtlas>

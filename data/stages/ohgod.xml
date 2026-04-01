@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.9" name="ohgod" folder="stages/doc/">
+	<girlfriend x="250" y="100">
+		<property name="visible" type="bool" value="false" />
+	</girlfriend>
+	<dad x="-370" y="-465" camyoffset="-70" />
+	<boyfriend x="400" y="-640" camyoffset="-70" />
+</stage>

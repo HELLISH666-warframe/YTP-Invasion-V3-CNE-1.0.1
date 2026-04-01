@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character x="-310" icon="hotelmario" y="30" isGF="false" scale="3.5" color="#FF3531" flipX="true" isPlayer="true" antialiasing="false" sprite="toast">
+	<anim x="3" loop="false" y="0" fps="10" anim="toast up" name="singUP"/>
+	<anim x="3" loop="false" y="0" fps="10" anim="toast down" name="singDOWN"/>
+	<anim x="3" loop="false" y="0" fps="10" anim="toast right" name="singRIGHT"/>
+	<anim x="3" loop="false" y="0" fps="10" anim="toast left" name="singLEFT"/>
+	<anim x="3" loop="true" y="0" fps="10" anim="toast idle" name="idle"/>
+	<anim x="3" loop="false" y="0" fps="10" anim="toast sad" name="Sad"/>
+</character>

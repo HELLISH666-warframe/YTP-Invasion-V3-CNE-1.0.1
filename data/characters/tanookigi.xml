@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" icon="tanookigi" y="0" isGF="false" color="#288e62" scale="1.5" flipX="true" isPlayer="true" sprite="tanookigi">
+	<anim x="-5" loop="false" y="0" fps="12" anim="idle" name="idle"/>
+	<anim x="-29" loop="false" y="7" fps="12" anim="up" name="singUP"/>
+	<anim x="2" loop="false" y="-7" fps="12" anim="left" name="singLEFT"/>
+	<anim x="-38" loop="false" y="2" fps="12" anim="right" name="singRIGHT"/>
+	<anim x="10" loop="false" y="-15" fps="12" anim="down" name="singDOWN"/>
+</character>

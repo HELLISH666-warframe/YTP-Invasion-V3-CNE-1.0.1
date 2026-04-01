@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character isPlayer="true" flipX="true" holdTime="6.1" x="60" y="90" scale="2.5" sprite="hotelmario" antialiasing="false" color="#ff3531">
+
+   <anim name="singLEFT" anim="left" x="-4.4" y="0" fps="20"/>
+   <anim name="singUP" anim="up" x="2" y="0" fps="20"/>
+   <anim name="singDOWN" anim="down" x="0.8" y="0" fps="20"/>
+   <anim name="singRIGHT" anim="right" x="7.2" y="0" fps="20"/>
+   <anim name="idle" anim="idle" x="0" y="0" fps="20"/>
+
+</character>

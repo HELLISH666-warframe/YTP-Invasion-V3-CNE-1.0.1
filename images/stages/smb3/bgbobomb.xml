@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="bgbobomb.png" width="1388" height="1367">
+	<SubTexture name="bg bobomb 10000" x="789" y="1" width="598" height="627" frameX="-268" frameY="-368" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="bg bobomb 10001" x="789" y="1" width="598" height="627" frameX="-268" frameY="-368" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="bg bobomb 10002" x="789" y="631" width="580" height="627" frameX="-286" frameY="-368" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="bg bobomb 10003" x="789" y="631" width="580" height="627" frameX="-286" frameY="-368" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="bg bobomb 20000" x="1" y="1" width="785" height="689" frameX="-254" frameY="-300" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="bg bobomb 20001" x="1" y="1" width="785" height="689" frameX="-254" frameY="-300" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="bg bobomb 20002" x="1" y="693" width="785" height="673" frameX="-254" frameY="-316" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="bg bobomb 20003" x="1" y="693" width="785" height="673" frameX="-254" frameY="-316" frameWidth="1280" frameHeight="1280"/>
+</TextureAtlas>

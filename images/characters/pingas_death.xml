@@ -1,0 +1,204 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="pingas_death.png">
+	<!-- Created with Adobe Animate version 21.0.0.35450 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="BF DIES0000" x="10" y="10" width="405" height="434" frameX="-31" frameY="0" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0001" x="10" y="10" width="405" height="434" frameX="-31" frameY="0" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0002" x="425" y="10" width="405" height="434" frameX="-31" frameY="0" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0003" x="840" y="10" width="408" height="411" frameX="-31" frameY="-23" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0004" x="840" y="10" width="408" height="411" frameX="-31" frameY="-23" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0005" x="840" y="10" width="408" height="411" frameX="-31" frameY="-23" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0006" x="840" y="10" width="408" height="411" frameX="-31" frameY="-23" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0007" x="840" y="10" width="408" height="411" frameX="-31" frameY="-23" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0008" x="840" y="10" width="408" height="411" frameX="-31" frameY="-23" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0009" x="840" y="10" width="408" height="411" frameX="-31" frameY="-23" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0010" x="840" y="10" width="408" height="411" frameX="-31" frameY="-23" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0011" x="840" y="10" width="408" height="411" frameX="-31" frameY="-23" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0012" x="840" y="10" width="408" height="411" frameX="-31" frameY="-23" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0013" x="840" y="10" width="408" height="411" frameX="-31" frameY="-23" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0014" x="840" y="10" width="408" height="411" frameX="-31" frameY="-23" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0015" x="840" y="10" width="408" height="411" frameX="-31" frameY="-23" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0016" x="840" y="10" width="408" height="411" frameX="-31" frameY="-23" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0017" x="840" y="10" width="408" height="411" frameX="-31" frameY="-23" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0018" x="1258" y="10" width="410" height="400" frameX="-31" frameY="-34" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0019" x="1258" y="10" width="410" height="400" frameX="-31" frameY="-34" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0020" x="1678" y="10" width="412" height="399" frameX="-38" frameY="-35" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0021" x="1678" y="10" width="412" height="399" frameX="-38" frameY="-35" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0022" x="2100" y="10" width="414" height="402" frameX="-38" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0023" x="2100" y="10" width="414" height="402" frameX="-38" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0024" x="2100" y="10" width="414" height="402" frameX="-38" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0025" x="2100" y="10" width="414" height="402" frameX="-38" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0026" x="2100" y="10" width="414" height="402" frameX="-38" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0027" x="2100" y="10" width="414" height="402" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0028" x="2524" y="10" width="424" height="425" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0029" x="2958" y="10" width="424" height="425" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0030" x="3392" y="10" width="424" height="425" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0031" x="3826" y="10" width="424" height="425" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0032" x="4260" y="10" width="424" height="425" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0033" x="4694" y="10" width="424" height="425" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0034" x="5128" y="10" width="424" height="425" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0035" x="5562" y="10" width="424" height="425" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0036" x="5996" y="10" width="424" height="425" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0037" x="6430" y="10" width="424" height="425" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0038" x="6864" y="10" width="424" height="425" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0039" x="7298" y="10" width="424" height="424" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0040" x="7732" y="10" width="424" height="424" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0041" x="10" y="454" width="424" height="424" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0042" x="444" y="454" width="424" height="424" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0043" x="878" y="454" width="423" height="424" frameX="-31" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0044" x="1311" y="454" width="423" height="424" frameX="-31" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0045" x="1744" y="454" width="423" height="424" frameX="-31" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0046" x="2177" y="454" width="423" height="424" frameX="-31" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0047" x="2610" y="454" width="423" height="423" frameX="-31" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0048" x="3043" y="454" width="423" height="423" frameX="-31" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0049" x="3476" y="454" width="635" height="1433" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0050" x="3476" y="454" width="635" height="1433" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0051" x="3476" y="454" width="635" height="1433" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0052" x="3476" y="454" width="635" height="1433" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0053" x="3476" y="454" width="635" height="1433" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0054" x="3476" y="454" width="635" height="1433" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0055" x="3476" y="454" width="635" height="1433" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0056" x="3476" y="454" width="635" height="1433" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0057" x="3476" y="454" width="635" height="1433" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0058" x="3476" y="454" width="635" height="1433" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0059" x="3476" y="454" width="635" height="1433" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0060" x="3476" y="454" width="635" height="1433" frameX="-30" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0061" x="4121" y="454" width="627" height="1433" frameX="-38" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0062" x="4758" y="454" width="627" height="1433" frameX="-38" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0063" x="4758" y="454" width="627" height="1433" frameX="-38" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0064" x="5395" y="454" width="665" height="1433" frameX="0" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0065" x="5395" y="454" width="665" height="1433" frameX="0" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0066" x="6070" y="454" width="661" height="1433" frameX="-4" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0067" x="6070" y="454" width="661" height="1433" frameX="-4" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0068" x="6070" y="454" width="661" height="1433" frameX="-4" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0069" x="6070" y="454" width="661" height="1433" frameX="-4" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0070" x="6070" y="454" width="661" height="1433" frameX="-4" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0071" x="6070" y="454" width="661" height="1433" frameX="-4" frameY="-32" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0072" x="6741" y="454" width="661" height="1438" frameX="-4" frameY="-27" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0073" x="6741" y="454" width="661" height="1438" frameX="-4" frameY="-27" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0074" x="7412" y="454" width="661" height="1429" frameX="-4" frameY="-36" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0075" x="7412" y="454" width="661" height="1429" frameX="-4" frameY="-36" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0076" x="10" y="1902" width="661" height="1420" frameX="-4" frameY="-45" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0077" x="10" y="1902" width="661" height="1420" frameX="-4" frameY="-45" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0078" x="681" y="1902" width="661" height="1407" frameX="-4" frameY="-58" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0079" x="1352" y="1902" width="661" height="1407" frameX="-4" frameY="-58" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0080" x="2023" y="1902" width="661" height="1407" frameX="-4" frameY="-58" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0081" x="2694" y="1902" width="661" height="1407" frameX="-4" frameY="-58" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0082" x="3365" y="1902" width="661" height="1407" frameX="-4" frameY="-58" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0083" x="2023" y="1902" width="661" height="1407" frameX="-4" frameY="-58" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0084" x="2694" y="1902" width="661" height="1407" frameX="-4" frameY="-58" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0085" x="3365" y="1902" width="661" height="1407" frameX="-4" frameY="-58" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0086" x="2023" y="1902" width="661" height="1407" frameX="-4" frameY="-58" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0087" x="2694" y="1902" width="661" height="1407" frameX="-4" frameY="-58" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0088" x="3365" y="1902" width="661" height="1407" frameX="-4" frameY="-58" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0089" x="2023" y="1902" width="661" height="1407" frameX="-4" frameY="-58" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0090" x="2694" y="1902" width="661" height="1407" frameX="-4" frameY="-58" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0091" x="3365" y="1902" width="661" height="1407" frameX="-4" frameY="-58" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0092" x="2023" y="1902" width="661" height="1407" frameX="-4" frameY="-58" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0093" x="2694" y="1902" width="661" height="1407" frameX="-4" frameY="-58" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0094" x="4036" y="1902" width="661" height="1395" frameX="-4" frameY="-70" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0095" x="4036" y="1902" width="661" height="1395" frameX="-4" frameY="-70" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0096" x="4707" y="1902" width="661" height="1339" frameX="-4" frameY="-126" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0097" x="4707" y="1902" width="661" height="1339" frameX="-4" frameY="-126" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0098" x="4707" y="1902" width="661" height="1339" frameX="-4" frameY="-126" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0099" x="5378" y="1902" width="661" height="1358" frameX="-4" frameY="-107" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0100" x="5378" y="1902" width="661" height="1358" frameX="-4" frameY="-107" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0101" x="6049" y="1902" width="661" height="1369" frameX="-4" frameY="-96" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0102" x="6049" y="1902" width="661" height="1369" frameX="-4" frameY="-96" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0103" x="6720" y="1902" width="661" height="1155" frameX="-4" frameY="-310" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0104" x="6720" y="1902" width="661" height="1155" frameX="-4" frameY="-310" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0105" x="6720" y="1902" width="661" height="1155" frameX="-4" frameY="-310" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0106" x="6720" y="1902" width="661" height="1155" frameX="-4" frameY="-310" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0107" x="6720" y="1902" width="661" height="1155" frameX="-4" frameY="-310" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0108" x="7391" y="1902" width="644" height="1154" frameX="-21" frameY="-311" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0109" x="7391" y="1902" width="644" height="1154" frameX="-21" frameY="-311" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0110" x="10" y="3332" width="605" height="1152" frameX="-60" frameY="-313" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0111" x="10" y="3332" width="605" height="1152" frameX="-60" frameY="-313" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0112" x="625" y="3332" width="635" height="1152" frameX="-30" frameY="-313" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0113" x="1270" y="3332" width="635" height="1305" frameX="-30" frameY="-160" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0114" x="1915" y="3332" width="635" height="1305" frameX="-30" frameY="-160" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0115" x="2560" y="3332" width="635" height="1305" frameX="-30" frameY="-160" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0116" x="3205" y="3332" width="635" height="1305" frameX="-30" frameY="-160" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0117" x="3850" y="3332" width="635" height="1305" frameX="-30" frameY="-160" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0118" x="4495" y="3332" width="635" height="1305" frameX="-30" frameY="-160" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0119" x="5140" y="3332" width="635" height="1305" frameX="-30" frameY="-160" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0120" x="5785" y="3332" width="635" height="1305" frameX="-30" frameY="-160" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0121" x="6430" y="3332" width="635" height="1305" frameX="-30" frameY="-160" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0122" x="7075" y="3332" width="635" height="1305" frameX="-30" frameY="-160" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0123" x="10" y="4647" width="635" height="1305" frameX="-30" frameY="-160" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0124" x="655" y="4647" width="635" height="1305" frameX="-30" frameY="-160" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0125" x="1300" y="4647" width="635" height="1305" frameX="-30" frameY="-160" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0126" x="1945" y="4647" width="635" height="1305" frameX="-30" frameY="-160" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0127" x="2590" y="4647" width="635" height="1305" frameX="-30" frameY="-160" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0128" x="2590" y="4647" width="635" height="1305" frameX="-30" frameY="-160" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="BF DIES0129" x="2590" y="4647" width="635" height="1305" frameX="-30" frameY="-160" frameWidth="665" frameHeight="1465"/>
+	<SubTexture name="death loop0000" x="3235" y="4647" width="424" height="296" frameX="0" frameY="-13" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0001" x="3669" y="4647" width="424" height="309"/>
+	<SubTexture name="death loop0002" x="3669" y="4647" width="424" height="309"/>
+	<SubTexture name="death loop0003" x="4103" y="4647" width="424" height="305" frameX="0" frameY="-4" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0004" x="4103" y="4647" width="424" height="305" frameX="0" frameY="-4" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0005" x="4537" y="4647" width="424" height="300" frameX="0" frameY="-9" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0006" x="4537" y="4647" width="424" height="300" frameX="0" frameY="-9" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0007" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0008" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0009" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0010" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0011" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0012" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0013" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0014" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0015" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0016" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0017" x="3235" y="4647" width="424" height="296" frameX="0" frameY="-13" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0018" x="3669" y="4647" width="424" height="309"/>
+	<SubTexture name="death loop0019" x="3669" y="4647" width="424" height="309"/>
+	<SubTexture name="death loop0020" x="4103" y="4647" width="424" height="305" frameX="0" frameY="-4" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0021" x="4103" y="4647" width="424" height="305" frameX="0" frameY="-4" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0022" x="4537" y="4647" width="424" height="300" frameX="0" frameY="-9" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0023" x="4537" y="4647" width="424" height="300" frameX="0" frameY="-9" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0024" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0025" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0026" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0027" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0028" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0029" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0030" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0031" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0032" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="death loop0033" x="4971" y="4647" width="424" height="298" frameX="0" frameY="-11" frameWidth="424" frameHeight="309"/>
+	<SubTexture name="deathconfirm0000" x="5405" y="4647" width="423" height="312" frameX="0" frameY="-89" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0001" x="5838" y="4647" width="439" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0002" x="6287" y="4647" width="439" height="401" frameX="0" frameY="0" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0003" x="6736" y="4647" width="439" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0004" x="7185" y="4647" width="439" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0005" x="7634" y="4647" width="439" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0006" x="10" y="5962" width="439" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0007" x="459" y="5962" width="439" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0008" x="908" y="5962" width="439" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0009" x="1357" y="5962" width="439" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0010" x="1806" y="5962" width="439" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0011" x="2255" y="5962" width="439" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0012" x="2704" y="5962" width="440" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0013" x="3154" y="5962" width="442" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0014" x="3606" y="5962" width="445" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0015" x="4061" y="5962" width="447" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0016" x="4518" y="5962" width="450" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0017" x="4978" y="5962" width="451" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0018" x="5439" y="5962" width="453" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0019" x="5902" y="5962" width="455" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0020" x="6367" y="5962" width="456" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0021" x="6833" y="5962" width="457" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0022" x="7300" y="5962" width="458" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0023" x="10" y="6343" width="458" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0024" x="478" y="6343" width="459" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0025" x="947" y="6343" width="459" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0026" x="947" y="6343" width="459" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0027" x="947" y="6343" width="459" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0028" x="947" y="6343" width="459" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0029" x="947" y="6343" width="459" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0030" x="947" y="6343" width="459" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0031" x="947" y="6343" width="459" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0032" x="947" y="6343" width="459" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0033" x="947" y="6343" width="459" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+	<SubTexture name="deathconfirm0034" x="947" y="6343" width="459" height="371" frameX="0" frameY="-30" frameWidth="459" frameHeight="401"/>
+</TextureAtlas>

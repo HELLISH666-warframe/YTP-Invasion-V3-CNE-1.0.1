@@ -1,0 +1,6 @@
+<!DOCTYPE week SYSTEM "../../../_helpers/xml/week.dtd">
+
+<week name="THE FACES OF EVIL" chars="none,none,none" sprite="week2">
+    <song>Blaster</song>
+    <song>Richer</song>
+</week>

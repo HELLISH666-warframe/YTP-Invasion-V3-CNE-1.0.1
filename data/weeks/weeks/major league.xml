@@ -1,0 +1,6 @@
+<!DOCTYPE week SYSTEM "../../../_helpers/xml/week.dtd">
+
+<week name="MAJOR LEAGUE GAMING" chars="none,none,none" sprite="week5">
+    <song>No Scope</song>
+    <song>Collateral</song>
+</week>

@@ -1,0 +1,16 @@
+{
+	"opponentModeAllowed": false,
+	"icon": "face",
+	"difficulties": [
+		"NORMAL"
+	],
+	"parsedColor": -7376387,
+	"color": "#8F71FD",
+	"name": "weegee remix",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "Weegee Remix",
+	"beatsPerMesure": 4,
+	"needsVoices": true,
+	"bpm": 157
+}

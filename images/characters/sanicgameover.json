@@ -1,0 +1,61 @@
+{ "frames": {
+   "sanicgameover Loop 0.aseprite": {
+    "frame": { "x": 0, "y": 0, "w": 600, "h": 430 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 600, "h": 430 },
+    "sourceSize": { "w": 600, "h": 430 },
+    "duration": 100
+   },
+   "sanicgameover Loop 1.aseprite": {
+    "frame": { "x": 600, "y": 0, "w": 600, "h": 430 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 600, "h": 430 },
+    "sourceSize": { "w": 600, "h": 430 },
+    "duration": 100
+   },
+   "sanicgameover Loop 2.aseprite": {
+    "frame": { "x": 1200, "y": 0, "w": 600, "h": 430 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 600, "h": 430 },
+    "sourceSize": { "w": 600, "h": 430 },
+    "duration": 100
+   },
+   "sanicgameover Loop 3.aseprite": {
+    "frame": { "x": 0, "y": 430, "w": 600, "h": 430 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 600, "h": 430 },
+    "sourceSize": { "w": 600, "h": 430 },
+    "duration": 100
+   },
+   "sanicgameover retry 4.aseprite": {
+    "frame": { "x": 600, "y": 430, "w": 600, "h": 430 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 600, "h": 430 },
+    "sourceSize": { "w": 600, "h": 430 },
+    "duration": 100
+   }
+ },
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.7-x64",
+  "image": "sanicgameover.png",
+  "format": "RGBA8888",
+  "size": { "w": 1800, "h": 860 },
+  "scale": "1",
+  "frameTags": [
+   { "name": "Loop", "from": 0, "to": 3, "direction": "forward", "color": "#000000ff" },
+   { "name": "gameoverloop", "from": 0, "to": 3, "direction": "forward", "color": "#000000ff" },
+   { "name": "retry", "from": 4, "to": 4, "direction": "forward", "color": "#000000ff" }
+  ],
+  "layers": [
+   { "name": "Layer 1", "opacity": 255, "blendMode": "normal" }
+  ],
+  "slices": [
+  ]
+ }
+}

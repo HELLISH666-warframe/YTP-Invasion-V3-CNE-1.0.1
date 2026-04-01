@@ -1,0 +1,16 @@
+{
+	"opponentModeAllowed": true,
+	"icon": "sanic-and-boi",
+	"difficulties": [
+		"NORMAL"
+	],
+	"parsedColor": -1,
+	"color": "#FFFFFF",
+	"name": "collateral",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Collateral",
+	"beatsPerMesure": 4,
+	"needsVoices": true,
+	"bpm": 200
+}

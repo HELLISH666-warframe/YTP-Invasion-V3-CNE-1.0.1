@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.6" name="yee" folder="stages/yee/">
+    <sprite name="bgW" x="-900" y="50" scale="1.2" sprite="yeeforest"/>
+
+    <girlfriend x="375" y="155" scroll="1.0"/>
+    <dad x="90" y="100" camxoffset="40"/>
+    <boyfriend x="0" y="0" camxoffset="0" camyoffset="100"/>
+
+
+
+
+</stage>

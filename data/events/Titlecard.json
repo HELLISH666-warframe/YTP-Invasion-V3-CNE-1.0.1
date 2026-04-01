@@ -1,0 +1,14 @@
+{
+	"params": [
+		{
+			"name": "Song",
+			"type": "String",
+			"defaultValue": ""
+		},
+		{
+			"name": "Artist",
+			"type": "String",
+			"defaultValue": ""
+		}
+	]
+}

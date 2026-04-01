@@ -1,0 +1,11 @@
+<!DOCTYPE codename-engine-character>
+<character x="-32" icon="morshu" y="100" isGF="false" scale="4" color="#438F68" isPlayer="false" antialiasing="false" holdTime="8" sprite="morshu">
+	<anim x="0" loop="false" y="0" fps="12" anim="morshuidle" name="idle"/>
+	<anim x="0" loop="false" y="0" fps="12" anim="morshuleft" name="singLEFT"/>
+	<anim x="0" loop="false" y="0" fps="12" anim="morshuright" name="singRIGHT"/>
+	<anim x="0" loop="false" y="0" fps="12" anim="morshudown" name="singDOWN"/>
+	<anim x="0" loop="false" y="0" fps="12" anim="morshuup" name="singUP"/>
+	<anim x="0" loop="false" y="0" fps="12" anim="morshuup" name="singUP"/>
+	<anim x="0" loop="false" y="0" fps="10" anim="morshu altleft" name="singLEFT-alt"/>
+	<anim x="0" loop="false" y="0" fps="10" anim="morshu altright" name="singRIGHT-alt"/>
+</character>

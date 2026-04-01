@@ -1,0 +1,4 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" icon="bf" y="350" isGF="false" camx="-1420" camy="-500" color="#89E7FF" flipX="true" isPlayer="true" sprite="bfdiedoc">
+	<anim x="1460" loop="false" y="540" fps="24" anim="BF dies" name="firstDeath"/>
+</character>

@@ -1,0 +1,5 @@
+<!DOCTYPE codename-config >
+<mod name="YTP Invasion" desc="The sky had a POKEMON!">
+    <!-- this shit doesn't even work lmao -->
+    <window icon="icon.ico" title="Friday Night Funkin' - YTP Invasion" width="960" height="720" />
+</mod>

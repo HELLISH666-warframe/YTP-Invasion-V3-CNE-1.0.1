@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="saiyan-aura.png">
+<SubTexture name="saiyan-aura loop0000" x="0" y="0" width="1256" height="1517" frameX="-63" frameY="0" frameWidth="1402" frameHeight="1517" />
+<SubTexture name="saiyan-aura loop0001" x="2452" y="0" width="1219" height="1445" frameX="-71" frameY="-72" frameWidth="1402" frameHeight="1517" />
+<SubTexture name="saiyan-aura loop0002" x="1256" y="0" width="1196" height="1517" frameX="-84" frameY="0" frameWidth="1402" frameHeight="1517" />
+</TextureAtlas>

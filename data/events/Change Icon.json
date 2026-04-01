@@ -1,0 +1,23 @@
+{
+	"params": [
+		{
+			"name": "Is on BF's side?",
+            "type": "Bool",
+            "defaultValue": true
+		},
+		{
+			"name": "Character",
+			"type": "String"
+		},
+		{
+			"name": "BF Icon Color",
+			"type": "ColorWheel",
+			"defaultValue": "#66FF33"
+		},
+		{
+			"name": "Dad Icon Color",
+			"type": "ColorWheel",
+			"defaultValue": "#FF0000"
+		}
+	]
+}

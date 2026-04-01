@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character isPlayer="false" flipX="false" holdTime="4" x="150" y="471" camX="-210" camY="-90" scale="6" antialiasing="false">
+
+   <anim name="idle" anim="Wegee idle" fps="12" x="0" y="0"/>
+   <anim name="singRIGHT" anim="Wegee right" fps="12" x="0" y="0"/>
+   <anim name="singLEFT" anim="Wegee left" fps="12" x="0" y="0"/>
+   <anim name="singDOWN" anim="Wegee down" fps="12" x="0" y="0"/>
+   <anim name="singUP" anim="Wegee up" fps="12" x="0" y="0"/>
+
+</character>

@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="220" icon="wood2" y="-50" isGF="false" scale="1.9" camx="-180" camy="200" color="#C07E56" isPlayer="false" sprite="wood2">
+	<anim x="30" loop="false" y="-120" fps="24" anim="idle" name="idle"/>
+	<anim x="22" loop="false" y="-40" fps="24" anim="up" name="singUP"/>
+	<anim x="136" loop="false" y="-148" fps="24" anim="left" name="singLEFT"/>
+	<anim x="108" loop="false" y="-123" fps="24" anim="right" name="singRIGHT"/>
+	<anim x="46" loop="false" y="-173" fps="24" anim="down" name="singDOWN"/>
+</character>

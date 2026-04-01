@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character isPlayer="false" flipX="false" y="80" camy="30" camx="80" color="#ffd51b">
+    <anim name="idle"      anim="robotnik idle"      fps="24" loop="false" x="0" y="0"/>
+    <anim name="singUP"    anim="robotnik note up"    fps="24" loop="false" x="108" y="49"/>
+    <anim name="singLEFT"  anim="robotnik note left"  fps="24" loop="false" x="5" y="-12"/>
+    <anim name="singRIGHT" anim="robotnik note right" fps="24" loop="false" x="-2" y="-76"/>
+    <anim name="singDOWN"  anim="robotnik note down"  fps="24" loop="false" x="19" y="-30"/>
+</character>

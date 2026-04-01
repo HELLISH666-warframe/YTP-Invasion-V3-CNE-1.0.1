@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character isPlayer="false" flipX="false" x="1000" y="-15" antialiasing="false" scale="3" color="#ffdb68">
+    <anim name="idle" anim="King Idle" fps="12" loop="false" x="68" y="-86" />
+
+    <anim name="singLEFT"   anim="King Left Note"     fps="12" loop="false"   x="90" y="-83" />
+    <anim name="singDOWN"   anim="King Down Note"     fps="12" loop="false"   x="90" y="-90" />
+    <anim name="singUP"     anim="King Up Note"       fps="12" loop="false"   x="56" y="-83" />
+    <anim name="singRIGHT"  anim="King Right Note"    fps="12" loop="false"   x="70" y="-80" />
+</character>

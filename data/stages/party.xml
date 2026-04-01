@@ -1,0 +1,20 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.75" name="party" folder="stages/pbjt/">
+    <sprite name="floor"               x="250" y="590" scale="2.3"   sprite="pbjtbg"/>
+    <girlfriend y="160" camxoffset="-150" camyoffset="135"/>
+    <dad x="-300" y="390" camyoffset="80" camxoffset="100"/>
+    <boyfriend x="1050" y="400" camxoffset="-125"/>
+    <sprite name="spot1"               x="520" y="590" scale="2.3" sprite="party1">
+        <property name="blend" type="float" value="0"/>
+        <property name="alpha" type="float" value="0.7"/>
+    </sprite>
+    <sprite name="spot2"               x="320" y="595" scale="2.3" sprite="party2">
+        <property name="blend" type="float" value="0"/>
+        <property name="alpha" type="float" value="0.7"/>
+    </sprite>
+    <sprite name="spot3"               x="320" y="595" scale="2.3" sprite="party3">
+        <property name="blend" type="float" value="0"/>
+        <property name="alpha" type="float" value="0.7"/>
+    </sprite>
+    
+</stage>

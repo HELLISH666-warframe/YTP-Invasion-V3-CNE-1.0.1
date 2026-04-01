@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Wegee.png"><SubTexture name="Wegee idle0000" x="0" y="0" width="56" height="57" frameX="0" frameY="0" frameWidth="56" frameHeight="57" />
+<SubTexture name="Wegee idle0001" x="56" y="0" width="56" height="57" frameX="0" frameY="0" frameWidth="56" frameHeight="57" />
+<SubTexture name="Wegee idle0002" x="112" y="0" width="56" height="57" frameX="0" frameY="0" frameWidth="56" frameHeight="57" />
+<SubTexture name="Wegee idle0003" x="0" y="57" width="56" height="57" frameX="0" frameY="0" frameWidth="56" frameHeight="57" />
+<SubTexture name="Wegee idle0004" x="56" y="57" width="56" height="57" frameX="0" frameY="0" frameWidth="56" frameHeight="57" />
+<SubTexture name="Wegee right0000" x="112" y="57" width="56" height="57" frameX="0" frameY="0" frameWidth="56" frameHeight="57" />
+<SubTexture name="Wegee right0001" x="0" y="114" width="56" height="57" frameX="0" frameY="0" frameWidth="56" frameHeight="57" />
+<SubTexture name="Wegee down0000" x="56" y="114" width="56" height="57" frameX="0" frameY="0" frameWidth="56" frameHeight="57" />
+<SubTexture name="Wegee down0001" x="112" y="114" width="56" height="57" frameX="0" frameY="0" frameWidth="56" frameHeight="57" />
+<SubTexture name="Wegee left0000" x="0" y="171" width="56" height="57" frameX="0" frameY="0" frameWidth="56" frameHeight="57" />
+<SubTexture name="Wegee left0001" x="56" y="171" width="56" height="57" frameX="0" frameY="0" frameWidth="56" frameHeight="57" />
+<SubTexture name="Wegee up0000" x="112" y="171" width="56" height="57" frameX="0" frameY="0" frameWidth="56" frameHeight="57" />
+<SubTexture name="Wegee up0001" x="0" y="228" width="56" height="57" frameX="0" frameY="0" frameWidth="56" frameHeight="57" />
+</TextureAtlas>

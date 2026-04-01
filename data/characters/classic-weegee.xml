@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character isPlayer="false" flipX="false" x="-90" y="-20" camy="80" color="#0a8451">
+    <anim name="idle"      anim="classic weegee idle"      fps="24" loop="false" x="0" y="0"/>
+    <anim name="singUP"    anim="classic weegee up"    fps="24" loop="false" x="-10" y="54"/>
+    <anim name="singLEFT"  anim="classic weegee left"  fps="24" loop="false" x="447" y="-70"/>
+    <anim name="singRIGHT" anim="classic weegee right" fps="24" loop="false" x="-56" y="-40"/>
+    <anim name="singDOWN"  anim="classic weegee down"  fps="24" loop="false" x="24" y="1"/>
+</character>

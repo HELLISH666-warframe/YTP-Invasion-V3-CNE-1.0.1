@@ -1,0 +1,6 @@
+<!DOCTYPE codename-engine-character>
+<character x="0" icon="bf-sanic" y="350" camy="20" isGF="false" color="#00FFFF" isPlayer="true" antialiasing="false" flipX="true" gameOverChar="sanicgameover" sprite="sanicgameover">
+	<anim x="58" loop="false" y="-2" fps="24" anim="sanicgameover Loop 1" name="firstDeath"/>
+	<anim x="58" loop="false" y="-2" fps="24" anim="sanicgameover Loop" name="deathLoop"/>
+	<anim x="58" loop="false" y="-2" fps="24" anim="sanicgameover retry" name="deathConfirm"/>
+</character>

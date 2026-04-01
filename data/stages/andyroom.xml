@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.9" folder="stages/sexer/">
+    <sprite name="room"       x="360" y="350"   sprite="room" scale="2" />
+    <girlfriend x="430" y="130" />
+    <dad x="160" y="145" camxoffset="120" camyoffset="-40"/>
+    <boyfriend x="900" y="20" camxoffset="-250" camyoffset="40"/>
+    <girlfriend>
+        <property name="visible" type="bool" value="false"/>
+    </girlfriend>
+</stage>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="buffer.png">
+<SubTexture name="buffer idle0000" x="0" y="0" width="144" height="144" frameX="-3" frameY="-3" frameWidth="150" frameHeight="150" />
+<SubTexture name="buffer idle0001" x="144" y="0" width="144" height="144" frameX="-3" frameY="-3" frameWidth="150" frameHeight="150" />
+<SubTexture name="buffer idle0002" x="0" y="144" width="144" height="144" frameX="-3" frameY="-3" frameWidth="150" frameHeight="150" />
+<SubTexture name="buffer idle0003" x="144" y="144" width="144" height="144" frameX="-3" frameY="-3" frameWidth="150" frameHeight="150" />
+<SubTexture name="buffer idle0004" x="288" y="0" width="144" height="144" frameX="-3" frameY="-3" frameWidth="150" frameHeight="150" />
+<SubTexture name="buffer idle0005" x="288" y="144" width="144" height="144" frameX="-3" frameY="-3" frameWidth="150" frameHeight="150" />
+<SubTexture name="buffer idle0006" x="0" y="288" width="144" height="144" frameX="-3" frameY="-3" frameWidth="150" frameHeight="150" />
+<SubTexture name="buffer idle0007" x="144" y="288" width="144" height="144" frameX="-3" frameY="-3" frameWidth="150" frameHeight="150" />
+</TextureAtlas>

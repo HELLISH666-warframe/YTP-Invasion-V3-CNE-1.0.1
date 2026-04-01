@@ -1,0 +1,16 @@
+{
+	"opponentModeAllowed": true,
+	"difficulties": [
+		"NORMAL"
+	],
+	"icon": "face",
+	"parsedColor": -1,
+	"coopAllowed": true,
+	"name": "sexer",
+	"color": "#FFFFFF",
+	"stepsPerBeat": 4,
+	"beatsPerMesure": 4,
+	"displayName": "Sexer",
+	"needsVoices": true,
+	"bpm": 160
+}

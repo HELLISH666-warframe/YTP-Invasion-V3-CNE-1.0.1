@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character x="280" icon="Crusade_Malleo" y="360" isGF="false" scale="10" color="#FF6565" isPlayer="false" antialiasing="false" sprite="Crusade_Malleo">
+	<anim x="20" loop="false" y="-8" fps="12" anim="Idle" name="danceLeft"/>
+	<anim x="20" loop="false" y="-8" fps="12" anim="Idle" name="danceRight"/>
+	<anim x="20" loop="false" y="-8" fps="12" anim="Up Pose" name="singUP"/>
+	<anim x="26" loop="false" y="-8" fps="12" anim="Left Pose" name="singLEFT"/>
+	<anim x="19" loop="false" y="-8" fps="12" anim="Right Pose" name="singRIGHT"/>
+	<anim x="20" loop="false" y="-8" fps="12" anim="Down Pose" name="singDOWN"/>
+	<anim x="14" loop="true" y="-24" fps="12" anim="Walk" name="walking"/>
+</character>

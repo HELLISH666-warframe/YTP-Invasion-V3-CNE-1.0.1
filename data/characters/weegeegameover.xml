@@ -1,0 +1,4 @@
+<!DOCTYPE codename-engine-character>
+<character isPlayer="true" flipX="true" x="0" y="350">
+	<anim name="firstDeath"     anim="BF dies"          fps="24"    loop="false" x="120" y="70"/>
+</character>

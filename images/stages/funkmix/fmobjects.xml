@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="fmobjects.png">
+<SubTexture name="fmobjects loop0000" x="0" y="0" width="80" height="16" frameX="0" frameY="0" frameWidth="80" frameHeight="16" />
+<SubTexture name="fmobjects loop0001" x="0" y="16" width="80" height="16" frameX="0" frameY="0" frameWidth="80" frameHeight="16" />
+<SubTexture name="fmobjects loop0002" x="0" y="32" width="80" height="16" frameX="0" frameY="0" frameWidth="80" frameHeight="16" />
+<SubTexture name="fmobjects loop0003" x="0" y="16" width="80" height="16" frameX="0" frameY="0" frameWidth="80" frameHeight="16" />
+<SubTexture name="fmobjects loop0004" x="0" y="0" width="80" height="16" frameX="0" frameY="0" frameWidth="80" frameHeight="16" />
+<SubTexture name="fmobjects loop0005" x="0" y="0" width="80" height="16" frameX="0" frameY="0" frameWidth="80" frameHeight="16" />
+</TextureAtlas>

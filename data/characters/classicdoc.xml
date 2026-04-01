@@ -1,0 +1,16 @@
+<!DOCTYPE codename-engine-character>
+<character isPlayer="true" flipX="true" x="-150" y="300" color="#343434" scale="2" antialiasing="false" holdTime="6" gameOverChar="classicdoc">
+    <anim name="idle"      anim="idle"      fps="24" loop="false" x="2" y="0"/>
+    <anim name="singUP"    anim="up0"    fps="24" loop="false" x="-30" y="72"/>
+    <anim name="singLEFT"  anim="left0"  fps="24" loop="false" x="77" y="26"/>
+    <anim name="singRIGHT" anim="right0" fps="24" loop="false" x="-75" y="-18"/>
+    <anim name="singDOWN"  anim="down0"  fps="24" loop="false" x="-30" y="10"/>
+    <anim name="singUPmiss"    anim="upMISS"    fps="24" loop="false" x="-30" y="72"/>
+    <anim name="singLEFTmiss"  anim="leftMISS"  fps="24" loop="false" x="77" y="26"/>
+    <anim name="singRIGHTmiss" anim="rightMISS" fps="24" loop="false" x="-75" y="-18"/>
+    <anim name="singDOWNmiss"  anim="downMISS"  fps="24" loop="false" x="-30" y="10"/>
+    <anim name="entrance"  anim="docenterance"  fps="24" loop="false" x="-9" y="26"/>
+    <anim name="lazer"  anim="lazer"  fps="24" loop="false" x="403" y="26"/>
+    <anim name="firstDeath"  anim="docwebbed"  fps="24" loop="false" x="270" y="71"/>
+    <anim name="deathLoop"  anim="docdeadloop"  fps="24" loop="false" x="-40" y="-96"/>
+</character>

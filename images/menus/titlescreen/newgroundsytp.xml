@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="newgroundsytp.png" width="1901" height="2342">
+	<SubTexture name="play0000" x="476" y="482" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0001" x="476" y="482" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0002" x="951" y="1" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0003" x="951" y="461" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0004" x="951" y="921" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0005" x="476" y="942" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0006" x="1" y="962" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0007" x="951" y="1381" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0008" x="476" y="1402" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0009" x="1" y="1422" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0010" x="1426" y="1" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0011" x="1426" y="461" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0012" x="1426" y="921" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0013" x="1426" y="1381" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0014" x="1" y="1882" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0015" x="1" y="1882" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0016" x="476" y="1862" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0017" x="476" y="1862" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0018" x="476" y="1862" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0019" x="476" y="1862" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0020" x="476" y="1862" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0021" x="476" y="1862" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0022" x="476" y="1862" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0023" x="476" y="1862" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0024" x="476" y="1862" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0025" x="476" y="1862" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0026" x="476" y="1862" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0027" x="476" y="1862" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0028" x="951" y="1841" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0029" x="951" y="1841" width="474" height="459" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0030" x="1426" y="1841" width="474" height="465" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0031" x="1426" y="1841" width="474" height="465" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0032" x="1" y="482" width="474" height="479" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0033" x="1" y="482" width="474" height="479" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0034" x="1" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0035" x="1" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0036" x="476" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0037" x="476" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0038" x="1" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0039" x="1" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0040" x="476" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0041" x="476" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0042" x="1" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0043" x="1" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0044" x="476" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0045" x="476" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0046" x="1" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0047" x="1" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0048" x="476" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0049" x="476" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0050" x="1" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0051" x="1" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0052" x="476" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0053" x="476" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0054" x="1" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0055" x="1" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0056" x="476" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+	<SubTexture name="play0057" x="476" y="1" width="474" height="480" frameX="-33" frameY="-40" frameWidth="540" frameHeight="540"/>
+</TextureAtlas>

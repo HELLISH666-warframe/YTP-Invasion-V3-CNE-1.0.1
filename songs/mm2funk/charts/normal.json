@@ -1,0 +1,7249 @@
+{
+	"events": [
+		{
+			"params": [
+				0.575,
+				0,
+				false,
+				0.4,
+				"quad",
+				"Out"
+			],
+			"name": "badass camera",
+			"time": 0
+		},
+		{
+			"params": [
+				"mm2funk",
+				"joker and Sakuroll"
+			],
+			"time": 372.670807453416,
+			"name": "Titlecard"
+		},
+		{
+			"params": [
+				1
+			],
+			"name": "Camera Movement",
+			"time": 5962.73291925466
+		},
+		{
+			"params": [
+				0
+			],
+			"name": "Camera Movement",
+			"time": 11925.4658385093
+		},
+		{
+			"params": [
+				0.65,
+				0,
+				false,
+				0.4,
+				"quad",
+				"Out"
+			],
+			"time": 11925.4658385093,
+			"name": "badass camera"
+		},
+		{
+			"params": [
+				2
+			],
+			"name": "Camera Movement",
+			"time": 14906.8322981366
+		},
+		{
+			"params": [
+				0.55,
+				0,
+				false,
+				0.4,
+				"sine",
+				"Out"
+			],
+			"name": "badass camera",
+			"time": 14906.8322981366
+		},
+		{
+			"params": [
+				0
+			],
+			"time": 17888.198757764,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				0.65,
+				0,
+				false,
+				0.4,
+				"quad",
+				"Out"
+			],
+			"name": "badass camera",
+			"time": 17888.198757764
+		},
+		{
+			"params": [
+				1
+			],
+			"name": "Camera Movement",
+			"time": 21242.2360248447
+		},
+		{
+			"params": [
+				1,
+				1
+			],
+			"time": 22360.248447205,
+			"name": "Camera Modulo Change"
+		},
+		{
+			"params": [
+				2
+			],
+			"time": 22732.9192546584,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				0
+			],
+			"name": "Camera Movement",
+			"time": 23850.9316770186
+		},
+		{
+			"params": [
+				2,
+				1
+			],
+			"time": 23850.9316770186,
+			"name": "Camera Modulo Change"
+		},
+		{
+			"params": [
+				0.6,
+				0,
+				false,
+				0.2,
+				"back",
+				"Out"
+			],
+			"time": 23850.9316770186,
+			"name": "badass camera"
+		},
+		{
+			"params": [
+				1
+			],
+			"name": "Camera Movement",
+			"time": 29813.6645962733
+		},
+		{
+			"params": [
+				4,
+				1
+			],
+			"name": "Camera Modulo Change",
+			"time": 34285.7142857143
+		},
+		{
+			"params": [
+				0.03,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 34844.7204968944
+		},
+		{
+			"params": [
+				0.03,
+				"camHUD"
+			],
+			"time": 35403.7267080745,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				2
+			],
+			"name": "Camera Movement",
+			"time": 35776.397515528
+		},
+		{
+			"params": [
+				2,
+				1
+			],
+			"name": "Camera Modulo Change",
+			"time": 35776.397515528
+		},
+		{
+			"params": [
+				1
+			],
+			"name": "Camera Movement",
+			"time": 37267.0807453416
+		},
+		{
+			"params": [
+				2
+			],
+			"time": 41739.1304347826,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				0
+			],
+			"name": "Camera Movement",
+			"time": 43229.8136645963
+		},
+		{
+			"params": [
+				1
+			],
+			"name": "Camera Movement",
+			"time": 46211.1801242236
+		},
+		{
+			"params": [
+				0.7333,
+				0,
+				false,
+				0.4,
+				"quad",
+				"Out"
+			],
+			"time": 46211.1801242236,
+			"name": "badass camera"
+		},
+		{
+			"params": [
+				4,
+				1
+			],
+			"time": 46211.1801242236,
+			"name": "Camera Modulo Change"
+		},
+		{
+			"params": [
+				0.8,
+				0,
+				false,
+				0.4,
+				"quad",
+				"Out"
+			],
+			"name": "badass camera",
+			"time": 46770.1863354037
+		},
+		{
+			"params": [
+				0.03,
+				"camHUD"
+			],
+			"time": 46770.1863354037,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.9,
+				0,
+				false,
+				0.4,
+				"quad",
+				"Out"
+			],
+			"name": "badass camera",
+			"time": 47329.1925465838
+		},
+		{
+			"params": [
+				0.03,
+				"camHUD"
+			],
+			"time": 47329.1925465838,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0
+			],
+			"name": "Camera Movement",
+			"time": 47701.8633540373
+		},
+		{
+			"params": [
+				0.65,
+				0,
+				false,
+				1,
+				"sine",
+				"Out"
+			],
+			"time": 47701.8633540373,
+			"name": "badass camera"
+		},
+		{
+			"params": [
+				2,
+				1
+			],
+			"time": 47701.8633540373,
+			"name": "Camera Modulo Change"
+		},
+		{
+			"params": [
+				1
+			],
+			"name": "Camera Movement",
+			"time": 53664.5962732919
+		},
+		{
+			"params": [
+				0.86,
+				0,
+				false,
+				16,
+				"sine",
+				"In"
+			],
+			"time": 58136.6459627329,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				1,
+				1
+			],
+			"name": "Camera Modulo Change",
+			"time": 58136.6459627329
+		},
+		{
+			"params": [
+				0.03,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 58695.652173913
+		},
+		{
+			"params": [
+				0.03,
+				"camHUD"
+			],
+			"time": 59254.6583850932,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				2
+			],
+			"name": "Camera Movement",
+			"time": 59627.3291925466
+		},
+		{
+			"params": [
+				0.55,
+				0,
+				false,
+				12,
+				"expo",
+				"Out"
+			],
+			"time": 59627.3291925466,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				0.575,
+				0,
+				false,
+				8,
+				"quad",
+				"Out"
+			],
+			"time": 61118.0124223602,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				0.6,
+				0,
+				false,
+				8,
+				"quad",
+				"Out"
+			],
+			"time": 61863.3540372671,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				0.55,
+				0,
+				false,
+				8,
+				"quad",
+				"Out"
+			],
+			"time": 62608.6956521739,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				0.6,
+				0,
+				false,
+				4,
+				"sine",
+				"Out"
+			],
+			"time": 64099.3788819876,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				0.65,
+				0,
+				false,
+				4,
+				"sine",
+				"Out"
+			],
+			"time": 64844.7204968944,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				0.575,
+				0,
+				false,
+				1,
+				"cube",
+				"Out"
+			],
+			"time": 65590.0621118012,
+			"name": "badass camera"
+		},
+		{
+			"params": [
+				0.55,
+				0,
+				false,
+				6,
+				"quart",
+				"Out"
+			],
+			"time": 66894.4099378882,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				0.575,
+				0,
+				false,
+				8,
+				"quad",
+				"Out"
+			],
+			"time": 68571.4285714286,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				0.6,
+				0,
+				false,
+				8,
+				"quad",
+				"Out"
+			],
+			"name": "badass camera Steps",
+			"time": 69316.7701863354
+		},
+		{
+			"params": [
+				0.625,
+				0,
+				false,
+				8,
+				"quad",
+				"Out"
+			],
+			"time": 70062.1118012422,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				0.65,
+				0,
+				false,
+				8,
+				"quad",
+				"Out"
+			],
+			"name": "badass camera Steps",
+			"time": 70807.4534161491
+		},
+		{
+			"params": [
+				0.6,
+				0,
+				false,
+				12,
+				"sine",
+				"Out"
+			],
+			"time": 71552.7950310559,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				0
+			],
+			"time": 73416.149068323,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				2
+			],
+			"time": 74161.4906832298,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				0.55,
+				0,
+				false,
+				1,
+				"quad",
+				"Out"
+			],
+			"time": 74534.1614906832,
+			"name": "badass camera"
+		},
+		{
+			"params": [
+				0
+			],
+			"time": 75838.5093167702,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				0.65,
+				0,
+				false,
+				0.4,
+				"quad",
+				"Out"
+			],
+			"time": 76583.850931677,
+			"name": "badass camera"
+		},
+		{
+			"params": [
+				2
+			],
+			"time": 77142.8571428571,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				0.55,
+				0,
+				false,
+				2,
+				"quart",
+				"Out"
+			],
+			"time": 77515.5279503106,
+			"name": "badass camera"
+		},
+		{
+			"params": [
+				1
+			],
+			"name": "Camera Movement",
+			"time": 79378.8819875776
+		},
+		{
+			"params": [
+				0.65,
+				0,
+				false,
+				8,
+				"cube",
+				"Out"
+			],
+			"time": 80496.8944099379,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				2,
+				1
+			],
+			"name": "Camera Modulo Change",
+			"time": 80496.8944099379
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				false,
+				6,
+				"cube",
+				"Out"
+			],
+			"name": "badass camera Steps",
+			"time": 81242.2360248447
+		},
+		{
+			"params": [
+				0.8,
+				0,
+				false,
+				6,
+				"cube",
+				"Out"
+			],
+			"time": 81801.2422360248,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				0.9,
+				0,
+				false,
+				4,
+				"cube",
+				"Out"
+			],
+			"name": "badass camera Steps",
+			"time": 82546.5838509317
+		},
+		{
+			"params": [
+				0.8,
+				0,
+				false,
+				4,
+				"cube",
+				"In"
+			],
+			"time": 83105.5900621118,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				0.65,
+				0,
+				false,
+				10,
+				"quart",
+				"Out"
+			],
+			"name": "badass camera Steps",
+			"time": 83478.2608695652
+		},
+		{
+			"params": [
+				0
+			],
+			"time": 83478.2608695652,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				4,
+				1
+			],
+			"name": "Camera Modulo Change",
+			"time": 83478.2608695652
+		},
+		{
+			"params": [
+				1,
+				360,
+				false,
+				4,
+				"cube",
+				"Out"
+			],
+			"name": "badass camera Steps",
+			"time": 86086.9565217391
+		},
+		{
+			"params": [
+				1,
+				1
+			],
+			"name": "Camera Modulo Change",
+			"time": 86459.6273291925
+		},
+		{
+			"params": [
+				0.65,
+				360,
+				false,
+				0.4,
+				"quad",
+				"Out"
+			],
+			"name": "badass camera",
+			"time": 86459.6273291925
+		},
+		{
+			"params": [
+				2
+			],
+			"name": "Camera Movement",
+			"time": 86459.6273291925
+		},
+		{
+			"params": [
+				0.6,
+				360,
+				false,
+				0.4,
+				"quad",
+				"Out"
+			],
+			"name": "badass camera",
+			"time": 87950.3105590062
+		},
+		{
+			"params": [
+				0.55,
+				360,
+				false,
+				0.4,
+				"quad",
+				"Out"
+			],
+			"time": 88695.652173913,
+			"name": "badass camera"
+		},
+		{
+			"params": [
+				0.65,
+				360,
+				false,
+				4,
+				"quad",
+				"InOut"
+			],
+			"name": "badass camera Steps",
+			"time": 89254.6583850932
+		},
+		{
+			"params": [
+				1
+			],
+			"name": "Camera Movement",
+			"time": 89440.9937888199
+		},
+		{
+			"params": [
+				4,
+				1
+			],
+			"name": "Camera Modulo Change",
+			"time": 93913.0434782609
+		},
+		{
+			"params": [
+				0
+			],
+			"name": "Camera Movement",
+			"time": 95403.7267080744
+		},
+		{
+			"params": [
+				1,
+				1
+			],
+			"name": "Camera Modulo Change",
+			"time": 95403.7267080744
+		},
+		{
+			"params": [
+				2
+			],
+			"name": "Camera Movement",
+			"time": 98012.4223602484
+		},
+		{
+			"params": [
+				1
+			],
+			"name": "Camera Movement",
+			"time": 98385.0931677017
+		},
+		{
+			"params": [
+				0.75,
+				360,
+				false,
+				2,
+				"circ",
+				"Out"
+			],
+			"name": "badass camera Steps",
+			"time": 100993.788819876
+		},
+		{
+			"params": [
+				0.9,
+				360,
+				false,
+				2,
+				"circ",
+				"Out"
+			],
+			"time": 101180.124223602,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				0
+			],
+			"name": "Camera Movement",
+			"time": 101366.459627329
+		},
+		{
+			"params": [
+				0.6,
+				360,
+				false,
+				0.6,
+				"sine",
+				"Out"
+			],
+			"name": "badass camera",
+			"time": 101366.459627329
+		},
+		{
+			"params": [
+				2
+			],
+			"name": "Camera Movement",
+			"time": 104347.826086956
+		},
+		{
+			"params": [
+				0.65,
+				360,
+				false,
+				6,
+				"quad",
+				"Out"
+			],
+			"name": "badass camera Steps",
+			"time": 105093.167701863
+		},
+		{
+			"params": [
+				0.7,
+				360,
+				false,
+				6,
+				"quad",
+				"Out"
+			],
+			"time": 105838.50931677,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				0.65,
+				360,
+				false,
+				8,
+				"cube",
+				"In"
+			],
+			"name": "badass camera Steps",
+			"time": 106583.850931677
+		},
+		{
+			"params": [
+				0
+			],
+			"name": "Camera Movement",
+			"time": 107329.192546584
+		},
+		{
+			"params": [
+				0.55,
+				360,
+				false,
+				1,
+				"cube",
+				"Out"
+			],
+			"name": "badass camera",
+			"time": 107329.192546584
+		},
+		{
+			"params": [
+				4,
+				1
+			],
+			"name": "Camera Modulo Change",
+			"time": 107329.192546584
+		},
+		{
+			"params": [
+				0,
+				"0",
+				"wood2",
+				false
+			],
+			"time": 108819.875776398,
+			"name": "Change Character"
+		},
+		{
+			"params": [
+				1
+			],
+			"name": "Camera Movement",
+			"time": 113664.596273292
+		},
+		{
+			"params": [
+				0
+			],
+			"name": "Camera Movement",
+			"time": 118695.652173913
+		},
+		{
+			"params": [
+				1
+			],
+			"name": "Camera Movement",
+			"time": 126335.403726708
+		},
+		{
+			"params": [
+				0,
+				"0",
+				"wood",
+				false
+			],
+			"time": 131180.124223602,
+			"name": "Change Character"
+		},
+		{
+			"params": [
+				0.75,
+				0,
+				false,
+				4,
+				"cube",
+				"Out"
+			],
+			"name": "badass camera Steps",
+			"time": 131180.124223602
+		},
+		{
+			"params": [
+				2,
+				1
+			],
+			"name": "Camera Modulo Change",
+			"time": 131180.124223602
+		},
+		{
+			"params": [
+				0
+			],
+			"name": "Camera Movement",
+			"time": 131552.795031056
+		},
+		{
+			"params": [
+				0.65,
+				0,
+				false,
+				2,
+				"cube",
+				"Out"
+			],
+			"name": "badass camera",
+			"time": 131552.795031056
+		},
+		{
+			"params": [
+				1
+			],
+			"name": "Camera Movement",
+			"time": 134161.49068323
+		},
+		{
+			"params": [
+				0
+			],
+			"name": "Camera Movement",
+			"time": 137142.857142857
+		},
+		{
+			"params": [
+				0.675,
+				0,
+				false,
+				3,
+				"quad",
+				"Out"
+			],
+			"name": "badass camera Steps",
+			"time": 138633.540372671
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				false,
+				3,
+				"quad",
+				"Out"
+			],
+			"time": 139006.211180124,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				false,
+				3,
+				"quad",
+				"Out"
+			],
+			"name": "badass camera Steps",
+			"time": 139378.881987578
+		},
+		{
+			"params": [
+				0.6666,
+				0,
+				false,
+				3,
+				"quad",
+				"Out"
+			],
+			"time": 139751.552795031,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				1
+			],
+			"name": "Camera Movement",
+			"time": 140124.223602484
+		},
+		{
+			"params": [
+				0.65,
+				0,
+				false,
+				0.5,
+				"sine",
+				"Out"
+			],
+			"name": "badass camera",
+			"time": 140124.223602484
+		},
+		{
+			"params": [
+				0.675,
+				0,
+				false,
+				3,
+				"quad",
+				"Out"
+			],
+			"time": 141614.906832298,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				false,
+				3,
+				"quad",
+				"Out"
+			],
+			"name": "badass camera Steps",
+			"time": 141987.577639752
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				false,
+				3,
+				"quad",
+				"Out"
+			],
+			"time": 142360.248447205,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				0.6666,
+				0,
+				false,
+				3,
+				"quad",
+				"Out"
+			],
+			"name": "badass camera Steps",
+			"time": 142732.919254658
+		},
+		{
+			"params": [
+				2
+			],
+			"name": "Camera Movement",
+			"time": 143105.590062112
+		},
+		{
+			"params": [
+				1,
+				1
+			],
+			"name": "Camera Modulo Change",
+			"time": 143105.590062112
+		},
+		{
+			"params": [
+				0.55,
+				0,
+				false,
+				1,
+				"quad",
+				"Out"
+			],
+			"name": "badass camera",
+			"time": 143105.590062112
+		},
+		{
+			"params": [
+				0.6,
+				0,
+				false,
+				1,
+				"quad",
+				"Out"
+			],
+			"name": "badass camera",
+			"time": 146086.956521739
+		},
+		{
+			"params": [
+				0
+			],
+			"name": "Camera Movement",
+			"time": 149068.322981366
+		},
+		{
+			"params": [
+				0.65,
+				0,
+				false,
+				1,
+				"quad",
+				"Out"
+			],
+			"name": "badass camera",
+			"time": 149068.322981366
+		},
+		{
+			"params": [
+				0.6,
+				0,
+				false,
+				8,
+				"cube",
+				"Out"
+			],
+			"name": "badass camera Steps",
+			"time": 150559.00621118
+		},
+		{
+			"params": [
+				0.55,
+				0,
+				false,
+				8,
+				"cube",
+				"Out"
+			],
+			"time": 151304.347826087,
+			"name": "badass camera Steps"
+		},
+		{
+			"params": [
+				2
+			],
+			"name": "Camera Movement",
+			"time": 152049.689440994
+		},
+		{
+			"params": [
+				0.575,
+				0,
+				false,
+				6,
+				"quart",
+				"Out"
+			],
+			"name": "badass camera Steps",
+			"time": 152049.689440994
+		},
+		{
+			"params": [
+				0.625,
+				0,
+				false,
+				6,
+				"quart",
+				"Out"
+			],
+			"name": "badass camera Steps",
+			"time": 153540.372670807
+		},
+		{
+			"params": [
+				0
+			],
+			"name": "Camera Movement",
+			"time": 155031.055900621
+		},
+		{
+			"params": [
+				0.55,
+				0,
+				false,
+				0.5,
+				"linear",
+				"Out"
+			],
+			"name": "badass camera",
+			"time": 155031.055900621
+		},
+		{
+			"params": [
+				4,
+				1
+			],
+			"name": "Camera Modulo Change",
+			"time": 155031.055900621
+		},
+		{
+			"params": [
+				true,
+				30
+			],
+			"name": "Bouncy HUD",
+			"time": 156149.068322981
+		},
+		{
+			"params": [
+				1,
+				1
+			],
+			"name": "Camera Modulo Change",
+			"time": 156521.739130435
+		},
+		{
+			"params": [
+				false,
+				30
+			],
+			"name": "Bouncy HUD",
+			"time": 156521.739130435
+		},
+		{
+			"params": [
+				4,
+				1
+			],
+			"time": 158012.422360248,
+			"name": "Camera Modulo Change"
+		},
+		{
+			"params": [
+				true,
+				30
+			],
+			"time": 159130.434782609,
+			"name": "Bouncy HUD"
+		},
+		{
+			"params": [
+				1,
+				1
+			],
+			"name": "Camera Modulo Change",
+			"time": 159503.105590062
+		},
+		{
+			"params": [
+				false,
+				30
+			],
+			"name": "Bouncy HUD",
+			"time": 159503.105590062
+		},
+		{
+			"params": [
+				1
+			],
+			"name": "Camera Movement",
+			"time": 160993.788819876
+		},
+		{
+			"params": [
+				4,
+				1
+			],
+			"name": "Camera Modulo Change",
+			"time": 160993.788819876
+		},
+		{
+			"params": [
+				true,
+				30
+			],
+			"name": "Bouncy HUD",
+			"time": 162111.801242236
+		},
+		{
+			"params": [
+				1,
+				1
+			],
+			"time": 162484.472049689,
+			"name": "Camera Modulo Change"
+		},
+		{
+			"params": [
+				false,
+				30
+			],
+			"name": "Bouncy HUD",
+			"time": 162484.472049689
+		},
+		{
+			"params": [
+				4,
+				1
+			],
+			"name": "Camera Modulo Change",
+			"time": 163975.155279503
+		},
+		{
+			"params": [
+				true,
+				30
+			],
+			"name": "Bouncy HUD",
+			"time": 165093.167701863
+		},
+		{
+			"params": [
+				1,
+				1
+			],
+			"time": 165465.838509317,
+			"name": "Camera Modulo Change"
+		},
+		{
+			"params": [
+				false,
+				30
+			],
+			"name": "Bouncy HUD",
+			"time": 165465.838509317
+		},
+		{
+			"params": [
+				999,
+				1
+			],
+			"name": "Camera Modulo Change",
+			"time": 166956.52173913
+		},
+		{
+			"params": [
+				1,
+				"hey"
+			],
+			"name": "Play Animation",
+			"time": 167329.192546584
+		},
+		{
+			"params": [
+				2
+			],
+			"name": "Camera Movement",
+			"time": 169937.888198758
+		}
+	],
+	"scrollSpeed": 2.6,
+	"strumLines": [
+		{
+			"notes": [
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 9.09494701772928e-13,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 372.670807453417,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 559.006211180125,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 931.677018633541,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863354,
+					"time": 1118.01242236025,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 1304.34782608696,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863354,
+					"time": 1490.68322981367,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 1677.01863354037,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 563.167701863354,
+					"time": 2049.68944099379,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 2096.27329192547,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 2608.69565217391,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863354,
+					"time": 2981.36645962733,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 3167.70186335404,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 3540.37267080745,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 3913.04347826087,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 4099.37888198758,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 4285.71428571429,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863354,
+					"time": 4472.049689441,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 4658.3850931677,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 5031.05590062112,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 328.167701863355,
+					"time": 5077.63975155279,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 5403.72670807453,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 5590.06211180124,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 5776.39751552795,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 11925.4658385093,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863369,
+					"time": 12111.801242236,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863375,
+					"time": 12298.1366459627,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863355,
+					"time": 12484.4720496894,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863355,
+					"time": 12670.8074534162,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863355,
+					"time": 12857.1428571429,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863355,
+					"time": 13043.4782608696,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 13229.8136645963,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863353,
+					"time": 13602.4844720497,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 13788.8198757764,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 13975.1552795031,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 14161.4906832298,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 14347.8260869565,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 14534.1614906832,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 14720.4968944099,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 14906.8322981366,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 15838.5093167702,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 16024.8447204969,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 16211.1801242236,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 16397.5155279503,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 16444.099378882,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 16583.850931677,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863353,
+					"time": 16956.5217391304,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 17329.1925465839,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863356,
+					"time": 17515.5279503106,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 17701.8633540373,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863353,
+					"time": 18074.5341614907,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863353,
+					"time": 18260.8695652174,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863353,
+					"time": 18447.2049689441,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863353,
+					"time": 18633.5403726708,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 18819.8757763975,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863353,
+					"time": 19006.2111801242,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 19192.5465838509,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863353,
+					"time": 19378.8819875776,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863356,
+					"time": 19565.2173913044,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863353,
+					"time": 19751.5527950311,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863356,
+					"time": 19937.8881987578,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 188.167701863356,
+					"time": 20124.2236024845,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 20310.5590062112,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863353,
+					"time": 20496.8944099379,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863353,
+					"time": 20683.2298136646,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 20869.5652173913,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 704.167701863353,
+					"time": 20916.149068323,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 375.167701863353,
+					"time": 21242.2360248447,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 22732.9192546584,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 22919.2546583851,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 751.167701863353,
+					"time": 23105.5900621118,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 375.167701863353,
+					"time": 23478.2608695652,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 23850.9316770186,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 24037.2670807454,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 24130.4347826087,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 186.335403726716,
+					"time": 24223.602484472,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 24409.9378881988,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 24782.6086956522,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 24968.9440993789,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 25155.2795031056,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863356,
+					"time": 25341.6149068323,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 25527.950310559,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863356,
+					"time": 25714.2857142857,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 25900.6211180124,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 375.167701863353,
+					"time": 26086.9565217391,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 375.167701863353,
+					"time": 26459.6273291926,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 26832.298136646,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863356,
+					"time": 27018.6335403727,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 27204.9689440994,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863356,
+					"time": 27391.3043478261,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 27577.6397515528,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 27670.8074534162,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863356,
+					"time": 27763.9751552795,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 27950.3105590062,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 28136.6459627329,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863324,
+					"time": 28322.9813664596,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863353,
+					"time": 28509.3167701863,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 28695.6521739131,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863356,
+					"time": 28881.9875776398,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 375.167701863353,
+					"time": 29068.3229813665,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863356,
+					"time": 29254.6583850932,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863356,
+					"time": 29440.9937888199,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863356,
+					"time": 29627.3291925466,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 35776.397515528,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 35869.5652173913,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 35962.7329192547,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 36055.900621118,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 36149.0683229814,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 36335.4037267081,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 36428.5714285714,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 36521.7391304348,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 36614.9068322981,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 36708.0745341615,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 36894.4099378882,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863349,
+					"time": 37080.7453416149,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 37267.0807453416,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 37453.4161490683,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 37826.0869565217,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 38198.7577639752,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 38385.0931677019,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 38571.4285714286,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 38757.7639751553,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 38944.099378882,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 39316.7701863354,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 39689.4409937888,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 39875.7763975155,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 40062.1118012422,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 40248.447204969,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 40434.7826086957,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 40807.4534161491,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 41180.1242236025,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 41366.4596273292,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 41552.7950310559,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 41739.1304347826,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863356,
+					"time": 42298.1366459627,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 42670.8074534162,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 42857.1428571429,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 43043.4782608696,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 1127.16770186336,
+					"time": 43229.8136645963,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 564.167701863356,
+					"time": 43788.8198757764,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 44347.8260869565,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 328.167701863356,
+					"time": 44394.4099378882,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 752.167701863349,
+					"time": 44720.4968944099,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 45652.1739130435,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 45838.5093167702,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863356,
+					"time": 46024.8447204969,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863356,
+					"time": 46211.1801242236,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863356,
+					"time": 46397.5155279503,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863349,
+					"time": 46583.850931677,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 375.167701863356,
+					"time": 46770.1863354037,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 47142.8571428572,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863349,
+					"time": 47329.1925465839,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863356,
+					"time": 47515.5279503106,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 47701.8633540373,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 328.583850931675,
+					"time": 47748.447204969,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 48074.5341614907,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 48167.701863354,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 48260.8695652174,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 48354.0372670808,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863371,
+					"time": 48447.2049689441,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863356,
+					"time": 48633.5403726708,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863356,
+					"time": 48819.8757763975,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863356,
+					"time": 49006.2111801242,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 49192.5465838509,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 49285.7142857143,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 49378.8819875776,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 49472.049689441,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 49658.3850931677,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 49751.5527950311,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 49844.7204968944,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 372.670807453418,
+					"time": 49937.8881987578,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 375.167701863356,
+					"time": 50310.5590062112,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 50683.2298136646,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 50776.397515528,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863349,
+					"time": 50869.5652173913,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 51055.900621118,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863356,
+					"time": 51242.2360248447,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 51428.5714285714,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 51521.7391304348,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863349,
+					"time": 51614.9068322981,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 51801.2422360249,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863356,
+					"time": 51987.5776397516,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863356,
+					"time": 52173.9130434783,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 52360.248447205,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 188.167701863356,
+					"time": 52453.4161490683,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 52732.9192546584,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863356,
+					"time": 52919.2546583851,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 53105.5900621118,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863349,
+					"time": 53291.9254658385,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863356,
+					"time": 53478.2608695652,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 283,
+					"time": 53664.5962732919,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 470,
+					"time": 53850.9316770186,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 658,
+					"time": 54037.2670807454,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 188.167701863291,
+					"time": 59813.6645962733,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 60000,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 60186.3354037267,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 518.583850931675,
+					"time": 60232.9192546584,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 375.167701863298,
+					"time": 60745.3416149068,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 61118.0124223603,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 61304.347826087,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 61677.0186335404,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 329.751552795038,
+					"time": 61723.6024844721,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 62049.6894409938,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 62236.0248447205,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 62282.6086956522,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 375.167701863349,
+					"time": 62422.3602484472,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 62795.0310559006,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863349,
+					"time": 62981.3664596273,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 63167.7018633541,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 234.583850931682,
+					"time": 63354.0372670808,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 234.583850931682,
+					"time": 63602.4844720497,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 63850.9316770186,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 63975.1552795031,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 751.167701863356,
+					"time": 64099.3788819876,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 658.167701863349,
+					"time": 64844.7204968944,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 753.167701863349,
+					"time": 65590.0621118012,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 65636.6459627329,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 66521.7391304348,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 375.167701863364,
+					"time": 66894.4099378882,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 375.167701863349,
+					"time": 67267.0807453416,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 563.167701863349,
+					"time": 67639.751552795,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 375.167701863349,
+					"time": 68198.7577639752,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 751.167701863364,
+					"time": 68571.4285714286,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 751.167701863349,
+					"time": 69316.7701863354,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 751.167701863364,
+					"time": 70062.1118012422,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 752.167701863349,
+					"time": 70807.4534161491,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 759.167701863349,
+					"time": 71552.7950310559,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863349,
+					"time": 73416.1490683229,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 73602.4844720497,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863349,
+					"time": 73788.8198757764,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 73975.1552795031,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863349,
+					"time": 74161.4906832298,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863349,
+					"time": 74347.8260869565,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863349,
+					"time": 74534.1614906832,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 74720.4968944099,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863349,
+					"time": 74906.8322981366,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 75093.1677018633,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863364,
+					"time": 75279.50310559,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 75465.8385093167,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863349,
+					"time": 75652.1739130434,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 75838.5093167702,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 328.583850931667,
+					"time": 75885.0931677018,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 76211.1801242236,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 470,
+					"time": 76583.850931677,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 375.167701863349,
+					"time": 77142.8571428571,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 753.167701863364,
+					"time": 77515.5279503105,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 83478.2608695652,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 83850.9316770186,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 84037.2670807453,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 84409.9378881987,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863364,
+					"time": 84596.2732919254,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 84782.6086956522,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863349,
+					"time": 84968.9440993789,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 85155.2795031056,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 85527.9503105589,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 328.583850931667,
+					"time": 85574.5341614906,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 85900.6211180123,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 85993.7888198757,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 375.167701863349,
+					"time": 86086.956521739,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 234.583850931667,
+					"time": 86086.956521739,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863349,
+					"time": 86459.6273291925,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 86645.9627329192,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 86739.1304347825,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 86832.2981366459,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 86925.4658385092,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 87018.6335403726,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 87111.8012422359,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 87204.9689440993,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 87329.1925465838,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 87453.4161490682,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 235.583850931667,
+					"time": 87577.6397515527,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 87826.0869565217,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 87950.3105590061,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 88074.5341614906,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 88136.6459627328,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 88198.7577639751,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 88322.9813664595,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 88447.204968944,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 88571.4285714285,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 88695.652173913,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 88819.8757763974,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 88944.0993788819,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 89068.3229813664,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 89192.5465838508,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 89316.7701863353,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 753.167701863364,
+					"time": 89440.9937888198,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 751.167701863349,
+					"time": 94658.3850931676,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 95590.0621118011,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 95683.2298136645,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863189,
+					"time": 95776.3975155278,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 95962.7329192545,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863174,
+					"time": 96149.0683229812,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 96335.4037267079,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863233,
+					"time": 96521.7391304347,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 96708.0745341614,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863189,
+					"time": 96894.4099378881,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 97080.7453416148,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 97267.0807453415,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 97313.6645962732,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 97453.4161490682,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863524,
+					"time": 97639.7515527949,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 97826.0869565216,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.16770186348,
+					"time": 98012.4223602483,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 98198.757763975,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 375.167701863364,
+					"time": 98385.0931677017,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 101925.465838509,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 102018.633540373,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863174,
+					"time": 102111.801242236,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 102298.136645963,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 186.335403726727,
+					"time": 102484.472049689,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 102670.807453416,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863524,
+					"time": 102857.142857143,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 103043.478260869,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 103136.645962733,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863349,
+					"time": 103229.813664596,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 103416.149068323,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 103602.48447205,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 103649.068322981,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 103788.819875776,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863174,
+					"time": 103975.155279503,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863174,
+					"time": 104161.49068323,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 751.167701863364,
+					"time": 104347.826086956,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 751.167701863349,
+					"time": 105093.167701863,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 105838.50931677,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 1456.58385093168,
+					"time": 105885.093167702,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 107142.857142857,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 107236.02484472,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 107329.192546584,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 107701.863354037,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 107888.198757764,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 108074.534161491,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 108447.204968944,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 108633.540372671,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 281.167701863262,
+					"time": 108819.875776397,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 281.167701863364,
+					"time": 109099.378881987,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 281.167701863436,
+					"time": 109378.881987577,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 469.167701863364,
+					"time": 109658.385093168,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863349,
+					"time": 110124.223602484,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 375.167701863364,
+					"time": 110310.559006211,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863174,
+					"time": 110683.229813664,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863204,
+					"time": 110869.565217391,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 111055.900621118,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 111428.571428571,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 111677.01863354,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 111801.242236025,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 112080.745341615,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 112360.248447205,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 657.167701863349,
+					"time": 112639.751552795,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 565.167701863436,
+					"time": 113291.925465838,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 119254.658385093,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 119627.329192546,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 119813.664596273,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 120000,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 120186.335403726,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 120279.50310559,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 120372.670807453,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 120559.00621118,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 281.167701863495,
+					"time": 120745.341614907,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 234.583850931667,
+					"time": 120931.677018633,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 281.167701863349,
+					"time": 121024.844720497,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 281.167701863349,
+					"time": 121304.347826087,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 469.167701863349,
+					"time": 121583.850931677,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 122049.689440994,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 122236.02484472,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 122422.360248447,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 122562.111801242,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 122655.279503105,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 122795.0310559,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 122981.366459627,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 123260.869565217,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 123447.204968944,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 123633.540372671,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 752.167701863495,
+					"time": 123726.708074534,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 751.167701863436,
+					"time": 123726.708074534,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 751.167701863364,
+					"time": 124472.049689441,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 704.583850931667,
+					"time": 124518.633540372,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 751.167701863349,
+					"time": 125217.391304348,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863335,
+					"time": 131180.124223602,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 281.167701863335,
+					"time": 131180.124223602,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 375.167701863364,
+					"time": 131180.124223602,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863364,
+					"time": 131739.130434782,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 131925.465838509,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 132111.801242236,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863364,
+					"time": 132298.136645962,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 132484.472049689,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 132531.055900621,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863335,
+					"time": 133229.813664596,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 133416.149068323,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 133602.484472049,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 375.167701863364,
+					"time": 133788.819875776,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863364,
+					"time": 133975.155279503,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863335,
+					"time": 134161.49068323,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 134347.826086956,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863364,
+					"time": 137329.192546584,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 137515.52795031,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863364,
+					"time": 137701.863354037,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863364,
+					"time": 137888.198757764,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 138074.53416149,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863335,
+					"time": 138260.869565217,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 138447.204968944,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 138633.540372671,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 138819.875776397,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 138913.043478261,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863364,
+					"time": 139006.211180124,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 139192.546583851,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 139285.714285714,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863335,
+					"time": 139378.881987577,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 139565.217391304,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863364,
+					"time": 139751.552795031,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 139937.888198758,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 1410,
+					"time": 140124.223602484,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 141428.571428571,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 141521.739130435,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 1410,
+					"time": 141614.906832298,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 751.167701863335,
+					"time": 143850.931677018,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 751.167701863364,
+					"time": 144596.273291925,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 751.167701863364,
+					"time": 145341.614906832,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 751.167701863364,
+					"time": 146086.956521739,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 146832.298136646,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 147018.633540372,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 147391.304347826,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 147763.975155279,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 147810.559006211,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 147950.310559006,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863335,
+					"time": 148136.645962733,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863364,
+					"time": 148322.981366459,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 148509.316770186,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 94,
+					"time": 148695.652173913,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 148881.98757764,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863364,
+					"time": 149068.322981366,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 149254.658385093,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863364,
+					"time": 149440.99378882,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863364,
+					"time": 149627.329192546,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863364,
+					"time": 149813.664596273,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 150000,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863335,
+					"time": 150186.335403727,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 150372.670807453,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 150559.00621118,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 704.583850931696,
+					"time": 150605.590062112,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 751.167701863335,
+					"time": 151304.347826087,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 282,
+					"time": 152049.689440994,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 282,
+					"time": 152236.02484472,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 283.664596273302,
+					"time": 152422.360248447,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 470,
+					"time": 152608.695652174,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 282,
+					"time": 152981.366459627,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 375.167701863335,
+					"time": 153167.701863354,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863335,
+					"time": 153354.037267081,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 286,
+					"time": 153540.372670807,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 282,
+					"time": 153726.708074534,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 283.664596273302,
+					"time": 153913.043478261,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 472,
+					"time": 154099.378881987,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 282,
+					"time": 154472.049689441,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 375.167701863364,
+					"time": 154658.385093168,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863364,
+					"time": 154844.720496894,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 155031.055900621,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 155403.726708075,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 155590.062111801,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 155962.732919255,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863335,
+					"time": 156149.068322981,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 156149.068322981,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863364,
+					"time": 156335.403726708,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 156335.403726708,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863364,
+					"time": 156521.739130435,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 156708.074534161,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 563.167701863364,
+					"time": 157080.745341615,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 157127.329192547,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 157639.751552795,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863364,
+					"time": 158012.422360248,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 158198.757763975,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 158571.428571429,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 158944.099378882,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 159130.434782609,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 159130.434782609,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863364,
+					"time": 159316.770186335,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 159316.770186335,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863335,
+					"time": 159503.105590062,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 159689.440993789,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 160062.111801242,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 328.167701863335,
+					"time": 160108.695652174,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 160434.782608696,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 160621.118012422,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 160807.453416149,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 166956.52173913,
+					"type": 0
+				}
+			],
+			"visible": true,
+			"strumPos": [
+				0,
+				50
+			],
+			"position": "dad",
+			"strumScale": 1,
+			"vocalsSuffix": "",
+			"strumLinePos": 0.25,
+			"type": 0,
+			"characters": [
+				"wood"
+			]
+		},
+		{
+			"notes": [
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 5962.73291925466,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 6335.40372670807,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 6521.73913043478,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 6894.4099378882,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863354,
+					"time": 7080.74534161491,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 7267.08074534161,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863362,
+					"time": 7453.41614906832,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 7639.75155279503,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 563.167701863354,
+					"time": 8012.42236024845,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 8059.00621118012,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 8571.42857142857,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863355,
+					"time": 8944.09937888199,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 9130.4347826087,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 9503.10559006211,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 9875.77639751553,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 10062.1118012422,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 10248.4472049689,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863355,
+					"time": 10434.7826086957,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 10621.1180124224,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 10993.7888198758,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 328.167701863353,
+					"time": 11040.3726708075,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 11366.4596273292,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863353,
+					"time": 11552.7950310559,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 11739.1304347826,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 11925.4658385093,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 328.167701863355,
+					"time": 11972.049689441,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 12298.1366459627,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863355,
+					"time": 15093.1677018634,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 15279.5031055901,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 15326.0869565217,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863355,
+					"time": 15465.8385093168,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863353,
+					"time": 15652.1739130435,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863353,
+					"time": 15838.5093167702,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863353,
+					"time": 16024.8447204969,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 16211.1801242236,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 328.167701863365,
+					"time": 16257.7639751553,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 375.167701863353,
+					"time": 16583.850931677,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 471.664596273291,
+					"time": 16956.5217391304,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 282,
+					"time": 17329.1925465839,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 375.167701863356,
+					"time": 17515.5279503106,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863353,
+					"time": 17701.8633540373,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 377.167701863356,
+					"time": 17888.198757764,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 21242.2360248447,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863353,
+					"time": 21614.9068322981,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 21801.2422360248,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 21987.5776397516,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863353,
+					"time": 22173.9130434783,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863353,
+					"time": 22546.5838509317,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 22732.9192546584,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863353,
+					"time": 22919.2546583851,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863353,
+					"time": 23105.5900621118,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 23291.9254658385,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863356,
+					"time": 23478.2608695652,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 23664.5962732919,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 23850.9316770186,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 328.167701863356,
+					"time": 23897.5155279503,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 29813.6645962733,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 30000,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 30093.1677018634,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 186.335403726702,
+					"time": 30186.3354037267,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 30372.6708074534,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 30745.3416149068,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 30931.6770186335,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 31118.0124223603,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863356,
+					"time": 31304.347826087,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 31490.6832298137,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863356,
+					"time": 31677.0186335404,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 31863.3540372671,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 375.167701863353,
+					"time": 32049.6894409938,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 375.167701863356,
+					"time": 32422.3602484472,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 32795.0310559006,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863349,
+					"time": 32981.3664596273,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 33167.701863354,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863356,
+					"time": 33354.0372670807,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 33540.3726708075,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 33633.5403726708,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863349,
+					"time": 33726.7080745342,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 33913.0434782609,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 34099.3788819876,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863356,
+					"time": 34285.7142857143,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863356,
+					"time": 34472.049689441,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 34658.3850931677,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863356,
+					"time": 34844.7204968944,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 375.167701863356,
+					"time": 35031.0559006211,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863356,
+					"time": 35217.3913043478,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863349,
+					"time": 35403.7267080745,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863349,
+					"time": 35590.0621118012,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 35776.397515528,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 189.167701863356,
+					"time": 36335.4037267081,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 36708.0745341615,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 36894.4099378882,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 37080.7453416149,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 1127.16770186335,
+					"time": 37267.0807453416,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 563.167701863349,
+					"time": 37826.0869565217,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 38385.0931677019,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 328.167701863356,
+					"time": 38431.6770186335,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 752.167701863356,
+					"time": 38757.7639751553,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 39689.4409937888,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 39875.7763975155,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863356,
+					"time": 40062.1118012422,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863356,
+					"time": 40248.447204969,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863356,
+					"time": 40434.7826086957,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863356,
+					"time": 40621.1180124224,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 375.167701863356,
+					"time": 40807.4534161491,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 41180.1242236025,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863356,
+					"time": 41366.4596273292,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863356,
+					"time": 41552.7950310559,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 41739.1304347826,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 41832.298136646,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 41925.4658385093,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 42018.6335403727,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 42111.801242236,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 42298.1366459627,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 42391.3043478261,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 42484.4720496894,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 42577.6397515528,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 42670.8074534162,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 42857.1428571429,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863356,
+					"time": 43043.4782608696,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 43229.8136645963,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 43416.149068323,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 43788.8198757764,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 44161.4906832298,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 44347.8260869565,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 44534.1614906832,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 44720.4968944099,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 44906.8322981367,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 45279.5031055901,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 45652.1739130435,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 45838.5093167702,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 46024.8447204969,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 46211.1801242236,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 46397.5155279503,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 46770.1863354037,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 47142.8571428572,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 47329.1925465839,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 47515.5279503106,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 282.000000000029,
+					"time": 47701.8633540373,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 472,
+					"time": 47888.198757764,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 658.999999999993,
+					"time": 48074.5341614907,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 53664.5962732919,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 328.583850931682,
+					"time": 53711.1801242236,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 54037.2670807454,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 54130.4347826087,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 54223.6024844721,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 54316.7701863354,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863349,
+					"time": 54409.9378881988,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863349,
+					"time": 54596.2732919255,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863349,
+					"time": 54782.6086956522,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863305,
+					"time": 54968.9440993789,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 55155.2795031056,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 55248.447204969,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 55341.6149068323,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 55434.7826086957,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 55621.1180124224,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 55714.2857142857,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 55807.4534161491,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 372.670807453411,
+					"time": 55900.6211180124,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 375.167701863356,
+					"time": 56273.2919254658,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 56645.9627329193,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 56739.1304347826,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863356,
+					"time": 56832.298136646,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 57018.6335403727,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863371,
+					"time": 57204.9689440994,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 57391.3043478261,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 57484.4720496895,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863356,
+					"time": 57577.6397515528,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 57763.9751552795,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863356,
+					"time": 57950.3105590062,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863349,
+					"time": 58136.6459627329,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 58322.9813664596,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 188.167701863436,
+					"time": 58416.149068323,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 58695.6521739131,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863349,
+					"time": 58881.9875776398,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 59068.3229813665,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863349,
+					"time": 59254.6583850932,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863349,
+					"time": 59440.9937888199,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 282,
+					"time": 59627.3291925466,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 471.999999999993,
+					"time": 59813.6645962733,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 657.999999999993,
+					"time": 60000,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 61118.0124223603,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 704.583850931675,
+					"time": 61164.5962732919,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 751.167701863356,
+					"time": 61863.3540372671,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 62608.6956521739,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 615.416149068325,
+					"time": 62655.2795031056,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 63819.8757763975,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 63866.4596273292,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 63959.6273291926,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 751.167701863356,
+					"time": 64099.3788819876,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 751.167701863349,
+					"time": 64844.7204968944,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863364,
+					"time": 65590.0621118012,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 65776.397515528,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863349,
+					"time": 65962.7329192547,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863364,
+					"time": 66149.0683229814,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 66335.4037267081,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 66521.7391304348,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 66614.9068322981,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 66708.0745341615,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 66894.4099378882,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 328.583850931667,
+					"time": 66940.9937888199,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 67267.0807453416,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863349,
+					"time": 67453.4161490683,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 67639.751552795,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 234.583850931667,
+					"time": 67826.0869565217,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 234.583850931667,
+					"time": 68074.5341614907,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 234.583850931667,
+					"time": 68322.9813664596,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 751.167701863364,
+					"time": 68571.4285714286,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 751.167701863349,
+					"time": 69316.7701863354,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 751.167701863364,
+					"time": 70062.1118012422,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 751.167701863349,
+					"time": 70807.4534161491,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 1503.16770186335,
+					"time": 71552.7950310559,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 282,
+					"time": 74161.4906832298,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 74440.9937888198,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 74487.5776397515,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 1503.16770186336,
+					"time": 74534.1614906832,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863349,
+					"time": 77142.8571428571,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 77329.1925465838,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 1503.16770186335,
+					"time": 77515.5279503105,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863349,
+					"time": 79378.8819875776,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 79565.2173913043,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863364,
+					"time": 79751.552795031,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 79937.8881987577,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863364,
+					"time": 80124.2236024844,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863349,
+					"time": 80310.5590062111,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863349,
+					"time": 80496.8944099379,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 80683.2298136645,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 186.335403726713,
+					"time": 80869.5652173912,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 81055.900621118,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 81242.2360248447,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 81428.5714285714,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863349,
+					"time": 81614.9068322981,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 372.670807453425,
+					"time": 81801.2422360248,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 82173.9130434782,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 82546.5838509316,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 516.583850931667,
+					"time": 82593.1677018633,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 83105.5900621117,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 328.583850931667,
+					"time": 83152.1739130434,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 752.167701863349,
+					"time": 83478.2608695651,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 86645.9627329192,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 87018.6335403726,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 87391.304347826,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863349,
+					"time": 87577.6397515527,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 87763.9751552794,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 87950.3105590061,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 612.583850931667,
+					"time": 87996.8944099378,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 88602.4844720496,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 88649.0683229813,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 752,
+					"time": 88695.652173913,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863364,
+					"time": 89254.6583850931,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863364,
+					"time": 89440.9937888198,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 89627.3291925465,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 89720.4968944098,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863364,
+					"time": 89813.6645962732,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 89999.9999999999,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 90372.6708074533,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 90559.0062111801,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 90745.3416149067,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863349,
+					"time": 90931.6770186335,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 91118.0124223602,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 559.83850931676,
+					"time": 91490.6832298136,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 91583.850931677,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 92049.6894409937,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863364,
+					"time": 92422.3602484472,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 92608.6956521739,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863349,
+					"time": 92795.0310559005,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863349,
+					"time": 92981.3664596272,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 93167.7018633539,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863349,
+					"time": 93354.0372670806,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863349,
+					"time": 93540.3726708073,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 93726.708074534,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 93913.0434782607,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 94006.2111801241,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 375.167701863349,
+					"time": 94099.3788819875,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 235.416149068318,
+					"time": 94099.3788819875,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 94472.0496894409,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 328.583850931667,
+					"time": 94518.6335403726,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 94844.7204968943,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863349,
+					"time": 95031.055900621,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 95217.3913043477,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 95403.7267080744,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 611.41614906842,
+					"time": 95450.3105590061,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 96055.9006211179,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 96102.4844720496,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 751.167701863262,
+					"time": 96149.0683229812,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 375.167701863451,
+					"time": 98012.4223602483,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 98385.0931677017,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 236.583850931682,
+					"time": 98431.6770186334,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863349,
+					"time": 98757.7639751551,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 98944.0993788818,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863349,
+					"time": 99130.4347826086,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 99316.7701863353,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863349,
+					"time": 99503.105590062,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 99689.4409937887,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 99875.7763975154,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 99922.3602484471,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 100062.111801242,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863349,
+					"time": 100248.447204969,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 100434.782608696,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.16770186348,
+					"time": 100621.118012422,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 100807.453416149,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 100993.788819876,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 101040.372670807,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 101180.124223602,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 101226.708074534,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 375.167701863364,
+					"time": 101366.459627329,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 189.167701863364,
+					"time": 103602.48447205,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 103788.819875776,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863174,
+					"time": 103975.155279503,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863174,
+					"time": 104161.49068323,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 104347.826086956,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 517.58385093174,
+					"time": 104394.409937888,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 104906.832298136,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 105000,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863349,
+					"time": 105093.167701863,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 105279.50310559,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863349,
+					"time": 105465.838509317,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 105652.173913043,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863174,
+					"time": 105838.50931677,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 106024.844720497,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 106118.01242236,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863349,
+					"time": 106211.180124223,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 106397.51552795,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 106583.850931677,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 106630.434782609,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 106770.186335404,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 106956.52173913,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 107003.105590062,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863349,
+					"time": 107142.857142857,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 1503.16770186336,
+					"time": 107329.192546584,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 113291.925465838,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 113664.596273292,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 113850.931677018,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 114037.267080745,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 114409.937888199,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 114596.273291925,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 282.167701863174,
+					"time": 114782.608695652,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 281.167701863349,
+					"time": 115062.111801242,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 281.167701863364,
+					"time": 115341.614906832,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 470.167701863335,
+					"time": 115621.118012422,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 116086.956521739,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 375.167701863364,
+					"time": 116273.291925466,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 116645.962732919,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 116832.298136646,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 117018.633540372,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 117391.304347826,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 117639.751552795,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 117763.975155279,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 118043.478260869,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 118322.981366459,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 657.167701863349,
+					"time": 118602.484472049,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 565.167701863349,
+					"time": 119254.658385093,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 125217.391304348,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 125590.062111801,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 125776.397515528,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 125962.732919254,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 126149.068322981,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 126242.236024844,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 126335.403726708,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 126521.739130435,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 282.167701863349,
+					"time": 126708.074534161,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 234.583850931493,
+					"time": 126894.409937888,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 281.167701863349,
+					"time": 126987.577639751,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 281.167701863495,
+					"time": 127267.080745341,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 469.167701863349,
+					"time": 127546.583850931,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 128012.422360248,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 128198.757763975,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 128385.093167702,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 128571.428571428,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 128664.596273292,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 128757.763975155,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 128944.099378882,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 129223.602484472,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 129409.937888198,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 129596.273291925,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 751.167701863364,
+					"time": 129689.440993789,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 564.832298136622,
+					"time": 130434.782608695,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 282,
+					"time": 130807.453416149,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863335,
+					"time": 131180.124223602,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 281.167701863335,
+					"time": 131180.124223602,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863335,
+					"time": 131180.124223602,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 375.167701863364,
+					"time": 131180.124223602,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 755.167701863364,
+					"time": 131552.795031056,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 188.167701863335,
+					"time": 134161.49068323,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 134347.826086956,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863335,
+					"time": 134534.161490683,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863364,
+					"time": 134720.49689441,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 134906.832298136,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 135093.167701863,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 135139.751552795,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863364,
+					"time": 135279.50310559,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 135465.838509316,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 706.583850931667,
+					"time": 135512.422360248,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863364,
+					"time": 136211.180124223,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 136397.51552795,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 136583.850931677,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 234.583850931696,
+					"time": 136770.186335403,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 376.167701863364,
+					"time": 136770.186335403,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 137142.857142857,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 137189.440993789,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 137329.192546584,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863335,
+					"time": 140310.559006211,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 140496.894409938,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863335,
+					"time": 140683.229813664,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863364,
+					"time": 140869.565217391,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 141055.900621118,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863364,
+					"time": 141242.236024844,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 141428.571428571,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 141614.906832298,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 141801.242236025,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 141894.409937888,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863335,
+					"time": 141987.577639751,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 142173.913043478,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 142267.080745341,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863335,
+					"time": 142360.248447205,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 142546.583850931,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 142732.919254658,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 142779.50310559,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 142919.254658385,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 751.167701863335,
+					"time": 143105.590062112,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 563.167701863364,
+					"time": 143291.925465838,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 143850.931677018,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 144037.267080745,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 144409.937888199,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 144782.608695652,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 144829.192546584,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 144968.944099379,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863335,
+					"time": 145155.279503105,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863364,
+					"time": 145341.614906832,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 145527.950310559,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863364,
+					"time": 145714.285714286,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 145900.621118012,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 751.167701863364,
+					"time": 146086.956521739,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 751.167701863335,
+					"time": 146832.298136646,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 751.167701863335,
+					"time": 147577.639751553,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 751.167701863364,
+					"time": 148322.981366459,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 751.167701863364,
+					"time": 149068.322981366,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 282,
+					"time": 152049.689440994,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 282,
+					"time": 152236.02484472,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 283.664596273302,
+					"time": 152422.360248447,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 470,
+					"time": 152608.695652174,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 282,
+					"time": 152981.366459627,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 375.167701863335,
+					"time": 153167.701863354,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863335,
+					"time": 153354.037267081,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 286,
+					"time": 153540.372670807,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 282,
+					"time": 153726.708074534,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 283.664596273302,
+					"time": 153913.043478261,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 472,
+					"time": 154099.378881987,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 282,
+					"time": 154472.049689441,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 375.167701863364,
+					"time": 154658.385093168,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863364,
+					"time": 154844.720496894,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 376.167701863364,
+					"time": 155031.055900621,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 160993.788819876,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 161366.459627329,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 161552.795031056,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 161925.465838509,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 187.167701863335,
+					"time": 162111.801242236,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 162111.801242236,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863364,
+					"time": 162298.136645963,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 162298.136645963,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863364,
+					"time": 162484.472049689,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 162670.807453416,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 563.167701863364,
+					"time": 163043.47826087,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 163090.062111801,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 163602.48447205,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863364,
+					"time": 163975.155279503,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 164161.49068323,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 164534.161490683,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 164906.832298137,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 165093.167701863,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 165093.167701863,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 187.167701863335,
+					"time": 165279.50310559,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 165279.50310559,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 187.167701863364,
+					"time": 165465.838509317,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 165652.173913044,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 166024.844720497,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 328.167701863364,
+					"time": 166071.428571429,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 166397.51552795,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 187.167701863364,
+					"time": 166583.850931677,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 166770.186335404,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 166956.52173913,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 167329.192546584,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 375.167701863364,
+					"time": 167329.192546584,
+					"type": 1
+				}
+			],
+			"visible": true,
+			"strumPos": [
+				0,
+				50
+			],
+			"position": "boyfriend",
+			"strumScale": 1,
+			"vocalsSuffix": "",
+			"strumLinePos": 0.75,
+			"type": 1,
+			"characters": [
+				"bf"
+			]
+		},
+		{
+			"notes": [],
+			"visible": false,
+			"strumPos": [
+				0,
+				50
+			],
+			"position": "girlfriend",
+			"strumScale": 1,
+			"vocalsSuffix": "",
+			"strumLinePos": 0.25,
+			"type": 2,
+			"characters": [
+				"mm2gf"
+			]
+		}
+	],
+	"codenameChart": true,
+	"stage": "mm2stage",
+	"noteTypes": [
+		"No Anim Note"
+	]
+}

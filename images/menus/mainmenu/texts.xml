@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="texts.png">
+<SubTexture name="texts story0000" x="0" y="0" width="107" height="23" frameX="0" frameY="0" frameWidth="107" frameHeight="23" />
+<SubTexture name="texts credits0000" x="0" y="23" width="107" height="23" frameX="0" frameY="0" frameWidth="107" frameHeight="23" />
+<SubTexture name="texts search0000" x="0" y="46" width="107" height="23" frameX="0" frameY="0" frameWidth="107" frameHeight="23" />
+<SubTexture name="texts folder0000" x="0" y="69" width="107" height="23" frameX="0" frameY="0" frameWidth="107" frameHeight="23" />
+<SubTexture name="texts settings0000" x="107" y="0" width="107" height="23" frameX="0" frameY="0" frameWidth="107" frameHeight="23" />
+<SubTexture name="texts freeplay0000" x="107" y="23" width="107" height="23" frameX="0" frameY="0" frameWidth="107" frameHeight="23" />
+</TextureAtlas>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Cursed-Icons.png">
+<SubTexture name="Desktop-Icons settings0000" x="0" y="0" width="87" height="87" frameX="0" frameY="0" frameWidth="87" frameHeight="87" />
+<SubTexture name="Desktop-Icons search0000" x="87" y="0" width="87" height="87" frameX="0" frameY="0" frameWidth="87" frameHeight="87" />
+<SubTexture name="Desktop-Icons story0000" x="0" y="87" width="87" height="87" frameX="0" frameY="0" frameWidth="87" frameHeight="87" />
+<SubTexture name="Desktop-Icons freeplay0000" x="87" y="87" width="87" height="87" frameX="0" frameY="0" frameWidth="87" frameHeight="87" />
+<SubTexture name="Desktop-Icons credits0000" x="174" y="0" width="87" height="87" frameX="0" frameY="0" frameWidth="87" frameHeight="87" />
+<SubTexture name="Desktop-Icons folder0000" x="174" y="87" width="87" height="69" frameX="0" frameY="-9" frameWidth="87" frameHeight="87" />
+</TextureAtlas>

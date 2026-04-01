@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="playbutton.png">
+<SubTexture name="playbutton shimmer0000" x="634" y="337" width="125" height="145" frameX="-164" frameY="-153" frameWidth="450" frameHeight="450" />
+<SubTexture name="playbutton shimmer0001" x="759" y="337" width="125" height="145" frameX="-164" frameY="-153" frameWidth="450" frameHeight="450" />
+<SubTexture name="playbutton shimmer0002" x="0" y="603" width="125" height="145" frameX="-164" frameY="-153" frameWidth="450" frameHeight="450" />
+<SubTexture name="playbutton shimmer0003" x="125" y="603" width="125" height="145" frameX="-164" frameY="-153" frameWidth="450" frameHeight="450" />
+<SubTexture name="playbutton shimmer0004" x="250" y="603" width="125" height="145" frameX="-164" frameY="-153" frameWidth="450" frameHeight="450" />
+<SubTexture name="playbutton shimmer0005" x="375" y="603" width="125" height="145" frameX="-164" frameY="-153" frameWidth="450" frameHeight="450" />
+<SubTexture name="playbutton shimmer0006" x="500" y="603" width="125" height="145" frameX="-164" frameY="-153" frameWidth="450" frameHeight="450" />
+<SubTexture name="playbutton idle0000" x="634" y="337" width="125" height="145" frameX="-164" frameY="-153" frameWidth="450" frameHeight="450" />
+<SubTexture name="playbutton enter0000" x="634" y="0" width="306" height="186" frameX="-72" frameY="-132" frameWidth="450" frameHeight="450" />
+<SubTexture name="playbutton enter0001" x="0" y="0" width="216" height="338" frameX="-117" frameY="-56" frameWidth="450" frameHeight="450" />
+<SubTexture name="playbutton enter0002" x="216" y="0" width="216" height="332" frameX="-117" frameY="-59" frameWidth="450" frameHeight="450" />
+<SubTexture name="playbutton enter0003" x="432" y="0" width="202" height="296" frameX="-124" frameY="-77" frameWidth="450" frameHeight="450" />
+<SubTexture name="playbutton enter0004" x="0" y="338" width="196" height="265" frameX="-127" frameY="-93" frameWidth="450" frameHeight="450" />
+<SubTexture name="playbutton enter0005" x="196" y="338" width="182" height="241" frameX="-134" frameY="-105" frameWidth="450" frameHeight="450" />
+<SubTexture name="playbutton enter0006" x="378" y="338" width="162" height="212" frameX="-144" frameY="-119" frameWidth="450" frameHeight="450" />
+<SubTexture name="playbutton enter0007" x="634" y="186" width="98" height="151" frameX="-176" frameY="-150" frameWidth="450" frameHeight="450" />
+<SubTexture name="playbutton enter0008" x="732" y="186" width="98" height="148" frameX="-176" frameY="-151" frameWidth="450" frameHeight="450" />
+<SubTexture name="playbutton enter0009" x="830" y="186" width="96" height="145" frameX="-177" frameY="-153" frameWidth="450" frameHeight="450" />
+<SubTexture name="playbutton enter idle0000" x="625" y="603" width="96" height="144" frameX="-177" frameY="-153" frameWidth="450" frameHeight="450" />
+</TextureAtlas>

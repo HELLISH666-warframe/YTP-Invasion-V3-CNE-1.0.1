@@ -1,0 +1,16 @@
+{
+	"opponentModeAllowed": true,
+	"icon": "face",
+	"difficulties": [
+		"NORMAL"
+	],
+	"parsedColor": -1,
+	"color": "#FFFFFF",
+	"name": "oh my god",
+	"coopAllowed": true,
+	"stepsPerBeat": 4,
+	"displayName": "Oh My God",
+	"beatsPerMesure": 4,
+	"needsVoices": true,
+	"bpm": 180
+}
