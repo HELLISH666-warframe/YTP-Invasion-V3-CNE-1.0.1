@@ -13,14 +13,16 @@ public static var isDone:Bool = false;
 public static var fromSearchState:Bool = false;
 public static var searchStateEntry:String = "song";
 
+var testWinThingie = [0,0];
 // width 'n height
 function resize(w, h) {
-	FlxG.scaleMode = new RatioScaleMode();
-	FlxG.initialWidth = FlxG.width = w;
-	FlxG.initialHeight = FlxG.height = h;
-	FlxG.resizeWindow(w, h);
-	Lib.application.window.x = Std.int((Capabilities.screenResolutionX / 2) - (Lib.application.window.width / 2));
-	Lib.application.window.y = Std.int((Capabilities.screenResolutionY / 2) - (Lib.application.window.height / 2));
+	aspectShit(w, h);
+	FlxG.resizeWindow(testWinThingie[0], testWinThingie[1]);
+	FlxG.resizeGame(w, h);
+	FlxG.scaleMode.width = FlxG.initialWidth = FlxG.width = w;
+	FlxG.scaleMode.height = FlxG.initialHeight = FlxG.height = h;
+	window.x = Capabilities.screenResolutionX/2 - window.width/2;
+    window.y = Capabilities.screenResolutionY/2 - window.height/2;
 }
 
 resize(960, 720);
@@ -64,14 +66,4 @@ function preStateSwitch() {
 	window.frameRate = Options.framerate;
 	WindowUtils.winTitle = window.title = FlxG.save.data.daweegeeCursedMenu ? "01011001 01010100 01010000 00100000 01001001 01001110 01010110 01000001 01011010 01001001 01001111 01001110" : "Friday Night Funkin': YTP Invasion";
 	window.setIcon(Image.fromBytes(Assets.getBytes(Paths.image('game/icon'))));
-	Main.framerateSprite.codenameBuildField.text = "FNF: YTP Invasion";
-}
-
-// temporary
-// pls dont leave these uncommented after using them or ill cry ~abyss
-function update(elapsed) {
-	// if (FlxG.keys.justPressed.Q)
-	//	FlxG.switchState(new TitleState());
-	// if (FlxG.keys.justPressed.R)
-	//	FlxG.switchState(new UIState(true, "customStates/SearchMenuState"));
 }
