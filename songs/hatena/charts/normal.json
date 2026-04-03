@@ -213,8 +213,7 @@
 				0,
 				false,
 				1.2,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"time": 46400,
 			"name": "badass camera"
@@ -303,8 +302,7 @@
 				0,
 				false,
 				0.4,
-				"expo",
-				"Out"
+				"expoOut"
 			],
 			"name": "badass camera",
 			"time": 86400
@@ -439,8 +437,7 @@
 				0,
 				false,
 				0.1,
-				"linear",
-				"Out"
+				"linearOut"
 			],
 			"name": "badass camera",
 			"time": 139400
@@ -493,8 +490,7 @@
 				0,
 				false,
 				8,
-				"sine",
-				"InOut"
+				"sineInOut"
 			],
 			"time": 153600,
 			"name": "badass camera"
@@ -709,8 +705,7 @@
 				0,
 				false,
 				12,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"name": "badass camera",
 			"time": 286400
@@ -936,8 +931,7 @@
 				0,
 				false,
 				0.7,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"time": 327200,
 			"name": "badass camera"
@@ -978,8 +972,7 @@
 				0,
 				false,
 				0.2,
-				"quart",
-				"Out"
+				"quartOut"
 			],
 			"time": 328000,
 			"name": "badass camera"

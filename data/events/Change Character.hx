@@ -20,16 +20,15 @@ function postCreate() {
 				name: Assets.exists(Paths.xml('characters/' + event.params[2])) ? event.params[2] : 'bf',
                 preloadData: {
 					sprite: '',
-                    icon: ''
                 },
                 xml: ''
             };
-            data.preloadData.sprite = data.preloadData.icon = data.name;
+            data.preloadData.sprite = data.name;
             data.xml = Assets.getText(Paths.xml('characters/' + data.name));
             
 
             var stupidShit = [];
-            for (i in ['sprite="', 'icon="']) {
+            for (i in ['sprite="']) {
                 if (!StringTools.contains(data.xml, i)) continue;
                 var index1 = data.xml.indexOf(i);
                 var index2 = data.xml.indexOf('"', index1 + i.length);
@@ -37,15 +36,12 @@ function postCreate() {
             }
 
             data.preloadData.sprite = stupidShit[0] != null ? stupidShit[0] : data.name;
-            data.preloadData.icon = Assets.exists(Paths.image('icons/' + stupidShit[1])) ? stupidShit[1] : 'face';
 
             if (FileSystem.isDirectory('mods/' + ModsFolder.currentModFolder + '/images/characters/' + data.preloadData.sprite))
                 for (i in Paths.getFolderContent('characters/' + data.preloadData.sprite))
                     preload('characters/' + data.preloadData.sprite + '/' + i);
             else
                 preload('characters/' + data.preloadData.sprite);
-
-            preload('icons/' + data.preloadData.icon);
 
             dataShit.push(data);
         }
@@ -64,29 +60,14 @@ function onEvent(_)
         strumLines.members[_.event.params[0]].characters.insert(_.event.params[1], character);
 
         if (_.event.params[1] == '0') {
-            var icon:HealthIcon = isPlayer ? iconP1 : iconP2;
-            if (icon.graphic != data.preloadData.icon) {
-                remove(icon);
-                icon = new HealthIcon(character.getIcon(), isPlayer);
-                icon.cameras = [camHUD];
-                icon.y = healthBar.y - (icon.height / 2);
-                insert(members.indexOf(healthBarBG)+1, icon);
-
-                if (isPlayer) {
-                     iconP1.setIcon(character.getIcon());
-                }
-                else {
-                    iconP2.setIcon(character.getIcon());
-                }
-                if (!_.event.params[3]) {
-                    remove(icon);
-                }
-                var leftColor:Int = dad.iconColor != null && Options.colorHealthBar ? dad.iconColor : 0xFFFF0000;
-                var rightColor:Int = boyfriend.iconColor != null && Options.colorHealthBar ? boyfriend.iconColor : 0xFF66FF33;
-                var colors = [leftColor, rightColor];
-                healthBar.createFilledBar((PlayState.opponentMode ? colors[1] : colors[0]), (PlayState.opponentMode ? colors[0] : colors[1]));
-                healthBar.updateBar();
-                health -=0.00002;
-            }
+            if (isPlayer) iconP1.setIcon(character.getIcon());
+            else iconP2.setIcon(character.getIcon());
+            //if (!_.event.params[3]) remove(icon);
+            var leftColor:Int = dad.iconColor != null && Options.colorHealthBar ? dad.iconColor : 0xFFFF0000;
+            var rightColor:Int = boyfriend.iconColor != null && Options.colorHealthBar ? boyfriend.iconColor : 0xFF66FF33;
+            var colors = [leftColor, rightColor];
+            healthBar.createFilledBar((PlayState.opponentMode ? colors[1] : colors[0]), (PlayState.opponentMode ? colors[0] : colors[1]));
+            healthBar.updateBar();
+            health -=0.00002;
         }
     }

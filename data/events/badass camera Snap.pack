@@ -1,0 +1,38 @@
+badass camera Snap.hx________PACKSEP________//thx axvoidless -abyss
+function onEvent(_) {
+	if (_.event.name == "badass camera Snap") {
+		var zoom:Float = _.event.params[0];
+		var rotate:Float = _.event.params[1];
+		var rotateSide:String = _.event.params[2];
+
+		//tilt left or right
+		if (rotateSide) rotate = -rotate;
+		if (_.event.params[3]) FlxTween.cancelTweensOf(camGame);
+		camGame.angle = rotate;
+		defaultCamZoom = zoom;
+		FlxG.camera.zoom = defaultCamZoom;
+	}
+}________PACKSEP________{
+	"params": [
+		{
+			"name": "zoom",
+			"type": "Float(0,100,0.01,3)",
+			"defaultValue": 1
+		},
+		{
+			"name": "rotation",
+			"type": "Float(0,360,0.01,3)",
+			"defaultValue": 0
+		},
+		{
+			"name": "tilt left (true) or right (false) (leave false if reseting rotation)",
+			"type": "Bool",
+			"defaultValue": false
+		},
+		{
+			"name": "Enable tween cancel",
+			"type": "Bool",
+			"defaultValue": true
+		}
+	]
+}________PACKSEP________iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAAXNSR0IArs4c6QAAADZQTFRF////fX0AAAAA///Kiv2T//8ABLMR1dUA////AIsKAJQLAosMoKCgOjo6jACK/wAAAP8q//sAjJKn7QAAABJ0Uk5TAP//////////////////////XsGGPgAAAFpJREFUGJVtj0EKACEMA0tPHmz9/283Sausy44gZkihml0s++TVZorTwNtBKWX3AFQlFKVmF2IwjqhKIjsML0/kW6TEHpHgyIEjwANHVy/MSI6wvdjrVyzYPw8TFAV2+XNagQAAAABJRU5ErkJggg==

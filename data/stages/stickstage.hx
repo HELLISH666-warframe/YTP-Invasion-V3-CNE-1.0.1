@@ -356,7 +356,7 @@ function beatHit(beat) {
 			flag.alpha = 1;
 			flag.visible = true;
 			dRagon.visible = true;
-			for (i in [newIcon1, newIcon2, flipBar fliprating, com, scr, acc, mis])
+			for (i in [newIcon1, newIcon2, flipBar, fliprating, com, scr, acc, mis])
 				i.visible = true;
 		case 820:
 			dRagon.visible = false;

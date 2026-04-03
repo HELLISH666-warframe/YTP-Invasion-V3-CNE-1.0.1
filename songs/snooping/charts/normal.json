@@ -25,8 +25,7 @@
 				0,
 				false,
 				64,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"time": 0,
 			"name": "badass camera Steps"
@@ -223,8 +222,7 @@
 				0,
 				false,
 				0.8,
-				"quart",
-				"Out"
+				"quartOut"
 			],
 			"time": 41513.5135135135,
 			"name": "badass camera"
@@ -274,8 +272,7 @@
 				0,
 				false,
 				16,
-				"linear",
-				"Out"
+				"linearOut"
 			],
 			"time": 50594.5945945946,
 			"name": "badass camera Steps"
@@ -659,8 +656,7 @@
 				0,
 				false,
 				0.8,
-				"quart",
-				"Out"
+				"quartOut"
 			],
 			"time": 114162.162162162,
 			"name": "badass camera"
@@ -686,8 +682,7 @@
 				0,
 				false,
 				23,
-				"sine",
-				"InOut"
+				"sineInOut"
 			],
 			"time": 124540.540540541,
 			"name": "badass camera Steps"

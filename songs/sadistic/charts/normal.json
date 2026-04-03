@@ -234,8 +234,7 @@
 				0,
 				false,
 				2,
-				"sine",
-				"InOut"
+				"sineInOut"
 			],
 			"time": 58046.511627907,
 			"name": "badass camera"
@@ -276,8 +275,7 @@
 				0,
 				false,
 				0.5,
-				"expo",
-				"Out"
+				"expoOut"
 			],
 			"time": 60277.9040236243,
 			"name": "badass camera"
@@ -322,8 +320,7 @@
 				5,
 				true,
 				0.7,
-				"back",
-				"Out"
+				"backOut"
 			],
 			"time": 65860.4651162791,
 			"name": "badass camera"
@@ -341,8 +338,7 @@
 				0,
 				false,
 				0.5,
-				"expo",
-				"Out"
+				"expoOut"
 			],
 			"time": 66976.7441860465,
 			"name": "badass camera"

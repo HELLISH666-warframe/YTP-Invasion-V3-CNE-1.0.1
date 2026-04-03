@@ -255,8 +255,6 @@ function update(){
                 persistentUpdate = false;
                 persistentDraw = true;
             }
-            //The sanic Warning Pop up
-            //selectWeek();
         } else selectWeek();
     }
     }
@@ -265,21 +263,16 @@ function update(){
     else pfps.members[4].visible = false;
 
     switch(curMember){
-        case 0:
-            weekText.text = 'YTPMV 1: The Spaghetti Encounter';
-            pfpText2.text = 'Weegee';
-        case 1:
-            weekText.text = 'YTPMV 2: The Faces of MAH BOY';
-            pfpText2.text = 'Zelda CDI';
-        case 2:
-            weekText.text = 'YTPMV 3: The Lazer Competition';
-            pfpText2.text = 'Doctor Octogonapus';
-        case 3:
-            weekText.text = 'YTPMV 4: Mean Bean Rap Machine';
-            pfpText2.text = 'Robotnik';
-        case 4:
-            weekText.text = 'YTPMV 5: CUMMON, STEP IT UP!!!';
-            pfpText2.text = 'Xx_Sanic_xX';
+        case 0:  weekText.text = 'YTPMV 1: The Spaghetti Encounter';
+        pfpText2.text = 'Weegee';
+        case 1: weekText.text = 'YTPMV 2: The Faces of MAH BOY';
+        pfpText2.text = 'Zelda CDI';
+        case 2: weekText.text = 'YTPMV 3: The Lazer Competition';
+        pfpText2.text = 'Doctor Octogonapus';
+        case 3: weekText.text = 'YTPMV 4: Mean Bean Rap Machine';
+        pfpText2.text = 'Robotnik';
+        case 4: weekText.text = 'YTPMV 5: CUMMON, STEP IT UP!!!';
+        pfpText2.text = 'Xx_Sanic_xX';
     }
 }
 

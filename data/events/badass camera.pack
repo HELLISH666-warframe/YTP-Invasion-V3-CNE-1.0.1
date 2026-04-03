@@ -1,0 +1,46 @@
+badass camera.hx________PACKSEP________//thx axvoidless -abyss
+function onEvent(_) {
+	if (_.event.name == "badass camera") {
+		var zoom:Float = _.event.params[0];
+		var rotate:Float = _.event.params[1];
+		var rotateSide:String = _.event.params[2];
+		var time:Float = _.event.params[3];
+
+
+		//tilt left or right
+		if (rotateSide) rotate = -rotate;
+
+		FlxTween.cancelTweensOf(camGame);
+		FlxTween.tween(camGame, {angle: rotate}, time, {ease: CoolUtil.flxeaseFromString(_.event.params[4]+_.event.params[5])});
+		FlxTween.tween(camGame, {zoom: zoom}, time, {ease: CoolUtil.flxeaseFromString(_.event.params[4]+_.event.params[5]), onUpdate: function(value) {defaultCamZoom = FlxG.camera.zoom;}});
+	}
+}
+________PACKSEP________{
+	"params": [
+		{
+			"name": "zoom",
+			"type": "Float(0,100,0.01,3)",
+			"defaultValue": 1
+		},
+		{
+			"name": "rotation",
+			"type": "Float(0,360,0.01,3)",
+			"defaultValue": 0
+		},
+		{
+			"name": "tilt left (true) or right (false) (leave false if reseting rotation)",
+			"type": "Bool",
+			"defaultValue": false
+		},
+		{
+			"name": "time",
+			"type": "Float(0,1000,0.01,3)",
+			"defaultValue": 1
+		},
+		{
+			"name": "ease",
+			"type": "String",
+			"defaultValue": "linear"
+		}
+	]
+}________PACKSEP________iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAAXNSR0IArs4c6QAAADZQTFRF////fX0AAAAA///Kiv2T//8ABLMR1dUA////AIsKAJQLAosMoKCgOjo6jACK/wAAAP8q//sAjJKn7QAAABJ0Uk5TAP//////////////////////XsGGPgAAAFlJREFUGJVtj0EKwDAIBMVTDlH6/9d2d02kQicg7qBgzAbPTKTaLXoCvYNSyu4BqEooSu0zEItxRY0kssOweCJPkRJ3RYIrDVeAB57KOZmRtLB72OdfHLB/XjYUBZsllNGJAAAAAElFTkSuQmCC

@@ -1,5 +1,3 @@
-import flixel.text.FlxText;
-import flixel.text.FlxTextAlign;
 import flixel.effects.particles.FlxTypedEmitter;
 import flixel.effects.particles.FlxParticle;
 import funkin.savedata.FunkinSave;
@@ -12,8 +10,7 @@ var annotationTxt:FlxText;
 var particles:FlxTypedEmitter;
 
 // All song names in here will show up, no matter the condition(s).
-var bypassedTracks:Array<String> = [
-	"bltears"];
+var bypassedTracks:Array<String> = ["bltears"];
 
 function postCreate() {
 	FlxG.mouse.visible = false;
@@ -39,19 +36,15 @@ function postCreate() {
 	annotationTxt.setFormat(Paths.font('vcr.ttf'), 30);
 	annotationTxt.setPosition(annotation.x + 5, annotation.y + 2);
 
-	for (i in [annotation, annotationTxt]) {
-		add(i);
-		i.visible = false;
-	}
+	for (i in [annotation, annotationTxt]) add(i).visible = false;
 
 	var prevPos:Float = -50;
 	for (i in 0...songs.length) {
-		var songCheck = songs[i].name;
+		var songCheck = songs[i].name.toLowerCase();
 
 		// overrides
 		switch (songCheck) {
-			case "richmas":
-				songCheck = "richer";
+			case "richmas": songCheck = "richer";
 		}
 
 		if (FunkinSave.getSongHighscore(songCheck, "normal").score == 0
@@ -62,25 +55,20 @@ function postCreate() {
 		}
 
 		var yeah = new FlxText(0, prevPos, FlxG.width / 1.6, songs[i].displayName, 73);
-		yeah.setFormat(Paths.font('segoeUI.ttf'), 90, 0xFFFFFFFF);
-		yeah.alignment = FlxTextAlign.RIGHT;
+		yeah.setFormat(Paths.font('segoeUI.ttf'), 90, 0xFFFFFFFF,'right');
 		yeah.camera = camText;
 		add(yeah);
 
-		var bg = new FlxSprite();
-		bg.loadGraphic(Paths.image("menus/freeplay/bgs/" + songs[i].displayName));
+		var bg = new FlxSprite().loadGraphic(Paths.image("menus/freeplay/bgs/" + songs[i].displayName));
 		bg.screenCenter();
-		bg.alpha = 0;
-		insert(sideThingie, bg);
+		insert(sideThingie, bg).alpha = 0;
 
 		things.push({text: yeah, background: bg, song: songs[i].name});
 		prevPos = yeah.y + yeah.height;
 	}
 
-	for (i in grpSongs.members)
-		i.alpha = 0.001;
-	for (i in 0...iconArray.length)
-		iconArray[i].alpha = 0.001;
+	for (i in grpSongs.members) i.alpha = 0.001;
+	for (i in 0...iconArray.length) iconArray[i].alpha = 0.001;
 
 	scoreBG.visible = scoreText.visible = diffText.visible = false;
 	remove(coopText);
@@ -111,8 +99,7 @@ function postCreate() {
 }
 
 function onChangeSelection(e) {
-	if (things == [] || things[choice] == null)
-		return;
+	if (things == [] || things[choice] == null) return;
 	if (things[choice].background != null) {
 		FlxTween.completeTweensOf(things[choice].background);
 		FlxTween.tween(things[choice].background, {alpha: 0}, 0.3);
@@ -134,20 +121,13 @@ function onChangeSelection(e) {
 }
 
 function postUpdate() {
-	if (controls.UP_P)
-		changeSelection(-1);
-	if (controls.DOWN_P)
-		changeSelection(1);
-	if (controls.ACCEPT || controls.BACK)
-		skipTransition = whiteTransition = false;
+	if (controls.DOWN_P||controls.UP_P) changeSelection(controls.DOWN_P?1:-1);
+	if (controls.ACCEPT || controls.BACK) skipTransition = whiteTransition = false;
 
-	for (i in 0...things.length)
-		things[i].text.alpha = (i == choice ? 1 : 0.3);
+	for (i in 0...things.length) things[i].text.alpha = (i == choice ? 1 : 0.3);
 
 	camText.follow(things[choice].text);
 	curSelected = choice;
 }
 
-function onSelect(e) {
-	e.song = things[choice].song;
-}
+function onSelect(e) e.song = things[choice].song;

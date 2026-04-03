@@ -633,8 +633,7 @@
 				0,
 				false,
 				0.7,
-				"quart",
-				"Out"
+				"quartOut"
 			],
 			"time": 89142.8571428571,
 			"name": "badass camera"
@@ -705,8 +704,7 @@
 				0,
 				false,
 				8,
-				"expo",
-				"In"
+				"expoIn"
 			],
 			"time": 111771.428571429,
 			"name": "badass camera Steps"
@@ -937,8 +935,7 @@
 				0,
 				false,
 				2,
-				"circ",
-				"Out"
+				"circOut"
 			],
 			"time": 120685.714285714,
 			"name": "badass camera"
@@ -982,8 +979,7 @@
 				0,
 				false,
 				1,
-				"expo",
-				"Out"
+				"expoOut"
 			],
 			"time": 123428.571428571,
 			"name": "badass camera"

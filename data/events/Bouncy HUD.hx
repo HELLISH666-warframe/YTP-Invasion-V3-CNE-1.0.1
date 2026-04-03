@@ -1,11 +1,10 @@
-
 var bounce = false;
 var intensity = 10;
 
-function onEvent(boop) {
-   if (boop.event.name == "Bouncy HUD") {
-     bounce = boop.event.params[0];
-     intensity = boop.event.params[1];
+function onEvent(_) {
+   if (_.event.name == "Bouncy HUD") {
+     bounce = _.event.params[0];
+     intensity = _.event.params[1];
    }
 }
 
@@ -19,6 +18,3 @@ function stepHit() {
       }
     }
 }
-
-
-

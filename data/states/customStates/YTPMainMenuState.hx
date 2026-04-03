@@ -505,19 +505,11 @@ function update(elapsed) {
 	}
 	corr.iTime = time;
 	time += elapsed*2;
-	
-	/* DEV OPTIONS
-	if (controls.SWITCHMOD) {
-		openSubState(new ModSwitchMenu());
-		persistentUpdate = false;
-		persistentDraw = true;
+	if (controls.SWITCHMOD||FlxG.keys.justPressed.SEVEN) {
+		import funkin.menus.ModSwitchMenu; import funkin.editors.EditorPicker;
+		controls.SWITCHMOD ? openSubState(new ModSwitchMenu()) :openSubState(new EditorPicker());
+		persistentUpdate = !persistentDraw;
 	}
-    if (FlxG.keys.justPressed.SEVEN){
-		persistentUpdate = !(persistentDraw = true);
-		openSubState(new EditorPicker());
-	}
-		*/
-	
 }
 
 // shortcuts \\

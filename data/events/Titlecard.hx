@@ -1,40 +1,29 @@
-
-import flixel.util.FlxColor;
 import flixel.text.FlxText;
 import flixel.text.FlxTextBorderStyle;
-import flixel.text.FlxTextAlign;
-import funkin.game.PlayState;
-import flixel.tweens.FlxTween;
-import flixel.tweens.FlxEase;
 // import Apology;
 
 var text:FlxText;
 
-function postCreate()
-{
-
+function postCreate() {
 	text = new FlxText(0, 0, 0, "oewrhin", 12);
-	text.setFormat(Paths.font('micross.ttf'), 85);
+	text.setFormat(Paths.font('micross.ttf'), 85,text.color,'center',FlxTextBorderStyle.SHADOW,0x7D000000);
 
 	text.cameras = [camHUD2];
-	text.alignment = FlxTextAlign.CENTER;
 	text.antialiasing = true;
-	text.borderStyle = FlxTextBorderStyle.SHADOW;
 	text.borderSize = 2.5;
-	text.borderColor = 0x7D000000;
 
 	text.updateHitbox();
 
 	text.scale.set(0.001, 0.001);
 	text.alpha = 0.001;
 	add(text);
+	trace(text.color);//=16777215;
 }
 
-function onEvent(__event)
-{
-	if (__event.event.name == "Titlecard") {
+function onEvent(_) {
+	if (_.event.name == "Titlecard") {
 	
-		text.text = __event.event.params[0] + '\n(' + "by " + __event.event.params[1] + ')';
+		text.text = _.event.params[0] + '\n(' + "by " + _.event.params[1] + ')';
 		text.screenCenter();
 	
 		text.angle = 360 * 4;

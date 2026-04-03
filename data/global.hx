@@ -13,22 +13,25 @@ public static var isDone:Bool = false;
 public static var fromSearchState:Bool = false;
 public static var searchStateEntry:String = "song";
 
-var testWinThingie = [0,0];
 // width 'n height
 function resize(w, h) {
-	aspectShit(w, h);
-	FlxG.resizeWindow(testWinThingie[0], testWinThingie[1]);
-	FlxG.resizeGame(w, h);
-	FlxG.scaleMode.width = FlxG.initialWidth = FlxG.width = w;
-	FlxG.scaleMode.height = FlxG.initialHeight = FlxG.height = h;
-	window.x = Capabilities.screenResolutionX/2 - window.width/2;
-    window.y = Capabilities.screenResolutionY/2 - window.height/2;
+	FlxG.scaleMode = new RatioScaleMode();
+	FlxG.initialWidth = FlxG.width = w;
+	FlxG.initialHeight = FlxG.height = h;
+	FlxG.resizeWindow(w, h);
+	window.x = Capabilities.screenResolutionX/4 - window.width/2;
+    window.y = Capabilities.screenResolutionY/4 - window.height/2;
 }
 
-resize(960, 720);
+function new(){
+	FlxG.save.bind('V3', 'YTP-Invasion');
+	resize(960, 720);
+}
+
 function destroy() {
 	resize(1280, 720);
 	WindowUtils.resetTitle();
+	FlxG.save.bind('save-default', 'CodenameEngine');
 }
 
 var redirectStates:Map<FlxState, String> = [
@@ -38,10 +41,6 @@ var redirectStates:Map<FlxState, String> = [
 ];
 
 function preStateSwitch() {
-	// trace("State is PlayState ? " + (FlxG.game._state is PlayState));
-	// trace("Requested is FPlay ? " + (FlxG.game._requestedState is FreeplayState));
-	// trace("fromSearchState yes? " + fromSearchState);
-
 	if (FlxG.save.data.hatenaDone && !FlxG.save.data.graspDone && !FlxG.save.data.daweegeeCursedMenu) {
 		FlxG.game._requestedState = new ModState('customStates/DaweegeeVideo');
 	} else if (FlxG.save.data.graspDone && !FlxG.save.data.tyPopupHappen) {
@@ -65,5 +64,4 @@ function preStateSwitch() {
 	FlxG.camera.bgColor = 0xFF000000;
 	window.frameRate = Options.framerate;
 	WindowUtils.winTitle = window.title = FlxG.save.data.daweegeeCursedMenu ? "01011001 01010100 01010000 00100000 01001001 01001110 01010110 01000001 01011010 01001001 01001111 01001110" : "Friday Night Funkin': YTP Invasion";
-	window.setIcon(Image.fromBytes(Assets.getBytes(Paths.image('game/icon'))));
 }

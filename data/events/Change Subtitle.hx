@@ -43,17 +43,16 @@ function postCreate() {
 
 // Options.downscroll ? 50 : FlxG.height - 50
 
-function onEvent(__event) {
-	if (!FlxG.save.data.subtitles_toggle)
-		return;
+function onEvent(_) {
+	if (!FlxG.save.data.subtitles_toggle) return;
 
-	if (__event.event.name == "Change Subtitle") {
-		var caption:String = __event.event.params[0];
-		var color:Int = __event.event.params[1];
-		var size:Int = __event.event.params[2];
+	if (_.event.name == "Change Subtitle") {
+		var caption:String = _.event.params[0];
+		var color:Int = _.event.params[1];
+		var size:Int = _.event.params[2];
 		var font:String = "";
-		var yOffset:Float = __event.event.params[4];
-		var isVideoSub:Bool = __event.event.params[5];
+		var yOffset:Float = _.event.params[4];
+		var isVideoSub:Bool = _.event.params[5];
 
 		// Since the Y offset was added later, run a quick check to make sure we don't cause NULL-related crashes.
 		if (yOffset == null) {
@@ -78,7 +77,7 @@ function onEvent(__event) {
 			return;
 		}
 
-		switch (__event.event.params[3]) {
+		switch (_.event.params[3]) {
 			case "Arial":
 				font = "vcr.ttf";
 			case "Comic Sans MS":

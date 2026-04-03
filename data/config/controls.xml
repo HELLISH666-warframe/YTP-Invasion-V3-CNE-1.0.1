@@ -1,0 +1,5 @@
+<controls>
+    <category name="YTP">
+        <control name="spaceMec" saveName="spaceMec" menuName="Mechanic" keyP1="SPACE" keyP2="I"/>
+    </category>
+</controls>

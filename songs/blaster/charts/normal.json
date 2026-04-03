@@ -38,8 +38,7 @@
 				0,
 				false,
 				1.1,
-				"quart",
-				"Out"
+				"quartOut"
 			],
 			"time": 12800,
 			"name": "badass camera"
@@ -296,8 +295,7 @@
 				0,
 				false,
 				1.1,
-				"quart",
-				"Out"
+				"quartOut"
 			],
 			"time": 38400,
 			"name": "badass camera"
@@ -344,8 +342,7 @@
 				0,
 				false,
 				1.1,
-				"quart",
-				"Out"
+				"quartOut"
 			],
 			"time": 64000,
 			"name": "badass camera"

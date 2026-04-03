@@ -224,8 +224,7 @@
 				0,
 				false,
 				0.3,
-				"back",
-				"Out"
+				"backOut"
 			],
 			"time": 84000,
 			"name": "badass camera"

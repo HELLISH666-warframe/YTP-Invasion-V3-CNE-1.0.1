@@ -29,7 +29,7 @@ function postCreate() {
 }
 
 function update(elapsed) {
-	if (FlxG.keys.justPressed.SPACE) {
+	if (controls.getJustPressed("spaceMec")) {
 		if (darkMeter > 0) darkMeter -= 4;
     }
    if (mechanicActive) darkMeter += 0.03 * (elapsed * 120);

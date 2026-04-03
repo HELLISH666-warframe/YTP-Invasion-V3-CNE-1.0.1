@@ -29,8 +29,8 @@ function postCreate() {
 	add(mechSpr);
 }
 
-function onEvent(__event) {
-	if (__event.event.name == "Sanic Dodge") {
+function onEvent(_) {
+	if (_.event.name == "Sanic Dodge") {
 		// prep values
 		timeout = 16;
 		dodgeTimeout = stepsBefore + stepsAfter;
@@ -108,7 +108,7 @@ function stepHit(step) {
 }
 
 function update(elapsed) {
-	if (canDodge && FlxG.keys.justPressed.SPACE && !FlxG.save.data.botplay_toggle) {
+	if (canDodge && controls.getJustPressed("spaceMec") && !FlxG.save.data.botplay_toggle) {
 		spacePressed();
 	}
 }

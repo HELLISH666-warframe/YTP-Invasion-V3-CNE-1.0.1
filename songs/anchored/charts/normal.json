@@ -13,8 +13,7 @@
 				0,
 				false,
 				12,
-				"expo",
-				"Out"
+				"expoOut"
 			],
 			"time": 0,
 			"name": "badass camera"
@@ -275,8 +274,7 @@
 				0,
 				false,
 				0.8,
-				"quart",
-				"InOut"
+				"quartInOut"
 			],
 			"time": 24000,
 			"name": "badass camera"
@@ -337,8 +335,7 @@
 				0,
 				false,
 				1.3,
-				"sine",
-				"InOut"
+				"sineInOut"
 			],
 			"time": 35612.9032258064,
 			"name": "badass camera"
@@ -427,8 +424,7 @@
 				0,
 				false,
 				10,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"name": "badass camera Steps",
 			"time": 60967.7419354839
@@ -496,8 +492,7 @@
 				0,
 				false,
 				1,
-				"quart",
-				"Out"
+				"quartOut"
 			],
 			"time": 74322.5806451613,
 			"name": "badass camera"
@@ -594,8 +589,7 @@
 				0,
 				false,
 				4,
-				"sine",
-				"InOut"
+				"sineInOut"
 			],
 			"time": 99096.7741935484,
 			"name": "badass camera"
@@ -697,8 +691,7 @@
 				0,
 				false,
 				1,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"time": 136304.985337243,
 			"name": "badass camera"
@@ -836,8 +829,7 @@
 				0,
 				false,
 				1,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"name": "badass camera",
 			"time": 162486.803519062
@@ -856,8 +848,7 @@
 				0,
 				false,
 				1,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"time": 163941.348973607,
 			"name": "badass camera"
@@ -868,8 +859,7 @@
 				0,
 				false,
 				1,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"name": "badass camera",
 			"time": 165395.894428152
@@ -880,8 +870,7 @@
 				0,
 				false,
 				1,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"time": 166850.439882698,
 			"name": "badass camera"
@@ -899,8 +888,7 @@
 				0,
 				false,
 				1,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"time": 168304.985337243,
 			"name": "badass camera"
@@ -911,8 +899,7 @@
 				0,
 				false,
 				1,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"name": "badass camera",
 			"time": 169759.530791789
@@ -923,8 +910,7 @@
 				0,
 				false,
 				1,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"time": 171214.076246334,
 			"name": "badass camera"
@@ -935,8 +921,7 @@
 				0,
 				false,
 				1,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"name": "badass camera",
 			"time": 172668.62170088
@@ -954,8 +939,7 @@
 				0,
 				false,
 				1,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"time": 174123.167155425,
 			"name": "badass camera"
@@ -966,8 +950,7 @@
 				0,
 				false,
 				1,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"time": 175577.712609971,
 			"name": "badass camera"
@@ -978,8 +961,7 @@
 				0,
 				false,
 				1,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"name": "badass camera",
 			"time": 177032.258064516
@@ -990,8 +972,7 @@
 				0,
 				false,
 				1,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"time": 178486.803519062,
 			"name": "badass camera"
@@ -1009,8 +990,7 @@
 				0,
 				false,
 				1,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"time": 179941.348973607,
 			"name": "badass camera"
@@ -1021,8 +1001,7 @@
 				0,
 				false,
 				1,
-				"sine",
-				"Out"
+				"sineOut"
 			],
 			"name": "badass camera",
 			"time": 181395.894428152
@@ -1033,8 +1012,7 @@
 				0,
 				false,
 				0.75,
-				"quad",
-				"Out"
+				"quadOut"
 			],
 			"time": 182850.439882698,
 			"name": "badass camera"
@@ -1045,8 +1023,7 @@
 				0,
 				false,
 				0.75,
-				"quad",
-				"Out"
+				"quadOut"
 			],
 			"name": "badass camera",
 			"time": 183577.712609971
@@ -1090,8 +1067,7 @@
 				0,
 				false,
 				4,
-				"quart",
-				"Out"
+				"quartOut"
 			],
 			"time": 185759.530791789,
 			"name": "badass camera"

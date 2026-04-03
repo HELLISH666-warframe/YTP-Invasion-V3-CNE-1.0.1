@@ -19,10 +19,10 @@ function create()
     }
 
 var strumAnimPrefix = ["left", "down", "up", "right"];
-function onEvent(eventEvent)
-    if (eventEvent.event.name == "Change Strum Skin") {
-        var skin:String = eventEvent.event.params[0];
-        var isPixel:Bool = isActuallyPixel = eventEvent.event.params[1];
+function onEvent(_)
+    if (_.event.name == "Change Strum Skin") {
+        var skin:String = _.event.params[0];
+        var isPixel:Bool = isActuallyPixel = _.event.params[1];
         for (strumLine in strumLines)
             for (i => strum in strumLine.members) {
                 var oldAnimName:String = strum.animation.name;
