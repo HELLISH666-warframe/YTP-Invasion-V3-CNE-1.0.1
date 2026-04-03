@@ -27,12 +27,9 @@ static var daPixelZoom = 6;
 */
 
 function postCreate(){
-	 // camRatio = new FlxCamera();
-	 // camRatio.bgColor.alpha = 0;
 	 PlayState.instance.comboGroup.visible = false;
 	 iconP1.antialiasing = false;
 	 iconP2.antialiasing = false;
-	 // FlxG.cameras.add(camRatio);
 	 healthBarBG.loadGraphic(Paths.image('game/hud/cdi/healthBar'));
 	 healthBarBG.screenCenter(FlxAxes.X);
 	 healthBarBG.y = 650;
@@ -100,23 +97,14 @@ function onCountdown(event) {
 	event.spritePath = null;
 	if (event.soundPath != null) event.soundPath = 'cdi/' + style+event.soundPath;
 	switch(event.swagCounter) {
-		case 0: 
-			cdiThree.visible = true;
-		case 1: 
-			cdiThree.visible = false;
-			cdiTwo.visible = true;
-		case 2: 
-			cdiTwo.visible = false;
-			cdiOne.visible = true;
-			//FlxTween.tween(cdiOne.scale, {x: 1.1, y: 1.1}, (Conductor.stepCrochet / 1000) * 4);
-		case 3: 	
-			cdiOne.visible = false;
-			cdiGo.animation.play("go");
-			cdiGo.visible = true;
-		case 4: 
-			cdiGo.visible = false;
-
-			
+		case 0: cdiThree.visible = true;
+		case 1: cdiThree.visible = false;
+		cdiTwo.visible = true;
+		case 2: cdiTwo.visible = false;
+		cdiOne.visible = true;
+		case 3: cdiOne.visible = false;
+		cdiGo.animation.play("go");
+		cdiGo.visible = true;
+		case 4: cdiGo.visible = false;
 	};
-
 }

@@ -1,6 +1,4 @@
-
-function onNoteCreation(event) 
-{
+function onNoteCreation(event) {
 	event.cancel();
 	var note = event.note;
 	
@@ -68,7 +66,4 @@ function onStrumCreation(event) {
 		}	
 		strum.updateHitbox();
 	}
-}
-function onPostNoteCreation(event) {  
-//	if (event.note.isSustainNote) insert(members.indexOf(event.note), event.note);
 }

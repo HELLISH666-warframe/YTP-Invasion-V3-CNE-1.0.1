@@ -42,7 +42,4 @@ function update(elapsed) {
    if (darkMeter > 60) {
 	warning.alpha = (FlxMath.lerp(warning.alpha, 1, 0.15));
    } else warning.alpha = (FlxMath.lerp(warning.alpha, 0.001, 0.15));
-  
 }
-
-

@@ -13,7 +13,6 @@ mechSpr.animation.addByPrefix('two', 'two', 24, false);
 mechSpr.animation.addByPrefix('three', 'three', 24, false);
 mechSpr.animation.addByPrefix('hit', 'hit', 24, false);
 mechSpr.animation.addByPrefix('miss', 'miss', 24, false);
-// mechSpr.playAnim('one');
 mechSpr.updateHitbox();
 mechSpr.visible = false;
 mechSpr.antialiasing = false;
@@ -80,19 +79,12 @@ function spaceForgotten() {
 }
 
 function stepHit(step) {
-	if (timeout > 0)
-		timeout--;
+	if (timeout > 0) timeout--;
 
 	if (canDodge) 
-		if (dodgeTimeout > 0)
-			dodgeTimeout--;
-	else
-		spaceForgotten();
+		if (dodgeTimeout > 0) dodgeTimeout--;
+	else spaceForgotten();
 	
-	if (FlxG.save.data.botplay_toggle && canDodge && dodgeTimeout == 2) {
-		spacePressed();
-		return;
-	}
 	switch (timeout) {
 		case 12: // +1 beat
 			mechSpr.animation.play('two', true);
@@ -102,13 +94,11 @@ function stepHit(step) {
 			warning1.play(true);
 		case stepsBefore + 4:
 			canDodge = true;
-		case 0:
-			mechSpr.visible = false;
+		case 0: mechSpr.visible = false;
 	}
 }
 
-function update(elapsed) {
-	if (canDodge && controls.getJustPressed("spaceMec") && !FlxG.save.data.botplay_toggle) {
+function update(elapsed)
+	if (canDodge && controls.getJustPressed("spaceMec")) {
 		spacePressed();
 	}
-}
